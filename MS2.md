@@ -1,1 +1,1 @@
-Wiki especifica para el MS2 de la semana 2 del curso
+Wiki specific to MS2 mini-sprint for week 2 of the course
