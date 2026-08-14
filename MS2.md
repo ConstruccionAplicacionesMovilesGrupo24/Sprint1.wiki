@@ -177,8 +177,9 @@ With your permission, we would like to record the conversation only for analysis
 
 ### Evidence
 
-* **Full audio:** [Add link here]
-* **Full transcript:** [Add link here]
+* **Full audio:** [Interview 1 Audio](https://uniandes-my.sharepoint.com/:u:/g/personal/n_espitiam_uniandes_edu_co/IQAgg8mPwwf0R4Uqeg_KEtguAWBR9pw6bjgiZrHy-7iGULc?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=gmAYCW)
+* **Full transcript:** [Interview 1 Transcript](https://uniandes-my.sharepoint.com/:b:/g/personal/n_espitiam_uniandes_edu_co/IQBIh2lEQz3QQK69CeoW7bZJAWjGdNq_do0WzbMXIjZZN2Y?e=7BmgiI)
+
 
 ### Interview Summary
 
@@ -238,6 +239,7 @@ The participant prefers to share only available time slots instead of a complete
 * **Full audio:** [Interview 3 Audio](https://uniandes-my.sharepoint.com/:u:/g/personal/d_vargasl2_uniandes_edu_co/IQCU0bhHyKvhQb30FzZ1PDhGAXOPhV7rURjVyVVoPK8FxLM?e=SQhE21)
 * **Full transcript:** [Interview 3 Transcript](https://uniandes-my.sharepoint.com/:t:/g/personal/d_vargasl2_uniandes_edu_co/IQDC6lodYhImT67r2cLlArg1AdBHRFc9jwXj8kFiGzt2gRc?e=mja1fB)
 * **Full video:** [Interview 3 Video](https://uniandes-my.sharepoint.com/:v:/g/personal/d_vargasl2_uniandes_edu_co/IQC11_pI2LSVQIl6GPvBO442AQaB0Wlfxn3rb5PjfMEdCcI?e=luLPhl)
+
 ### Interview Summary
  
 The interview explored food management and food-waste habits with two participants, Daniel and Juan, who described different living and shopping situations.
@@ -689,22 +691,23 @@ The video explains the proposed solution and how it emerged from the team's brai
 
 | Team Member | Interview   | Analysis | Journey Map | Brainstorming | Prototype | Video |
 | ----------- | ----------- | -------- | ----------- | ------------- | --------- | ----- |
-| [Member 1]  | Interview 1 | ✅        | ✅           | [ ]           | [ ]       | [ ]   |
+| Natalia Espitia  | Interview 1 | ✅        | ✅           |✅          | [ ]       | [ ]   |
 | [Member 2]  | Interview 2 | [ ]      | [ ]         | [ ]           | [ ]       | [ ]   |
-| [Member 3]  | Interview 3 | [ ]      | [ ]         | [ ]           | [ ]       | [ ]   |
-| [Member 4]  | Interview 4 | [ ]      | [ ]         | [ ]           | [ ]       | [ ]   |
+| Daniel   | Interview 3 |✅      | ✅         | ✅           | [ ]       | [ ]   |
+| Juan Pablo Bedoya Cruz | Interview 4 | ✅      | ✅         | ✅            | [ ]       | [ ]   |
 
 ---
 
 # 12. Additional Resources
 
-* [[Full Interview 1 Transcript](https://chatgpt.com/c/ADD-LINK-HERE)](ADD-LINK-HERE)
-* [[Interview 1 Audio](https://chatgpt.com/c/ADD-LINK-HERE)](ADD-LINK-HERE)
-* [[Interview 2 Transcript](https://chatgpt.com/c/ADD-LINK-HERE)](ADD-LINK-HERE)
-* [[Interview 2 Audio](https://chatgpt.com/c/ADD-LINK-HERE)](ADD-LINK-HERE)
-* [[Interview 3 Transcript](https://chatgpt.com/c/ADD-LINK-HERE)](ADD-LINK-HERE)
-* [[Interview 3 Audio](https://chatgpt.com/c/ADD-LINK-HERE)](ADD-LINK-HERE)
-* [[Interview 4 Transcript](https://chatgpt.com/c/ADD-LINK-HERE)](ADD-LINK-HERE)
-* [[Interview 4 Audio](https://chatgpt.com/c/ADD-LINK-HERE)](ADD-LINK-HERE)
-* [[Podcast Summary](https://chatgpt.com/c/ADD-LINK-HERE)](ADD-LINK-HERE)
-* [[Prototype Video](https://chatgpt.com/c/ADD-LINK-HERE)](ADD-LINK-HERE)
+* [Full Interview 1 Transcript](https://uniandes-my.sharepoint.com/:b:/g/personal/n_espitiam_uniandes_edu_co/IQBIh2lEQz3QQK69CeoW7bZJAWjGdNq_do0WzbMXIjZZN2Y?e=7BmgiI)
+* [Interview 1 Audio](https://uniandes-my.sharepoint.com/:u:/g/personal/n_espitiam_uniandes_edu_co/IQAgg8mPwwf0R4Uqeg_KEtguAWBR9pw6bjgiZrHy-7iGULc?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=gmAYCW)
+* [Interview 2 Transcript](ADD-LINK-HERE)
+* [Interview 2 Audio](ADD-LINK-HERE)
+* [Interview 3 Transcript](https://uniandes-my.sharepoint.com/:t:/g/personal/d_vargasl2_uniandes_edu_co/IQDC6lodYhImT67r2cLlArg1AdBHRFc9jwXj8kFiGzt2gRc?e=mja1fB)
+* [Interview 3 Audio](https://uniandes-my.sharepoint.com/:u:/g/personal/d_vargasl2_uniandes_edu_co/IQCU0bhHyKvhQb30FzZ1PDhGAXOPhV7rURjVyVVoPK8FxLM?e=SQhE21)
+* [Interview 3 Video](https://uniandes-my.sharepoint.com/:v:/g/personal/d_vargasl2_uniandes_edu_co/IQC11_pI2LSVQIl6GPvBO442AQaB0Wlfxn3rb5PjfMEdCcI?e=luLPhl)
+* [Interview 4 Transcript](https://drive.google.com/file/d/1Jvzq1SOaZ0aQiCDIWAa0-XFKrJC7LmVr/view?usp=drive_link)
+* [Interview 4 Audio](https://drive.google.com/file/d/1WU6_7FF3SzFMD3WveIdc2DYmiUcg_L0O/view?usp=drive_link)
+* [Podcast Summary](ADD-LINK-HERE)
+* [Prototype Video](ADD-LINK-HERE)
