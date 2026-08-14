@@ -209,8 +209,8 @@ After completing courses, the participant usually keeps their digital academic r
 
 #### Evidence
 
-- **Full transcript:** [[Interview 2 Transcript]](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/blob/main/interview-2-free-time-transcript.md)
-- **Full audio:** [[Audio Interview]](https://drive.google.com/file/d/1R-sqXsDpLo5Wn5Rb7A_m4f1xItos9cT6/view?usp=sharing)
+- **Full transcript:** [Interview 2 Transcript](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/blob/main/interview-2-free-time-transcript.md)
+- **Full audio:** [Interview 2 Audio](https://drive.google.com/file/d/1R-sqXsDpLo5Wn5Rb7A_m4f1xItos9cT6/view?usp=sharing)
 - **Consent:** The participant provided verbal consent at approximately 00:34.
 - **Participation evidence:** Carlos Poveda can be heard conducting the complete interview.
 
