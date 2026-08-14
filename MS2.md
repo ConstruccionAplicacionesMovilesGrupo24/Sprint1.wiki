@@ -827,8 +827,8 @@ The video explains the proposed solution and how it emerged from the team's brai
 
 * [Full Interview 1 Transcript](https://uniandes-my.sharepoint.com/:b:/g/personal/n_espitiam_uniandes_edu_co/IQBIh2lEQz3QQK69CeoW7bZJAWjGdNq_do0WzbMXIjZZN2Y?e=7BmgiI)
 * [Interview 1 Audio](https://uniandes-my.sharepoint.com/:u:/g/personal/n_espitiam_uniandes_edu_co/IQAgg8mPwwf0R4Uqeg_KEtguAWBR9pw6bjgiZrHy-7iGULc?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=gmAYCW)
-* [Interview 2 Transcript](ADD-LINK-HERE)
-* [Interview 2 Audio](ADD-LINK-HERE)
+* [Interview 2 Transcript](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/blob/main/interview-2-free-time-transcript.md)
+* [Interview 2 Audio](https://drive.google.com/file/d/1R-sqXsDpLo5Wn5Rb7A_m4f1xItos9cT6/view?usp=sharing)
 * [Interview 3 Transcript](https://uniandes-my.sharepoint.com/:t:/g/personal/d_vargasl2_uniandes_edu_co/IQDC6lodYhImT67r2cLlArg1AdBHRFc9jwXj8kFiGzt2gRc?e=mja1fB)
 * [Interview 3 Audio](https://uniandes-my.sharepoint.com/:u:/g/personal/d_vargasl2_uniandes_edu_co/IQCU0bhHyKvhQb30FzZ1PDhGAXOPhV7rURjVyVVoPK8FxLM?e=SQhE21)
 * [Interview 3 Video](https://uniandes-my.sharepoint.com/:v:/g/personal/d_vargasl2_uniandes_edu_co/IQC11_pI2LSVQIl6GPvBO442AQaB0Wlfxn3rb5PjfMEdCcI?e=luLPhl)
