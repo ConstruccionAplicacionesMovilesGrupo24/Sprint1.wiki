@@ -208,23 +208,30 @@ Both participants agreed that time is the main factor in deciding whether to coo
 
 ---
 
-## 3.4 Interview 4 - [Problem]
+## 3.4 Interview 4 - Food Options Around the University
 
-<!-- TODO: Add additional interviews if necessary. -->
-
-**Interviewer:**
-**Interviewee:** Anonymous participant
-**Interview duration:**
-**Problem explored:**
+**Interviewer:** Juan Pablo Bedoya Cruz
+**Interviewee:** Anonymous participant  
+**Participant profile:** University student who usually brings food from home and occasionally buys lunch near the university  
+**Interview duration:** 5 minutes
+**Problem explored:** Food Options Around the University
 
 ### Evidence
 
-* **Full audio:** [Link]
-* **Full transcript:** [Link]
+* **Full audio:** [Add link here]
+* **Full transcript:** [Add link here]
 
 ### Interview Summary
 
-[Add summary here.]
+The participant usually brings food from home. When buying lunch near the university, they look for food that is healthy, reasonably home-style, and compatible with their budget. Price and quality are the two main criteria used to evaluate a restaurant. Service speed has less influence because the participant normally reserves at least one hour for lunch.
+
+During the first semesters, the participant did not know the restaurants around the university. Their first approach was to enter the first restaurant they found and try the food. Classmates later recommended other establishments, which allowed the participant to gradually learn about more options through word of mouth.
+
+Menu information is generally obtained by visiting the restaurant and asking in person. The participant reported that restaurants are rarely closed unexpectedly and that they generally do not encounter waiting lines. Prices, however, often change at the beginning of a new semester.
+
+When a price increase makes a restaurant expensive compared with the quality and quantity offered, the participant stops going there and chooses another place. The participant is willing to pay a higher price when the food is healthy, balanced, fresh, and enjoyable. Cheap food is rejected when its quality is perceived as poor.
+
+The participant also described an unsuccessful experience in which they visited a place to try its French fries. The portion was small, the food was excessively salty, and the price was high for what was received. The participant explained that the purpose of the visit was to try and discover the place, so the uncertainty was accepted as part of the experience.
 
 ---
 
