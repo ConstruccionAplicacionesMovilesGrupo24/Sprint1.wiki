@@ -196,23 +196,32 @@ After completing courses, the participant usually keeps their digital academic r
 
 ---
 
-## 3.2 Interview 2 - [Problem]
+### 3.2 Interview 2 - Free-Time Schedule Matching
 
-<!-- TODO: Add interview evidence and summary. -->
+- **Interviewer:** Carlos Poveda
+- **Interviewee:** Anonymous participant
+- **Participant profile:** Universidad de los Andes student
+- **Interview duration:** Approximately 7 minutes and 43 seconds
+- **Problem explored:** Free-Time Schedule Matching
+- **Language:** Spanish
+- **Date:** [ADD INTERVIEW DATE]
 
-**Interviewer:**
-**Interviewee:** Anonymous participant
-**Interview duration:**
-**Problem explored:**
+#### Evidence
 
-### Evidence
+- **Full transcript:** [[Interview 2 Transcript]](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/blob/main/interview-2-free-time-transcript.md)
+- **Full audio:** [Add link if available]
+- **Consent:** The participant provided verbal consent at approximately 00:34.
+- **Participation evidence:** Carlos Poveda can be heard conducting the complete interview.
 
-* **Full audio:** [Link]
-* **Full transcript:** [Link]
+#### Interview Summary
 
-### Interview Summary
+The participant is a Universidad de los Andes student whose academic schedule generally runs from 8:00 or 9:00 a.m. until 5:00 p.m., with breaks for lunch and studying.
 
-[Add summary here.]
+The participant described a recent experience coordinating an in-person project meeting involving six students. The group used WhatsApp to share its availability. After one person rejected the initially proposed time, the group adjusted it and selected the time that best accommodated everyone. This process took approximately five or six minutes.
+
+The participant also described a previous master's assignment in which the group could not find a common meeting time because one person had afternoon classes while another worked during the afternoon. The group worked asynchronously by explaining the completed work to the absent member, who contributed material separately. This created some coordination difficulties but did not significantly affect the final product.
+
+The participant prefers to share only available time slots instead of a complete calendar because the calendar may contain private information about ongoing projects. Finding common availability was identified as the most demanding part of coordination, and the participant described the process as somewhat stressful.
 
 ---
 
