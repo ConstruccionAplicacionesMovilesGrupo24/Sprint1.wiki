@@ -459,7 +459,7 @@ Information about portion size, taste, and value may be unavailable before purch
 
 ## 5.4 Interview 4 - Situations
 
-# 5.4 Interview 4 - Food Options Around the University
+## 5.4 Interview 4 - Food Options Around the University
 
 ### Situation 1 - Discovering Food Options During the First Semesters
 
