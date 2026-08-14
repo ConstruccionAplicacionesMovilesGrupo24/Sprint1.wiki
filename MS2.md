@@ -574,16 +574,13 @@ The team created a podcast-style summary containing the most relevant excerpts a
 * Interview 1 - Marketplace / Exchange of Academic Materials
 * Interview 2 - [Problem]
 * Interview 3 - [Problem]
-* Interview 4 - [Problem]
+* Interview 4 - Food Options Around the University
 
 <!-- TODO: The final recording must contain relevant excerpts from all interviews and remain within the required time limit. -->
 
 ---
 
 # 9. Brainstorming Process
-
-<!-- TODO: Complete after all interviews, situations, and Journey Maps have been analyzed. -->
-
 ## 9.1 Inputs
 
 The brainstorming process was based on:
@@ -597,7 +594,7 @@ The brainstorming process was based on:
 
 ## 9.2 Brainstorming Procedure
 
-We use a padlet where we put each other ideas. Link to the padlet: https://padlet.com/uniandes/brainstorming-39ekkcm76mfe26c9
+We used a padlet where we could put each others ideas. Link to the padlet: https://padlet.com/uniandes/brainstorming-39ekkcm76mfe26c9
 
 ## 9.3 Generated Solutions
 
