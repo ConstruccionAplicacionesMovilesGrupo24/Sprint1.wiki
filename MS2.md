@@ -297,11 +297,25 @@ Frustration with delivery service reliability and required membership fees pushe
 
 ## 4.4 Insights from Interview 4
 
-<!-- TODO: Add insights derived from Interview 4. -->
+### Insight 1 - New students discover food options through trial and peer recommendations
 
-* **Insight 1:** [Insight]
-* **Insight 2:** [Insight]
-* **Insight 3:** [Insight]
+Students who are unfamiliar with the area may choose the **first visible restaurant** and learn about other alternatives gradually through classmates. Early food choices can therefore depend on chance and informal word of mouth.
+
+### Insight 2 - Menu information becomes available late in the decision process
+
+The participant obtains menu information by physically visiting the restaurant and asking. Students may have to spend time reaching an establishment before they can evaluate whether its menu and prices meet their needs.
+
+### Insight 3 - Affordability depends on perceived quality
+
+Students may evaluate a restaurant through the **relationship between price and quality**. A higher price can remain acceptable when the food is healthy, fresh, balanced, and enjoyable, while inexpensive food can still be rejected when its quality is poor.
+
+### Insight 4 - Semester price changes can alter established eating habits
+
+Price increases at the beginning of a semester may cause students to stop visiting restaurants they previously considered acceptable. Outdated price expectations can lead to an unexpected need to find another option.
+
+### Insight 5 - Trying a new place involves financial and quality uncertainty
+
+Information about portion size, taste, and value may be unavailable before purchase. Students who want to discover a new place may need to pay for a meal before learning whether the experience meets their expectations.
 
 ---
 
@@ -445,9 +459,50 @@ Frustration with delivery service reliability and required membership fees pushe
 
 ## 5.4 Interview 4 - Situations
 
-<!-- TODO: Repeat four situations for Interview 4. -->
+# 5.4 Interview 4 - Food Options Around the University
 
-[Add situations here.]
+### Situation 1 - Discovering Food Options During the First Semesters
+
+| Dimension | Description |
+| --------- | ----------- |
+| **What?** | During their first semesters, the student enters the first restaurant they find and tries its food without comparing several alternatives. Classmates later introduce the student to additional restaurants near the university. |
+| **How?** | The student explores the area through trial and error. The first choice is spontaneous and based on physical visibility. Later choices rely on informal recommendations from classmates, allowing the student to gradually learn about local food options through direct experience and word of mouth. |
+| **Why?** | The student lacks prior knowledge about restaurants near the university and needs an immediate starting point. Recommendations from classmates reduce the uncertainty involved in exploring unfamiliar places. |
+| **Who?** | A university student in their first semesters who is unfamiliar with the area, together with classmates who already know nearby restaurants. |
+
+---
+
+### Situation 2 - Checking the Menu by Visiting the Restaurant
+
+| Dimension | Description |
+| --------- | ----------- |
+| **What?** | The student physically visits a restaurant and asks about the menu before determining whether the option is suitable. |
+| **How?** | The student obtains information in person and evaluates the menu using price and quality as the primary criteria. A suitable option should provide healthy, reasonably home-style food at a price that fits the student's budget. The student normally sets aside at least one hour for lunch, reducing pressure related to service speed. |
+| **Why?** | Visiting the restaurant is the student's usual method for obtaining current menu information and evaluating whether the food appears healthy, reasonably priced, and of acceptable quality. |
+| **Who?** | A health-conscious and price-aware university student who usually brings food from home and occasionally buys lunch near the university. |
+
+---
+
+### Situation 3 - Rejecting a Restaurant After a Price Increase
+
+| Dimension | Description |
+| --------- | ----------- |
+| **What?** | At the beginning of a new semester, the student notices that a restaurant has increased its prices and stops eating there when the new price appears excessive compared with what the restaurant offers. |
+| **How?** | The student compares the increased price with the perceived quality of the meal. When the price–quality relationship becomes unfavorable, the restaurant is removed from future choices. The student accepts moderately high prices for healthy, balanced, fresh, and enjoyable food, while rejecting poor-quality food even when it is inexpensive. |
+| **Why?** | The student wants the amount paid to correspond with the quality received. A price increase becomes unacceptable when the food does not justify the additional cost. |
+| **Who?** | A budget-conscious university student who strongly values food quality and restaurants near the university that update their prices between semesters. |
+
+---
+
+### Situation 4 - Trying an Unfamiliar Option and Receiving Poor Value
+
+| Dimension | Description |
+| --------- | ----------- |
+| **What?** | The student and at least one companion order French fries at an unfamiliar place. The portion is small, the food is excessively salty, and the price is high compared with what they receive. |
+| **How?** | They approach the visit as an exploratory experience and accept the uncertainty involved in trying an unfamiliar option. The experience becomes negative when they compare the high price with the small portion and poor taste. |
+| **Why?** | The participants want to discover and evaluate a new food option through firsthand experience. Trying the food is the purpose of the visit, so they cannot fully evaluate its taste, portion size, or value before purchasing it. |
+| **Who?** | The interviewed university student and at least one companion acting as unfamiliar customers at a food establishment near the university. |
+
 
 ---
 
