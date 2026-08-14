@@ -674,6 +674,29 @@ The central opportunity appears at the **meal decision moment**. At this point, 
 
 # 7. Cross-Interview Findings
 
+### Contribution from Interview 2
+
+#### Pain Points
+
+- Students must manually compare availability communicated through separate WhatsApp messages.
+- Incompatible academic and work schedules can make synchronous meetings impossible.
+- Even after a meeting is confirmed, delays may occur.
+- Schedule coordination can produce stress.
+- Groups may spend unnecessary time searching for a future option without checking immediate availability.
+
+#### User Needs
+
+- A structured way to compare group availability.
+- The ability to share only free time without revealing complete calendar details.
+- A method for identifying the time with the greatest attendance.
+- Support for asynchronous participation when no common time exists.
+- Clear communication of delays, cancellations, and schedule changes.
+
+#### Relevant User Characteristics
+
+- The participant is willing to share available time slots.
+- The participant prefers not to reveal a complete calendar because it may contain private project information.
+- The participant currently uses WhatsApp as the principal coordination channel.
 <!-- TODO: Complete this section once all interviews have been analyzed. -->
 
 After analyzing all interviews, the team identified the following recurring patterns:
@@ -699,6 +722,15 @@ After analyzing all interviews, the team identified the following recurring patt
 
 # 8. Interview Podcast Summary
 
+### Recommended Excerpt from Interview 2
+
+- **Interview:** Free-Time Schedule Matching
+- **Interviewer:** Carlos Poveda
+- **Timestamp:** 06:29–06:51
+- **Approximate duration:** 22 seconds
+- **Content:** The participant explains that a group spent approximately twenty minutes trying to find a common time before realizing that everyone was already available.
+- **Relevance:** The excerpt demonstrates unnecessary effort during schedule coordination and directly supports the opportunity to check immediate availability first.
+
 The team created a podcast-style summary containing the most relevant excerpts and findings from the interviews.
 
 **Podcast duration:** [XX:XX]
@@ -708,7 +740,7 @@ The team created a podcast-style summary containing the most relevant excerpts a
 ### Included Interviews
 
 * Interview 1 - Marketplace / Exchange of Academic Materials
-* Interview 2 - [Problem]
+* Interview 2 - Free-Time Schedule Matching
 * Interview 3 - [Problem]
 * Interview 4 - Food Options Around the University
 
