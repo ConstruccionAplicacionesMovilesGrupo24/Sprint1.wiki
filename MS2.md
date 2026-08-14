@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>MS2 - Design Thinking Process Practice</h1><h2>1. Selected Problems</h2><p>The following four problems were selected by the team during the MS2-O1 activity:</p><ol><li><p><strong>Marketplace / Exchange of Academic Materials</strong></p></li><li><p><strong>Free-Time Schedule Matching</strong></p></li><li><p><strong>Smart Food Management</strong></p></li><li><p><strong>Campus Orientation and Navigation **CORREGIR **</strong></p></li></ol><hr><h1>
+<!--StartFragment--><html><head></head><body><h1>MS2 - Design Thinking Process Practice</h1><h2>1. Selected Problems</h2><p>The following four problems were selected by the team during the MS2-O1 activity:</p><ol><li><p><strong>Marketplace / Exchange of Academic Materials</strong></p></li><li><p><strong>Free-Time Schedule Matching</strong></p></li><li><p><strong>Smart Food Management</strong></p></li><li><p><strong>Campus Orientation and Navigation</strong></p></li></ol><hr><h1>
 
 # 2. Interviews
 
