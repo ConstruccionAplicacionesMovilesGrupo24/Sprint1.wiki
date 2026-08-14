@@ -29,7 +29,7 @@ The following four problems were selected by the team during the MS2-O1 activity
 
 1. **Marketplace / Exchange of Academic Materials**
 2. **Free-Time Schedule Matching**
-3. **Food Options Around the University**
+3. **Smart Food Management**
 4. **Campus Orientation and Navigation**
 
 ---
@@ -93,19 +93,35 @@ With your permission, we would like to record the conversation only for analysis
 
 ---
 
-### Interview 3 - [Problem / Interview Name]
-
-<!-- TODO: Add the interview structure from another team member. -->
-
+### Interview 3 - Smart Food Management
+ 
 **Objective**
-
-[Add objective here.]
-
-| # | Question   | Purpose   |
-| - | ---------- | --------- |
-| 1 | [Question] | [Purpose] |
-| 2 | [Question] | [Purpose] |
-| 3 | [Question] | [Purpose] |
+ 
+Understand how university students manage food purchasing, storage, and cooking habits, including their patterns around eating out and ordering delivery, and identify the factors that lead them to let groceries go unused or expire.
+ 
+**Suggested duration:** 10–15 minutes.
+ 
+### Opening
+ 
+Hello, good evening. We are conducting an academic activity to better understand some situations that university students experience. This interview will take approximately 15 minutes, and we are interested in your personal experiences — there are no right or wrong answers. First, we would like your permission to record this conversation, only to analyze it, document it, and use it for academic purposes.
+ 
+**Do you agree to participate and to have this interview recorded?**
+ 
+### Questions
+ 
+| # | Question                                                                                                                                                     | Purpose                                                                                                                    |
+| - | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------- |
+| 1 | What is your current housing situation — do you live alone, with roommates, or with your family — and who is generally in charge of buying food in your home? | Understand the participant's living context and how food-purchasing responsibility is distributed.                          |
+| 2 | Do you have your own refrigerator, or is it shared with roommates?                                                                                          | Understand how shared or individual storage affects food management.                                                        |
+| 3 | How often do you go grocery shopping, and roughly how big is that shopping trip or what does it usually include?                                            | Identify shopping frequency and typical purchase patterns.                                                                   |
+| 4 | Do you forget that you already have certain food at home, or is it more about not feeling like cooking or not having recipes? What makes you leave food aside? | Identify the underlying causes — forgetfulness, effort, or lack of ideas — behind unused groceries.                          |
+| 5 | Even after already buying groceries, do you prefer to spend extra money for the convenience of not cooking or not spending time in the kitchen?             | Understand how convenience competes with food already purchased.                                                            |
+| 6 | Roughly how much do you spend on delivery per week or month? How does that compare with what you spend on groceries for cooking at home?                    | Compare spending on eating out/delivery versus home cooking.                                                                 |
+| 7 | With perishable items like fruits and vegetables, have there been cases where they expired and you had to throw them away, or do you generally use everything before it expires? | Identify the frequency and pattern of food waste with perishable goods.                                                      |
+| 8 | Has it happened that you buy something new without realizing you already had that same item, repeating that cycle?                                          | Identify repeated purchase/waste cycles caused by lack of tracking.                                                          |
+| 9 | When you cook, do you look for recipes (and where), or do you usually cook simple things from memory?                                                       | Understand cooking habits and how time availability shapes food preparation choices.                                        |
+ 
+---
 
 ---
 
@@ -176,23 +192,28 @@ After completing courses, the participant usually keeps their digital academic r
 
 ---
 
-## 3.3 Interview 3 - [Problem]
-
-<!-- TODO: Add interview evidence and summary. -->
-
-**Interviewer:**
-**Interviewee:** Anonymous participant
-**Interview duration:**
-**Problem explored:**
-
+## 3.3 Interview 3 - Smart Food Management
+ 
+**Interviewer:** [Add interviewer name]
+**Interviewee:** Two anonymous participants ("Daniel" and "Juan")
+**Participant profile:** Two university students with different living situations — one shares an apartment with three roommates but manages his own groceries and refrigerator independently, and one lives alone near the university.
+**Interview duration:** Approximately 15 minutes
+**Problem explored:** Smart Food Management
+ 
 ### Evidence
-
-* **Full audio:** [Link]
-* **Full transcript:** [Link]
-
+ 
+* **Full audio:** [Interview 3 Audio](https://uniandes-my.sharepoint.com/:u:/g/personal/d_vargasl2_uniandes_edu_co/IQCU0bhHyKvhQb30FzZ1PDhGAXOPhV7rURjVyVVoPK8FxLM?e=SQhE21)
+* **Full transcript:** [Interview 3 Transcript](https://uniandes-my.sharepoint.com/:t:/g/personal/d_vargasl2_uniandes_edu_co/IQDC6lodYhImT67r2cLlArg1AdBHRFc9jwXj8kFiGzt2gRc?e=mja1fB)
+* **Full video:** [Interview 3 Video](https://uniandes-my.sharepoint.com/:v:/g/personal/d_vargasl2_uniandes_edu_co/IQC11_pI2LSVQIl6GPvBO442AQaB0Wlfxn3rb5PjfMEdCcI?e=luLPhl)
 ### Interview Summary
-
-[Add summary here.]
+ 
+The interview explored food management and food-waste habits with two participants, Daniel and Juan, who described different living and shopping situations.
+ 
+Daniel currently lives with three roommates who each manage their own food independently; he has his own refrigerator, separate from theirs. He restocks groceries irregularly, roughly every week and a half depending on the point in the semester, though he admitted that this semester he had gone weeks without touching groceries he already had — including eggs and vegetables that had been sitting in the fridge for about two weeks unused. He explained that the main factor behind this is time: if preparing something takes more than 5–10 minutes, he tends to avoid doing it, even if the alternative means spending more money and time going out to get food instead. He confirmed he is willing to spend extra money for the convenience of not having to cook. He also acknowledged a recurring pattern in which more than half of what he buys ends up spoiling before he uses it, which has made him more cautious about how much he buys during the semester.
+ 
+Juan lives alone near the university and mostly eats out or orders delivery for his main meals. His weekly purchases are limited mostly to fruit, nuts, snacks, and coffee to fill gaps between meals rather than groceries for full meals. He orders delivery only about twice a month, saying delivery apps create more stress than they are worth and that services like Rappi require a paid membership just to receive decent service. He prefers to walk to nearby restaurants that fit his taste, noting that getting food in person often costs about the same as delivery once time and transportation are factored in. Regarding perishable food, Juan said he almost never lets fruit go to waste: he calibrates how much to buy based on how quickly he can consume it and tries to prioritize eating what expires soonest first. He attributes part of this to living alone, which makes it easier to keep track of his own consumption habits, compared to living with more people, where tracking food becomes harder.
+ 
+Both participants agreed that time is the main factor in deciding whether to cook: when they have time, they look for a recipe (Daniel mentioned complementing recipes with ChatGPT), and when they don't, they resort to something quick and simple, such as scrambled eggs, an arepa, or vegetables and protein cooked together in an air fryer.
 
 ---
 
@@ -253,12 +274,26 @@ Students may be willing to share academic resources but lack visibility into **w
 ---
 
 ## 4.3 Insights from Interview 3
-
-<!-- TODO: Add insights derived from Interview 3. -->
-
-* **Insight 1:** [Insight]
-* **Insight 2:** [Insight]
-* **Insight 3:** [Insight]
+ 
+### Insight 1 - Time, not knowledge, is the biggest barrier to cooking
+ 
+Students may avoid cooking not because they lack recipes or skills, but because of a strict, self-imposed time threshold (e.g., "if it takes more than 5–10 minutes, I won't do it"). This barrier pushes them toward eating out or ordering delivery even when groceries are already available at home.
+ 
+### Insight 2 - Convenience is worth paying for, even after groceries are already bought
+ 
+Even after money has already been spent on groceries, students may still choose to spend additional money eating out or ordering delivery rather than cooking what they have, because the perceived cost of time and effort outweighs the sunk cost of unused food.
+ 
+### Insight 3 - Living and shopping alone correlates with less food waste
+ 
+Students who live alone and shop only for themselves report almost no food waste, attributing it to being able to track their own consumption habits and buy appropriately-sized quantities. Shared living situations, even with separate refrigerators, seem to make tracking food harder.
+ 
+### Insight 4 - Unused groceries accumulate silently until they spoil
+ 
+Perishable items can go unnoticed for weeks until they are visibly spoiled — there is no point at which the student consciously checks or plans around what is about to expire, so waste is discovered only after the fact.
+ 
+### Insight 5 - Delivery apps are perceived as more effort than benefit
+ 
+Frustration with delivery service reliability and required membership fees pushes some students to prefer walking to nearby restaurants over ordering delivery, even when the perceived time or cost is similar.
 
 ---
 
@@ -364,9 +399,49 @@ Students may be willing to share academic resources but lack visibility into **w
 
 ## 5.3 Interview 3 - Situations
 
-<!-- TODO: Repeat four situations for Interview 3. -->
-
-[Add situations here.]
+## 5.3 Interview 3 - Smart Food Management
+ 
+### Situation 1 - Grocery Shopping Without a Clear Consumption Plan
+ 
+| Dimension | Description                                                                                                                                                          |
+| --------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **What?** | Daniel buys groceries irregularly, roughly every week and a half, without a clear plan for how quickly items should be consumed.                                     |
+| **How?**  | He restocks only once previous groceries run out, but the timing is irregular; this semester he went weeks without touching groceries he already had.                |
+| **Why?**  | Without a plan for consumption speed, purchased items accumulate in the refrigerator and lose freshness before they are used.                                        |
+| **Who?**  | A student who shares an apartment with three roommates but manages his own groceries and refrigerator independently.                                                  |
+ 
+---
+ 
+### Situation 2 - Choosing Convenience Over Already-Purchased Food
+ 
+| Dimension | Description                                                                                                                                                    |
+| --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **What?** | Daniel decides to go out or spend extra money on food instead of cooking with groceries he already has at home.                                                |
+| **How?**  | If preparing a meal would take more than 5–10 minutes, he chooses to spend additional time and money getting food elsewhere rather than cooking.                |
+| **Why?**  | A self-imposed time threshold makes cooking feel like a high-effort task, even when the alternative costs more money and the groceries are already paid for.     |
+| **Who?**  | A student managing his own groceries while living with roommates.                                                                                              |
+ 
+---
+ 
+### Situation 3 - Letting Perishable Food Expire Unused
+ 
+| Dimension | Description                                                                                                                              |
+| --------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| **What?** | Vegetables, eggs, and other perishable items Daniel buys go unused until they spoil and have to be thrown away.                          |
+| **How?**  | Items remain untouched in the refrigerator for around two weeks before being noticed as spoiled, with more than half of his groceries typically ending this way. |
+| **Why?**  | Without reminders or a system to track what is close to expiring, perishable food is easily forgotten until it visibly goes bad.          |
+| **Who?**  | A student who buys more groceries than he consistently uses, due to time constraints on cooking.                                          |
+ 
+---
+ 
+### Situation 4 - Minimizing Food Waste by Shopping and Living Alone
+ 
+| Dimension | Description                                                                                                                                             |
+| --------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **What?** | Juan buys small quantities of fruit, nuts, and snacks weekly and consumes them fully before they spoil.                                                  |
+| **How?**  | He prioritizes eating items that expire soonest and calibrates how much fruit to buy based on how quickly he can realistically consume it.               |
+| **Why?**  | Living alone makes it easier to track personal consumption habits, and buying in smaller, deliberate quantities reduces the chance of waste.             |
+| **Who?**  | A student who lives alone near the university, eats out or orders delivery for main meals, and shops mainly for snacks rather than full groceries.        |
 
 ---
 
