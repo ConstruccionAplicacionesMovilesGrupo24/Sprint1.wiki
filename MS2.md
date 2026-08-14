@@ -617,8 +617,6 @@ flowchart LR
 
 ### Journey Map
 
-### Journey Map
-
 | Journey Element | 1. Need Appears | 2. Check Course Resources | 3. Search Externally | 4. Inspect and Validate | 5. Use the Material | 6. Course Ends | 7. Potential Reuse |
 |---|---|---|---|---|---|---|---|
 | **User Goal** | Understand what resource is required for the course. | Obtain the material from the easiest and most trustworthy source. | Find an alternative copy when the professor has not provided one. | Confirm that the resource is accessible and corresponds to the correct material. | Use the correct resource to complete the academic activity. | Preserve potentially useful academic material. | Find someone who could benefit from a resource that is no longer personally needed. |
