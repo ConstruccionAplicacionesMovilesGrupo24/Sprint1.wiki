@@ -582,18 +582,83 @@ Information about portion size, taste, and value may be unavailable before purch
 * Reduce the effort required to identify someone interested in an unused academic resource.
 
 ---
+## 6.2 Journey Map - From Available Food to the Final Meal Outcome
 
-## 6.2 Journey Map 2 - [Journey Name]
+This current-state journey map combines the evidence collected in **Interview 3 - Smart Food Management** and **Interview 4 - Food Options Around the University**. It follows a university student's meal decision from the food and time initially available through the final consequences for spending, satisfaction, and food waste.
 
-<!-- TODO: This Journey Map should be created from evidence collected in another interview or from a recurring process identified across multiple interviews. -->
+### Persona and Scenario
 
-[Add Journey Map image/table here.]
+**Composite persona:** A university student balancing a demanding schedule, limited preparation time, groceries or food already available, budget constraints, and expectations about meal quality. The persona synthesizes recurring behaviors from Daniel and Juan in Interview 3 and the anonymous participant in Interview 4.  
+**Scenario:** The student needs to eat during a university day and decides whether to use available food, prepare something quickly, or obtain a meal from a restaurant near the university.  
+**Primary goal:** Obtain a convenient, satisfactory, and reasonably priced meal while minimizing unnecessary effort and food waste.  
+**Mapped experience:** Current state.  
+**Research sources:** Interviews 3 and 4.
+
+### Evidence Key
+
+* **I3-D:** Daniel, Interview 3.
+* **I3-J:** Juan, Interview 3.
+* **I4:** Anonymous participant, Interview 4.
+
+The evidence labels prevent the composite map from suggesting that every behavior came from the same participant.
+
+### Visual Journey
+
+```mermaid
+flowchart TD
+    A["1. Review context<br/>Food, hunger, time and schedule"] --> B{"2. Decide how to eat<br/>Cook or obtain prepared food?"}
+    B -->|"Enough time and low effort"| C["3A. Prepare available food<br/>Quick meal"]
+    B -->|"Limited time or high effort"| D["3B. Find an external option<br/>Restaurant or delivery"]
+    C --> E["4. Eat and evaluate<br/>Convenience and satisfaction"]
+    D --> E
+    E --> F["5. Update future behavior<br/>Reuse, discard, return or switch"]
+```
+
+### Journey Map
+
+| Journey element | 1. Review food and context | 2. Decide how to eat | 3. Find or prepare an option | 4. Evaluate cost and expected quality | 5. Eat and assess the result | 6. Handle consequences and future choices |
+| --- | --- | --- | --- | --- | --- | --- |
+| **User goal** | Understand what food, time, and possibilities are currently available. | Select the least demanding way to obtain a meal. | Obtain a realistic meal option within the available time. | Determine whether the option is affordable and likely to be satisfactory. | Satisfy hunger and confirm whether the choice met expectations. | Reduce future effort, repeat successful choices, and avoid unnecessary waste. |
+| **Actions** | Checks the day's schedule and available time. Food may already be stored at home, brought from home, or available as nearby restaurant options. **[I3-D, I3-J, I4]** | Estimates cooking time and effort. Daniel rejects cooking when preparation exceeds 5–10 minutes. The Interview 4 participant buys food only occasionally and normally reserves at least one hour for lunch. **[I3-D, I4]** | If cooking feels manageable, prepares something quick such as eggs, arepas, vegetables, or protein. If buying food, walks to a nearby restaurant, follows peer recommendations, or visits the first visible option. Juan generally prefers walking to restaurants over using delivery apps. **[I3-D, I3-J, I4]** | For food at home, compares effort with convenience. For restaurants, checks the menu in person and considers price, healthiness, freshness, home-style preparation, and expected quality. **[I3-D, I4]** | Eats the chosen meal and evaluates taste, portion size, freshness, convenience, price, and overall value. A restaurant trial may lead to disappointment when the food is expensive, scarce, or poorly prepared. **[I3-J, I4]** | Keeps or rejects restaurants based on the experience. Groceries that were ignored may remain in the refrigerator until they spoil. Some students adjust future quantities and prioritize food that expires sooner. **[I3-D, I3-J, I4]** |
+| **Thoughts** | “What food and time do I have right now?” *(Inferred)* | “Is cooking worth the time and effort?” *(Inferred)* | “What is the fastest acceptable way to eat?” *(Inferred)* | “Does this option justify its price and effort?” *(Inferred)* | “Was the meal worth what I spent or prepared?” *(Inferred)* | “Should I buy less, use this food sooner, return to this restaurant, or choose another option?” *(Inferred)* |
+| **Emotions** | Neutral or uncertain while reviewing the situation. *(Inferred)* | Pressured when time is limited; confident when a simple option is available. *(Inferred)* | Relieved by finding a convenient option, with uncertainty when the restaurant is unfamiliar. *(Inferred)* | Cautious because menus, prices, portions, and quality may be unclear. *(Inferred)* | Satisfied when expectations are met; disappointed when value or quality is poor. *(Inferred)* | Concerned when food is wasted or prices rise; more confident after learning from experience. *(Inferred)* |
+| **Touchpoints and channels** | Refrigerator, groceries, food brought from home, university schedule, clock. | Kitchen, ingredients, schedule, mental estimate of effort, available budget. | Recipes, ChatGPT, air fryer, nearby streets, classmates, restaurant façades, delivery apps. | Restaurant staff, physical menu, displayed prices, previous experiences, wallet. | Prepared meal, restaurant dish, portion, taste, payment. | Refrigerator, spoiled food, trash, grocery shopping, personal memory, peer recommendations. |
+| **Pain points** | Available groceries may be forgotten or disconnected from the immediate meal decision. | A strict preparation-time threshold can make already-purchased food feel unusable. | Discovering restaurants may depend on chance or informal recommendations; delivery services may feel stressful or expensive. | Menu and price information may become available only after reaching the restaurant; quality and portion size remain uncertain before purchase. | Poor taste, small portions, or weak price–quality value become evident after time and money have already been spent. | Perishable food may remain unnoticed until it spoils; semester price changes may invalidate familiar restaurant choices. |
+| **Moment of truth** |  | **The cooking-time estimate determines whether available groceries will be used.** | **The availability of a convenient alternative determines whether the student cooks, walks, or orders.** | **The expected price–quality relationship determines whether the student accepts the option.** | **The real meal experience determines satisfaction and future trust.** | **Visible waste or a disappointing purchase changes future quantities and restaurant choices.** |
+| **Opportunities** | Present a unified view of available food, expiration, schedule, and nearby meal alternatives. | Suggest options that match the student's actual time and effort limits. | Recommend quick meals from available ingredients and make suitable nearby restaurants easier to discover. | Provide current menus, prices, portions, healthiness, preparation style, and peer-supported quality information before travel or purchase. | Capture structured feedback about taste, portion, freshness, waiting time, and value. | Warn about food before it spoils, learn realistic shopping quantities, and preserve reliable restaurant preferences and price changes. |
+
+### Emotional Progression
+
+```mermaid
+flowchart LR
+    A[" Review"] --> B[" Time pressure"] --> C[" Convenient choice"] --> D[" Value uncertainty"] --> E[" Satisfaction /  Disappointment"]
+```
+
+The emotional states are cautious interpretations of the participants' reported behaviors. They were not measured directly during the interviews and should be validated with users.
+
+### Evidence Supporting Each Stage
+
+| Stage | Interview evidence |
+| --- | --- |
+| **1. Review food and context** | Daniel stores groceries in his own refrigerator; Juan buys small quantities for personal consumption; the Interview 4 participant normally brings food from home. |
+| **2. Decide how to eat** | Daniel avoids cooking when preparation takes more than 5–10 minutes. Both Interview 3 participants identify time as a central factor. The Interview 4 participant normally reserves at least one hour for lunch. |
+| **3. Find or prepare an option** | Interview 3 mentions quick meals, recipe searches, ChatGPT, and an air fryer. Juan prefers walking to nearby restaurants. The Interview 4 participant initially tried the first restaurant found and later relied on classmates. |
+| **4. Evaluate cost and expected quality** | Daniel accepts spending extra money for convenience. The Interview 4 participant checks menus in person and prioritizes price and quality. |
+| **5. Eat and assess the result** | The Interview 4 participant describes an unsatisfactory French-fries purchase with a small portion, excessive salt, and a high price. |
+| **6. Handle consequences** | Daniel reports that groceries may remain unused for two weeks and that more than half can spoil. Juan buys smaller quantities and prioritizes food that expires sooner. The Interview 4 participant stops visiting restaurants whose price no longer matches their quality. |
 
 ### Main Opportunities Identified
 
-* [Opportunity]
-* [Opportunity]
-* [Opportunity]
+* Connect the student's available food, expiration dates, schedule, budget, and nearby restaurant alternatives within the same decision context.
+* Recommend meals that can be prepared with existing ingredients within the student's 5–10-minute effort threshold.
+* Make unused and soon-to-expire food visible before the student chooses to spend money elsewhere.
+* Provide current restaurant menus, prices, opening information, portions, food style, and expected quality before the student begins walking.
+* Use structured peer experiences to reduce uncertainty when trying unfamiliar restaurants.
+* Learn from consumption, waste, and restaurant decisions to improve future grocery quantities and meal recommendations.
+
+### Critical Design Focus
+
+The central opportunity appears at the **meal decision moment**. At this point, the student weighs available time and effort against food already owned and external options. Supporting this decision could reduce unnecessary spending, prevent food waste, and improve confidence in nearby restaurant choices.
 
 ---
 
