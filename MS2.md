@@ -205,7 +205,7 @@ After completing courses, the participant usually keeps their digital academic r
 - **Interview duration:** Approximately 7 minutes and 43 seconds
 - **Problem explored:** Free-Time Schedule Matching
 - **Language:** Spanish
-- **Date:** 13 de agosto
+- **Date:** August 13, 2026
 
 #### Evidence
 
