@@ -93,19 +93,42 @@ Hello, good evening. We are conducting an academic activity to better understand
 
 ---
 
-### Interview 4 - [Problem / Interview Name]
-
-<!-- TODO: Add more interview sections if the team has more than four members. -->
+### Interview 4 - Food Options Around the University
 
 **Objective**
 
-[Add objective here.]
+Understand how university students choose where to eat during their university day and how time, price, location, waiting lines, food quality, and dietary preferences influence their decisions.
 
-| # | Question   | Purpose   |
-| - | ---------- | --------- |
-| 1 | [Question] | [Purpose] |
-| 2 | [Question] | [Purpose] |
-| 3 | [Question] | [Purpose] |
+**Suggested duration:** 10–15 minutes.
+
+### Opening
+
+Hello. We are conducting an academic activity to better understand situations university students experience in their daily university life.
+
+The interview will take approximately 15 minutes. We are interested in your personal experiences. There are no right or wrong answers, and we are not evaluating you or your decisions.
+
+With your permission, we would like to record the conversation only for analysis and documentation purposes. Your information will be presented anonymously.
+
+**Do you agree to participate and to have this interview recorded?**
+
+### Questions
+
+| #  | Question | Purpose |
+| -- | --- | --- |
+| 1 | How do you normally organize your meals on the days you come to the university? Do you bring food, buy food on campus, or eat outside the university? | Understand the participant's usual eating habits and the context in which they obtain food. |
+| 2 | Tell me about the most recent time you had to decide where to eat near the university. Who were you with, and how much time did you have? | Obtain a recent and concrete experience related to choosing where to eat. |
+| 3 | Which options did you initially consider, and how did you learn that they existed? | Identify the participant's information sources and the alternatives considered during the decision. |
+| 4 | Which factors did you consider when choosing an option? Did price, distance, menu, waiting lines, or quality influence your decision? | Identify the participant's decision criteria and determine which factors carry the most weight. |
+| 5 | How did you find out about the menu, price, opening hours, or waiting time? Was the information current, or did you have to visit the place? | Examine the availability, timeliness, and reliability of the information used to make the decision. |
+| 6 | Can you walk me through what happened from the moment you chose the place until you received your food? | Reconstruct the complete experience and identify the main steps for a later Journey Map. |
+| 7 | Did any difficulty or unexpected situation occur, such as finding the restaurant closed, encountering a price change, or discovering that a dish was unavailable? | Detect critical moments, obstacles, and unexpected changes during the experience. |
+| 8 | How did you react to that difficulty? Did you choose another place, wait, change your order, or skip the meal? | Understand the strategies and alternatives used by the participant when the original plan failed. |
+| 9 | How did the people accompanying you influence the decision? Did they have different budgets or preferences, and how did you reach an agreement? | Understand the social dimension of choosing where to eat. |
+| 10 | Do you have any dietary preference or restriction that affects your options? How do you determine whether a place is suitable for you? | Identify specific dietary needs and how the participant evaluates whether an option meets them. |
+| 11 | Tell me about an experience in which choosing a place to eat went badly. What happened, and how did it affect your schedule, budget, or meal? | Explore a negative experience with observable consequences. |
+| 12 | What information would have helped you make a better decision on that occasion, and at what point would you have needed it? | Identify information that was missing during the decision without suggesting a particular solution. |
+| 13 | Which part of choosing and obtaining food creates the most difficulty for you? How often does it happen, and how do you currently deal with it? | Prioritize the main difficulty from the participant's perspective. |
+| 14 | Is there any other experience related to choosing or obtaining food around the university that we have not discussed? | Allow unexpected findings and relevant experiences outside the prepared questions to emerge. |
 
 ---
 
