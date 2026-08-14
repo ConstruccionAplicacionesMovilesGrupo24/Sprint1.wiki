@@ -45,7 +45,7 @@ With your permission, we would like to record the conversation only for analysis
 
 ---
 
-### Interview 2 - [Problem / Interview Name]
+
 
 ### Interview 2 - Free-Time Schedule Matching
 
