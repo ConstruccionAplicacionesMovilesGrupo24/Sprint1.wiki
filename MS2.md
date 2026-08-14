@@ -851,13 +851,15 @@ We used a padlet where we could put each others ideas. Link to the padlet: https
 
 Here we put different ideas we had since the interviews. Also, since we had different ideas, we make a color code category to organize a little bit more this ideas; Red: Problems, Yellow: Oportunities, Purple: Doubts, Blue: Solutions.
 
-<img width="1600" height="893" alt="image" src="https://github.com/user-attachments/assets/4e2400c0-8b59-4325-98a3-5d1482596aa7" />
+<img width="1303" height="743" alt="Captura de pantalla 2026-08-14 a la(s) 12 19 45 p m" src="https://github.com/user-attachments/assets/2557b174-0738-4ec6-b177-0003f9c41a4b" />
+
 
 ## 9.3 Generated Solutions
 
 Then we use this Ideas to create a categories and make these ideas into different solutions solutions to work on the course.
 
-<img width="1585" height="883" alt="image" src="https://github.com/user-attachments/assets/4f7d13c5-1635-48ea-8649-5559d0535491" />
+<img width="1324" height="751" alt="Captura de pantalla 2026-08-14 a la(s) 12 20 21 p m" src="https://github.com/user-attachments/assets/bb192584-de92-47fa-9c09-469251510966" />
+
 
 ## 9.4 Selected Solution
 
