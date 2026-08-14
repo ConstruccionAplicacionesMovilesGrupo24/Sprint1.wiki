@@ -305,14 +305,31 @@ Students may be willing to share academic resources but lack visibility into **w
 
 ---
 
-## 4.2 Insights from Interview 2
+### 4.2 Insights from Interview 2
 
-<!-- TODO: Add insights derived from Interview 2. -->
+#### Insight 1 - WhatsApp supports coordination but not structured comparison
 
-* **Insight 1:** [Insight]
-* **Insight 2:** [Insight]
-* **Insight 3:** [Insight]
+Students can communicate their availability quickly through WhatsApp, but the group must manually read and compare separate responses.
 
+#### Insight 2 - Shared availability is the principal difficulty
+
+The most demanding part of the process is finding a time that accommodates all required participants.
+
+#### Insight 3 - Asynchronous work becomes necessary when schedules are incompatible
+
+When a shared meeting time cannot be found, students may divide the work and communicate results afterward. This allows progress but can create coordination problems.
+
+#### Insight 4 - Availability can be shared without revealing calendar details
+
+The participant prefers to share only free time slots because a complete calendar may reveal private information about ongoing projects.
+
+#### Insight 5 - Groups may overlook immediate availability
+
+A group spent approximately twenty minutes searching for a future meeting time before realizing that everyone was already available at that moment.
+
+#### Insight 6 - Scheduling produces stress even when it succeeds
+
+The participant described coordination as stressful because scheduling difficulties can create problems for group activities.
 ---
 
 ## 4.3 Insights from Interview 3
