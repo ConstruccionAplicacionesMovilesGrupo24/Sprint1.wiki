@@ -1,38 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>MS2 - Design Thinking Process Practice</h1><h2>1. Selected Problems</h2><p>The following four problems were selected by the team during the MS2-O1 activity:</p><ol><li><p><strong>Marketplace / Exchange of Academic Materials</strong></p></li><li><p><strong>Free-Time Schedule Matching</strong></p></li><li><p><strong>Food Options Around the University **CORREGIR**</strong></p></li><li><p><strong>Campus Orientation and Navigation **CORREGIR **</strong></p></li></ol><hr><h1>2. Interviews</h1><h2>2.1 Interview Structures</h2><h3>Interview 1 - Marketplace / Exchange of Academic Materials</h3><p><strong>Objective</strong></p><p>Understand how university students obtain, search for, keep, share, and exchange academic materials, as well as the difficulties they experience throughout this process.</p><p><strong>Suggested duration:</strong> 10–15 minutes.</p><h3>Opening</h3><p>Hello. We are conducting an academic activity to better understand situations university students experience in their daily academic life.</p><p>The interview will take approximately 10 to 15 minutes. We are interested in your personal experiences. There are no right or wrong answers, and we are not evaluating you or your decisions.</p><p>With your permission, we would like to record the conversation only for analysis and documentation purposes. Your information will be presented anonymously.</p><p><strong>Do you agree to participate and to have this interview recorded?</strong></p><h3>Questions</h3>
-
-| # | Question | Purpose |
-|---|---|---|
-| 1 | What are you studying, and what kinds of physical or digital materials do you usually need for your courses? | Understand the participant's academic context and identify the kinds of academic resources they normally use. |
-| 2 | Tell me about the most recent time you needed an academic material that you did not already have. | Obtain a recent and concrete experience related to obtaining academic resources. |
-| 3 | What did you do when you realized you needed that material? | Identify the first actions taken by the participant when searching for academic material. |
-| 4 | Can you walk me through everything you did from the moment you started looking until the process ended? | Reconstruct the complete process and identify the main steps that could later be represented in a Journey Map. |
-| 5 | Was there any moment during that process that was particularly difficult, frustrating, or inconvenient? | Identify pain points and obstacles experienced during the process. |
-| 6 | At any point, did you feel uncertain about the material or information you found? | Understand problems related to trust, validation, and confidence in academic resources. |
-| 7 | What makes you feel more confident that the material you found is the correct one? | Identify the factors students use to evaluate the reliability of academic material. |
-| 8 | If another person were involved, such as another student, would that affect how confident you feel about the material? | Explore how other students or members of the university community may influence trust. |
-| 9 | How did the experience end? Were you able to find what you needed? | Understand the outcome of the search and the participant's satisfaction with the process. |
-| 10 | Can you remember a time when you had academic material that you no longer needed and considered giving, lending, selling, or exchanging it? | Explore the participant's experience from the perspective of someone who owns potentially useful academic material. |
-| 11 | What usually happens to your academic materials after you no longer need them? | Understand what students currently do with unused academic resources. |
-| 12 | Thinking about these experiences, which part requires the most effort from you? | Identify the most important difficulty from the participant's perspective. |
-| 13 | Does the difficulty of finding academic material change depending on the type of material or subject? | Explore whether availability differs between common and specialized academic resources. |
-| 14 | Is there any experience related to obtaining, exchanging, or getting rid of academic materials that we have not discussed? | Allow unexpected findings or experiences to emerge outside the prepared questions. |
-
-<hr><h1>12. Additional Resources</h1><ul><li><p><a href="https://chatgpt.com/c/ADD-LINK-HERE">Full Interview 1 Transcript</a></p></li><li><p><a href="https://chatgpt.com/c/ADD-LINK-HERE">Interview 1 Audio</a></p></li><li><p><a href="https://chatgpt.com/c/ADD-LINK-HERE">Interview 2 Transcript</a></p></li><li><p><a href="https://chatgpt.com/c/ADD-LINK-HERE">Interview 2 Audio</a></p></li><li><p><a href="https://chatgpt.com/c/ADD-LINK-HERE">Interview 3 Transcript</a></p></li><li><p><a href="https://chatgpt.com/c/ADD-LINK-HERE">Interview 3 Audio</a></p></li><li><p><a href="https://chatgpt.com/c/ADD-LINK-HERE">Interview 4 Transcript</a></p></li><li><p><a href="https://chatgpt.com/c/ADD-LINK-HERE">Interview 4 Audio</a></p></li><li><p><a href="https://chatgpt.com/c/ADD-LINK-HERE">Podcast Summary</a></p></li><li><p><a href="https://chatgpt.com/c/ADD-LINK-HERE">Prototype Video</a></p></li></ul></body></html><!--EndFragment-->
-</body>
-</html># MS2 - Design Thinking Process Practice
-
-## 1. Selected Problems
-
-The following four problems were selected by the team during the MS2-O1 activity:
-
-1. **Marketplace / Exchange of Academic Materials**
-2. **Free-Time Schedule Matching**
-3. **Smart Food Management**
-4. **Campus Orientation and Navigation**
-
----
+<!--StartFragment--><html><head></head><body><h1>MS2 - Design Thinking Process Practice</h1><h2>1. Selected Problems</h2><p>The following four problems were selected by the team during the MS2-O1 activity:</p><ol><li><p><strong>Marketplace / Exchange of Academic Materials</strong></p></li><li><p><strong>Free-Time Schedule Matching</strong></p></li><li><p><strong>Smart Food Management</strong></p></li><li><p><strong>Campus Orientation and Navigation **CORREGIR **</strong></p></li></ol><hr><h1>
 
 # 2. Interviews
 
