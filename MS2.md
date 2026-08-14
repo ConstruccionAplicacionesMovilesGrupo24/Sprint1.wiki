@@ -581,15 +581,100 @@ Information about portion size, taste, and value may be unavailable before purch
 
 ## 6.1 Journey Map 1 - Obtaining a Required Academic Resource
 
-[IMAGE]
+This current-state journey map was derived from Interview 1 - Marketplace / Exchange of Academic Materials. It represents the process followed by a university student from the moment an academic resource is required, through searching and validating it, to what happens with that resource after the course ends.
+
+### Persona and Scenario
+
+**Persona:** A master's student in a software-related program who mainly uses digital academic resources such as code repositories, books, and files provided by professors.
+
+**Scenario:** The student needs an academic book or digital resource for a course. The material is not immediately available, so the student must locate and validate it before using it. After the course, the resource remains stored even though it could potentially be useful to other students.
+
+**Primary goal:** Obtain the correct academic resource with as little effort and uncertainty as possible.
+
+**Mapped experience:** Current state.
+
+**Research source:** Interview 1 - Marketplace / Exchange of Academic Materials.
+
+### Evidence Key
+
+* I1: Anonymous participant, Interview 1.
+
+The evidence label identifies statements and behaviors that were directly supported by the interview. Thoughts and emotions that were not explicitly stated are marked as inferred.
+
+### Visual Journey
+
+```mermaid
+flowchart LR
+    A["1. Need appears<br/>Academic resource is required"] --> B["2. Check course resources<br/>Look for professor-provided material"]
+    B -->|"Material unavailable"| C["3. Search externally<br/>Search the title online"]
+    B -->|"Material available"| E["5. Use the material<br/>Read or use the resource"]
+    C --> D["4. Inspect and validate<br/>Check links and verify content"]
+    D -->|"Correct resource"| E
+    D -->|"Wrong or unavailable resource"| C
+    E --> F["6. Course ends<br/>Store the resource in backups"]
+    F --> G["7. Potential reuse<br/>Resource remains unused because no recipient is known"]
+```
+
+### Journey Map
+
+| Journey Element | 1. Need Appears | 2. Check Course Resources | 3. Search Externally | 4. Inspect and Validate | 5. Use the Material | 6. Course Ends | 7. Potential Reuse |
+|---|---|---|---|---|---|---|---|
+| *User Goal* | Understand what resource is required for the course. | Obtain the material from the easiest and most trustworthy source. | Find an alternative copy when the professor has not provided one. | Confirm that the resource is accessible and corresponds to the correct material. | Use the correct resource to complete the academic activity. | Preserve potentially useful academic material. | Find someone who could benefit from a resource that is no longer personally needed. |
+| *Actions* | Learns that a book or academic resource is required for a course. *[I1]* | Checks the course materials and files shared by the professor. *[I1]* | Searches the book title using Google and browses the available results. *[I1]* | Opens different links and checks whether they work and contain the correct material. *[I1]* | Reads or uses the academic resource once the correct version has been found. *[I1]* | Stores the resource in personal backups after the course. *[I1]* | Does not actively share the material because the participant does not know who is currently taking the same class or needs it. *[I1]* |
+| *Thoughts* | "I will eventually need this for the course." (Inferred) | "If the professor shared it, I can probably trust it." (Inferred) | "Maybe I can find a copy somewhere online." (Inferred) | "Is this actually the correct book?" (Inferred) | "I finally have what I need." (Inferred) | "I may need this again someday." (Inferred) | "I could share this, but who would actually need it?" (Inferred) |
+| *Emotions* | Neutral because the resource is not immediately urgent. (Inferred) | Confident when the professor directly provides the material. *[I1]* | Increasing inconvenience as the search continues. *[I1]* | Confused or uncertain when the validity of the resource is unclear. *[I1]* | Satisfied when the material is found; stressed when it cannot be located. *[I1]* | Neutral; the files are simply stored as backups. *[I1]* | Mild frustration because finding someone who needs the material requires additional effort. (Inferred) |
+| *Touchpoints / Channels* | Course instructions, professor, syllabus. | Course platform, professor-provided files and links. | Google, search results, external websites. | Websites, downloadable files, book contents. | Computer, digital resource, course activity. | Personal computer, folders, backup storage. | Other students, classmates, academic community. |
+| *Pain Points* | The student may not immediately have access to the required resource. | The professor may not have provided the required material. | Multiple links and search results must be checked individually. | Links may not work, or a resource may appear correct while containing the wrong content. | Failing to locate the material can create stress and affect course activities. | Useful materials become disconnected from their academic context. | The student does not know who currently needs the stored material, so it remains unused. |
+| *Moment of Truth* | - | Whether the professor provides the material determines how much additional searching is necessary. | The availability of useful search results determines the effort required. | Correctly validating the resource determines whether the student can trust and use it. | Successfully obtaining the correct resource determines whether the academic need is satisfied. | - | Knowing who needs the material determines whether it is reused or simply stored. |
+| *Opportunities* | Associate required resources with their academic context. | Make reliable course resources easier to discover. | Reduce the need to search through multiple unrelated results. | Provide information that helps students verify the identity and relevance of a resource. | Preserve information about reliable academic resources. | Organize stored resources by course or subject. | Connect students who possess useful resources with students who currently need them. |
+
+### Emotional Progression
+
+```mermaid
+flowchart LR
+    A["Neutral<br/>Resource needed"] --> B["Confident<br/>Check professor resources"] --> C["Inconvenience<br/>External search"] --> D["Uncertainty<br/>Validate material"] --> E["Relief / Stress<br/>Found or not found"] --> F["Neutral<br/>Stored after course"] --> G["Unused potential<br/>No recipient known"]
+```
+
+The emotional states shown above are cautious interpretations of the participant's reported experience. Confidence in professor-provided resources, confusion caused by incorrect material, stress when resources cannot be found, and the lack of concern after storing resources were directly discussed during the interview. Other emotional transitions are inferred and should be validated with additional participants.
+
+### Evidence Supporting Each Stage
+
+| Stage | Interview evidence |
+| --- | ---|
+| 1. Need appears| The participant described needing an academic book during the previous semester for a course. The material was not particularly urgent but eventually had to be read. [I1] |
+| 2. Check course resources| The participant's first action is to check whether the professor has shared the required book or resource. The participant later stated that material shared directly by the professor creates the greatest confidence. [I1] |
+| 3. Search externally| If the resource is not available through the course, the participant searches for the title using Google and browses the results. [I1] |
+| 4. Inspect and validate| The participant described checking multiple links as particularly inconvenient. They also recalled finding a different book with exactly the same title and realizing it was incorrect only after reading part of it. [I1] |
+| 5. Use the material| The participant reported feeling good after successfully finding the required material and feeling stressed on occasions when a resource could not be found. [I1] |
+| 6. Course ends| The participant regularly makes backups, so previous academic resources remain stored after a course ends, described as “collecting virtual dust.” [I1] |
+| 7. Potential reuse| The participant has not actively given away old academic materials because they do not know anyone currently taking the same class. Finding someone who could use the material was described as the most difficult part of sharing it. [I1] |
 
 ### Main Opportunities Identified
 
-* Improve the discoverability of academic resources.
-* Provide additional context to help students validate whether a resource is correct.
-* Increase trust by connecting resources with their academic context.
-* Make previously used academic materials visible to students who currently need them.
-* Reduce the effort required to identify someone interested in an unused academic resource.
+* Make reliable academic resources easier to discover within their specific course and subject context.
+* Reduce the effort required to evaluate multiple search results and determine whether a resource is correct.
+* Provide stronger indicators of resource reliability and academic relevance.
+* Preserve useful resources after a course ends instead of allowing them to become disconnected files in personal backups.
+* Improve visibility between students who already possess academic resources and students who currently need them.
+* Support specialized or niche subjects where academic materials may be significantly harder to find through general-purpose search engines.
+
+### Critical Design Focus
+
+The central opportunity appears in two connected moments of the journey.
+
+The first occurs when the student cannot obtain a resource directly from the course and must search externally. At this point, the main difficulties are discoverability, validation, and trust.
+
+The second occurs after the course ends. The student may still possess useful resources, but there is no simple way to identify who currently needs them. This creates a gap between available academic resources and potential recipients.
+
+Supporting these moments could reduce repeated searching, make useful academic material easier to validate, and improve the circulation of resources between students.
+
+### Methodological Note
+
+This Journey Map represents the experience of one participant from Interview 1. It documents the participant's current process and should not be interpreted as representing all university students.
+
+Behaviors directly reported during the interview are marked with [I1]. Thoughts and emotional states that were not explicitly verbalized are identified as inferred.
+
+The opportunities described above are derived from observed pain points and behaviors. They intentionally do not assume a specific application or final solution, since those decisions should emerge later from the team's complete set of interviews, situations, Journey Maps, and brainstorming process.
 
 ---
 ## 6.2 Journey Map - From Available Food to the Final Meal Outcome
