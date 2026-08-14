@@ -428,45 +428,55 @@ Information about portion size, taste, and value may be unavailable before purch
 
 ---
 
-## 5.2 Interview 2 - Situations
+### 5.2 Interview 2 - Free-Time Schedule Matching Situations
 
-<!-- TODO: Add four complete situations derived from Interview 2. -->
-
-### Situation 1
+#### Situation 1 - Coordinating a Six-Person Project Meeting
 
 | Dimension | Description |
-| --------- | ----------- |
-| **What?** |             |
-| **How?**  |             |
-| **Why?**  |             |
-| **Who?**  |             |
+|---|---|
+| **What?** | The participant and five other students needed to select a common time for an in-person university project meeting. |
+| **How?** | One student proposed a time through WhatsApp. The other members responded with their availability. When one participant said that the proposed time did not work, the group adjusted it and selected the only option that accommodated everyone. |
+| **Why?** | The students needed to meet to discuss and make decisions about a university project. |
+| **Who?** | Six university students working on the same project. |
+| **Difficulty** | Not everyone was initially available at the proposed time. Some members also had different opinions about whether the meeting was necessary. |
+| **Result** | The group reached an agreement in approximately five or six minutes and held the meeting in its usual classroom. |
+| **Evidence** | Interview 2, approximately 01:18–04:14. |
 
-### Situation 2
-
-| Dimension | Description |
-| --------- | ----------- |
-| **What?** |             |
-| **How?**  |             |
-| **Why?**  |             |
-| **Who?**  |             |
-
-### Situation 3
+#### Situation 2 - A Participant Arrived Late to the Meeting
 
 | Dimension | Description |
-| --------- | ----------- |
-| **What?** |             |
-| **How?**  |             |
-| **Why?**  |             |
-| **Who?**  |             |
+|---|---|
+| **What?** | After the group selected a common time and location, one participant reported that they would arrive ten minutes late. |
+| **How?** | The delay was communicated to the group after the meeting had already been arranged. |
+| **Why?** | The participant did not explain the reason for the delay during the interview. |
+| **Who?** | One member of the six-person project group. |
+| **Difficulty** | Selecting a common time did not guarantee that every participant would arrive punctually. |
+| **Result** | The delay was considered minor and did not require the meeting to be cancelled or rescheduled. |
+| **Evidence** | Interview 2, approximately 04:14–04:32. |
 
-### Situation 4
+#### Situation 3 - No Common Time for a Master's Assignment
 
 | Dimension | Description |
-| --------- | ----------- |
-| **What?** |             |
-| **How?**  |             |
-| **Why?**  |             |
-| **Who?**  |             |
+|---|---|
+| **What?** | The participant and other students attempted to organize a meeting for a master's assignment but could not find a common time. |
+| **How?** | One member had classes during the afternoon while another member worked during the afternoon. Because they could not meet synchronously, the group explained its work to the absent participant, who contributed the required material separately. |
+| **Why?** | The group still needed to complete and submit the assignment despite having incompatible schedules. |
+| **Who?** | The participant and the other members of a master's assignment group. |
+| **Difficulty** | The incompatible schedules prevented a synchronous meeting and caused some lack of coordination during the exchange of information and video material. |
+| **Result** | The group completed the activity asynchronously. The process was less coordinated, but the participant reported that the final product's quality was not significantly affected. |
+| **Evidence** | Interview 2, approximately 04:40–05:33. |
+
+#### Situation 4 - Searching for a Time Everyone Already Had Available
+
+| Dimension | Description |
+|---|---|
+| **What?** | The participant and a group spent approximately twenty minutes trying to find a common meeting time. |
+| **How?** | The group discussed different scheduling possibilities without first confirming whether everyone was available immediately. |
+| **Why?** | The participants assumed that they needed to schedule the meeting for another time. |
+| **Who?** | The participant and the other members of the group. |
+| **Difficulty** | The group spent unnecessary time comparing possible schedules. |
+| **Result** | After approximately twenty minutes, the group realized that everyone was available at that exact moment and could have started the meeting immediately. |
+| **Evidence** | Interview 2, approximately 06:29–06:51. |
 
 ---
 
