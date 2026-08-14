@@ -657,14 +657,15 @@ The brainstorming process was based on:
 
 We used a padlet where we could put each others ideas. Link to the padlet: https://padlet.com/uniandes/brainstorming-39ekkcm76mfe26c9
 
+Here we put different ideas we had since the interviews. Also, since we had different ideas, we make a color code category to organize a little bit more this ideas; Red: Problems, Yellow: Oportunities, Purple: Doubts, Blue: Solutions.
+
+<img width="1600" height="893" alt="image" src="https://github.com/user-attachments/assets/4e2400c0-8b59-4325-98a3-5d1482596aa7" />
+
 ## 9.3 Generated Solutions
 
-| # | Solution   | Related Insight / Situation |
-| - | ---------- | --------------------------- |
-| 1 | [Solution] | [Insight/Situation]         |
-| 2 | [Solution] | [Insight/Situation]         |
-| 3 | [Solution] | [Insight/Situation]         |
-| 4 | [Solution] | [Insight/Situation]         |
+Then we use this Ideas to create a categories and make these ideas into different solutions solutions to work on the course.
+
+<img width="1585" height="883" alt="image" src="https://github.com/user-attachments/assets/4f7d13c5-1635-48ea-8649-5559d0535491" />
 
 ## 9.4 Selected Solution
 
