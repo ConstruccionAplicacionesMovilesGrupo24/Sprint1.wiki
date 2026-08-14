@@ -47,18 +47,51 @@ With your permission, we would like to record the conversation only for analysis
 
 ### Interview 2 - [Problem / Interview Name]
 
-<!-- TODO: Add the interview structure from another team member. -->
+### Interview 2 - Free-Time Schedule Matching
 
-**Objective**
+#### Objective
 
-[Add objective here.]
+Understand how university students compare their schedules and coordinate academic or social meetings, including the tools they use, their decision-making criteria, privacy concerns, and the difficulties they experience.
 
-| # | Question   | Purpose   |
-| - | ---------- | --------- |
-| 1 | [Question] | [Purpose] |
-| 2 | [Question] | [Purpose] |
-| 3 | [Question] | [Purpose] |
+#### Opening
 
+Hello. We are conducting an academic activity to understand how Universidad de los Andes students coordinate meetings and find common free time.
+
+The interview will take approximately 10 to 15 minutes. There are no right or wrong answers. We are interested in your real experiences.
+
+With your permission, we would like to record this conversation only for academic analysis and documentation. Your identity will remain anonymous.
+
+Do you agree to participate and to have this interview recorded?
+
+#### Questions
+
+| # | Question | Purpose |
+|---|---|---|
+| 1 | Could you briefly introduce yourself without stating your name and describe what your university schedule is normally like? | Understand the participant's academic context and schedule complexity. |
+| 2 | Do you have free periods between classes, and does your schedule change frequently? | Identify the participant's general availability. |
+| 3 | Tell me about the most recent time you needed to find a common free time with other students. | Obtain a recent and concrete experience. |
+| 4 | What was the purpose of the meeting, and how many people needed to participate? | Understand the context and number of stakeholders. |
+| 5 | How did the coordination process begin? | Identify how scheduling was initiated. |
+| 6 | Which communication channel or tool did you use? | Identify the participant's current tools. |
+| 7 | What did everyone do to share and compare their availability? | Understand the current schedule-comparison process. |
+| 8 | What happened from the first message until the group selected a meeting time? | Reconstruct the complete experience. |
+| 9 | How long did it take to reach an agreement? | Measure the effort required by the process. |
+| 10 | What difficulties appeared while comparing everyone's availability? | Identify obstacles and pain points. |
+| 11 | Did anyone answer late, provide confusing information, or change their availability? | Identify communication and information problems. |
+| 12 | How did the group decide which time to select? | Understand the decision-making criteria. |
+| 13 | Did anyone have to change another commitment or accept an inconvenient time? | Identify sacrifices and compromises. |
+| 14 | How did you decide whether to meet on campus, somewhere else, or virtually? | Understand how the meeting format and location are selected. |
+| 15 | Did travel time between university buildings affect the decision? | Explore the effect of campus mobility. |
+| 16 | What happened after the group agreed on a time? | Identify confirmation and execution steps. |
+| 17 | Did anyone forget, cancel, arrive late, or request rescheduling? | Identify problems occurring after confirmation. |
+| 18 | Tell me about another occasion when your group could not find a common time. | Examine an unsuccessful scheduling experience. |
+| 19 | What did the group do when it could not find an appropriate time? | Identify alternative strategies. |
+| 20 | What consequences did that situation have for the assignment or activity? | Understand the impact of the problem. |
+| 21 | Is there any schedule information that you would prefer not to share? | Understand privacy concerns. |
+| 22 | Would you share your complete calendar or only your available time slots? Why? | Determine the preferred level of calendar visibility. |
+| 23 | Which part of coordinating a meeting normally requires the most time or effort? | Identify the principal difficulty. |
+| 24 | How does this coordination process normally make you feel? | Understand the participant's emotional experience. |
+| 25 | Is there another relevant scheduling experience that we have not discussed? | Allow unexpected findings to emerge. |
 ---
 
 ### Interview 3 - Smart Food Management
