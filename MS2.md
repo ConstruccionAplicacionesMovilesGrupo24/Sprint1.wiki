@@ -228,7 +228,7 @@ The participant prefers to share only available time slots instead of a complete
 
 ## 3.3 Interview 3 - Smart Food Management
  
-**Interviewer:** [Add interviewer name]
+**Interviewer:** Daniel
 **Interviewee:** Two anonymous participants ("Daniel" and "Juan")
 **Participant profile:** Two university students with different living situations — one shares an apartment with three roommates but manages his own groceries and refrigerator independently, and one lives alone near the university.
 **Interview duration:** Approximately 15 minutes
