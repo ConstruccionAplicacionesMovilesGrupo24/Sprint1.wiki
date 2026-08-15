@@ -480,8 +480,6 @@ Information about portion size, taste, and value may be unavailable before purch
 
 ---
 
-## 5.3 Interview 3 - Situations
-
 ## 5.3 Interview 3 - Smart Food Management
  
 ### Situation 1 - Grocery Shopping Without a Clear Consumption Plan
@@ -527,8 +525,6 @@ Information about portion size, taste, and value may be unavailable before purch
 | **Who?**  | A student who lives alone near the university, eats out or orders delivery for main meals, and shops mainly for snacks rather than full groceries.        |
 
 ---
-
-## 5.4 Interview 4 - Situations
 
 ## 5.4 Interview 4 - Food Options Around the University
 
