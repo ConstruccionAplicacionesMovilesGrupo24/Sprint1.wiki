@@ -930,7 +930,7 @@ Additional prototype images:
 
 ## 10.3 Prototype Video
 
-**Video:** [[Video](https://uniandes-my.sharepoint.com/:v:/g/personal/d_vargasl2_uniandes_edu_co/IQDJQwhFUae5RrByWgQMyK-FAXf4wo2kneVYQNenJAE7e4c?e=7XoQU7)]
+**Video:** [[Video](https://uniandes-my.sharepoint.com/:f:/g/personal/d_vargasl2_uniandes_edu_co/IgDGFecqsk54QLOErRDbyZlRATCdPDkjvJnwupOgfV4tXgY?e=L7adWF)]
 
 The video explains the proposed solution and how it emerged from the team's brainstorming process.
 
@@ -959,4 +959,4 @@ The video explains the proposed solution and how it emerged from the team's brai
 * [Interview 4 Transcript](https://drive.google.com/file/d/1Jvzq1SOaZ0aQiCDIWAa0-XFKrJC7LmVr/view?usp=drive_link)
 * [Interview 4 Audio](https://drive.google.com/file/d/1WU6_7FF3SzFMD3WveIdc2DYmiUcg_L0O/view?usp=drive_link)
 * [Summary](https://uniandes-my.sharepoint.com/:u:/g/personal/n_espitiam_uniandes_edu_co/IQC-6QAFgmRARoLtZha0x39kAXMQ-EB1s1eyUYXobJYxMOo?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=SyjIJf)
-* [Prototype Video](ADD-LINK-HERE)
+* [Prototype Video](https://uniandes-my.sharepoint.com/:f:/g/personal/d_vargasl2_uniandes_edu_co/IgDGFecqsk54QLOErRDbyZlRATCdPDkjvJnwupOgfV4tXgY?e=L7adWF)
