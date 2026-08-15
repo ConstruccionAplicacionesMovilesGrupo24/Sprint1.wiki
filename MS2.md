@@ -757,51 +757,67 @@ The central opportunity appears at the **meal decision moment**. At this point, 
 
 ---
 
-# 7. Cross-Interview Findings
+# 7. Interview summary
 
-### Contribution from Interview 2
+## Link to summary: [Summary Audio](https://uniandes-my.sharepoint.com/:u:/g/personal/n_espitiam_uniandes_edu_co/IQC-6QAFgmRARoLtZha0x39kAXMQ-EB1s1eyUYXobJYxMOo?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=SyjIJf)
 
-#### Pain Points
+### Interview Podcast Summary
 
-- Students must manually compare availability communicated through separate WhatsApp messages.
-- Incompatible academic and work schedules can make synchronous meetings impossible.
-- Even after a meeting is confirmed, delays may occur.
-- Schedule coordination can produce stress.
-- Groups may spend unnecessary time searching for a future option without checking immediate availability.
+The podcast summarizes the most relevant findings from the interviews conducted during MS2. Although the interviews explored different problems, several recurring behaviors appeared across the participants' experiences.
 
-#### User Needs
+In the **academic materials interview**, the participant described how finding a resource is not always enough: students may also need to verify that the material is correct and trustworthy. Resources provided directly by professors create greater confidence, while external searches require additional effort. The interview also showed that useful academic materials may remain stored after a course because students do not know who currently needs them.
 
-- A structured way to compare group availability.
-- The ability to share only free time without revealing complete calendar details.
-- A method for identifying the time with the greatest attendance.
-- Support for asynchronous participation when no common time exists.
-- Clear communication of delays, cancellations, and schedule changes.
+The **free-time schedule matching interview** showed that coordinating a group requires comparing several people's availability until a common time can be found. While this process may sometimes take only a few minutes, incompatible schedules can prevent everyone from participating. The participant also described the coordination process as stressful and preferred sharing only free-time availability rather than an entire personal calendar.
 
-#### Relevant User Characteristics
+The **food management interview** highlighted the impact of time and convenience on students' eating habits. One participant described a strong preference for meals that require less than approximately 5–10 minutes of preparation, even when choosing a more convenient option means spending additional money. Poor planning or lack of motivation to cook may also result in groceries remaining unused and eventually being wasted.
 
-- The participant is willing to share available time slots.
-- The participant prefers not to reveal a complete calendar because it may contain private project information.
-- The participant currently uses WhatsApp as the principal coordination channel.
-<!-- TODO: Complete this section once all interviews have been analyzed. -->
+Finally, the **food options around the university interview** showed that students may discover restaurants through trial and error or recommendations from classmates. Price and quality strongly influence the final choice, while restaurant information such as menus and prices may only become available after visiting the location. The participant emphasized that good quality, freshness, and healthy food can justify a higher price.
 
-After analyzing all interviews, the team identified the following recurring patterns:
+Overall, the interviews suggest that students frequently make decisions with **fragmented information, limited time, and uncertainty about the outcome**. Across the different problem spaces, opportunities exist to make relevant information easier to discover, reduce unnecessary manual effort, and provide users with greater confidence before making a decision.
+
+---
+
+## 8. Cross-Interview Findings
 
 ### Common Pain Points
 
-1. [Common pain point]
-2. [Common pain point]
-3. [Common pain point]
+1. **Information is fragmented and requires manual searching.**
+   Participants frequently need to search through different sources or ask other people before making a decision. This can involve checking multiple links for academic resources, comparing schedules through chat, discovering restaurants through trial and recommendations, or deciding what food is currently available.
+
+2. **Users often make decisions with incomplete or uncertain information.**
+   Participants cannot always know beforehand whether an academic resource is correct, whether everyone's schedules will match, whether preparing food will be worth the effort, or whether a restaurant will provide good quality and value.
+
+3. **Everyday decisions can require more time and effort than expected.**
+   Repeatedly checking resources, comparing availability, planning meals, or evaluating food options creates additional effort. Depending on the context, this can result in stress, wasted time, unused resources, unnecessary spending, or food waste.
 
 ### Common Needs
 
-1. [Common need]
-2. [Common need]
-3. [Common need]
+1. **Easy access to relevant and contextual information.**
+   Students need important information to be easier to discover without searching through several unrelated sources. The information should also be connected to the user's current context, such as a course, schedule, available time, budget, or location.
+
+2. **Reliable information that reduces uncertainty.**
+   Users benefit from signals that help them determine whether an option can be trusted before investing time or money. Examples include verified academic resources, clear availability information, updated restaurant details, and reliable experiences from other students.
+
+3. **Low-effort support that respects individual constraints.**
+   Solutions should reduce repetitive manual work while considering factors such as available time, budget, preferences, academic context, and privacy. The interviews suggest that convenience is valuable when it does not require users to provide unnecessary information or perform additional steps.
 
 ### Relevant Differences Between Users
 
-1. [Difference]
-2. [Difference]
+1. **Participants prioritize different factors when making decisions.**
+   The academic-material participant prioritizes reliability and access to the correct resource. The scheduling participant prioritizes finding overlapping availability while maintaining some privacy. Food-related participants prioritize different combinations of time, convenience, price, freshness, and quality.
+
+2. **Participants have different levels of tolerance for effort, cost, and planning.**
+   Some users are willing to spend more money to reduce effort, while others prefer to plan their consumption more carefully. For example, one food-management participant accepts additional spending to avoid lengthy preparation, while another manages smaller quantities of food to reduce waste. Similarly, the restaurant participant is willing to pay a higher price when the perceived food quality justifies it.
+
+---
+
+### Overall Opportunity
+
+Across the interviews, a recurring opportunity is to **reduce the gap between the information students need and the moment when they need to make a decision**.
+
+The specific information differs depending on the problem — academic resources, common availability, food already available, or nearby restaurants — but the general pattern remains similar: students benefit when relevant information is easy to discover, trustworthy, contextual, and available before they invest unnecessary time, money, or effort.
+
+These findings should not be interpreted as evidence for a single predefined solution. Instead, they provide common themes that can be used as inputs for the team's brainstorming process and later compared with the situations and Journey Maps.
 
 ---
 
@@ -941,5 +957,5 @@ The video explains the proposed solution and how it emerged from the team's brai
 * [Interview 3 Video](https://uniandes-my.sharepoint.com/:v:/g/personal/d_vargasl2_uniandes_edu_co/IQC11_pI2LSVQIl6GPvBO442AQaB0Wlfxn3rb5PjfMEdCcI?e=luLPhl)
 * [Interview 4 Transcript](https://drive.google.com/file/d/1Jvzq1SOaZ0aQiCDIWAa0-XFKrJC7LmVr/view?usp=drive_link)
 * [Interview 4 Audio](https://drive.google.com/file/d/1WU6_7FF3SzFMD3WveIdc2DYmiUcg_L0O/view?usp=drive_link)
-* [Podcast Summary](ADD-LINK-HERE)
+* [Summary](https://uniandes-my.sharepoint.com/:u:/g/personal/n_espitiam_uniandes_edu_co/IQC-6QAFgmRARoLtZha0x39kAXMQ-EB1s1eyUYXobJYxMOo?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=SyjIJf)
 * [Prototype Video](ADD-LINK-HERE)
