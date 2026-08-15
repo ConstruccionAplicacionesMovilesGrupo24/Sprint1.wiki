@@ -805,34 +805,6 @@ After analyzing all interviews, the team identified the following recurring patt
 
 ---
 
-# 8. Interview Podcast Summary
-
-### Recommended Excerpt from Interview 2
-
-- **Interview:** Free-Time Schedule Matching
-- **Interviewer:** Carlos Poveda
-- **Timestamp:** 06:29–06:51
-- **Approximate duration:** 22 seconds
-- **Content:** The participant explains that a group spent approximately twenty minutes trying to find a common time before realizing that everyone was already available.
-- **Relevance:** The excerpt demonstrates unnecessary effort during schedule coordination and directly supports the opportunity to check immediate availability first.
-
-The team created a podcast-style summary containing the most relevant excerpts and findings from the interviews.
-
-**Podcast duration:** [XX:XX]
-
-**Podcast:** [Add link here]
-
-### Included Interviews
-
-* Interview 1 - Marketplace / Exchange of Academic Materials
-* Interview 2 - Free-Time Schedule Matching
-* Interview 3 - [Problem]
-* Interview 4 - Food Options Around the University
-
-<!-- TODO: The final recording must contain relevant excerpts from all interviews and remain within the required time limit. -->
-
----
-
 # 9. Brainstorming Process
 ## 9.1 Inputs
 
