@@ -756,8 +756,10 @@ The central opportunity appears at the **meal decision moment**. At this point, 
 
 # 7. Interview summary
 
+- **Podcast duration:** [03:35]
 ## Link to summary: [Summary Audio](https://uniandes-my.sharepoint.com/:u:/g/personal/n_espitiam_uniandes_edu_co/IQC-6QAFgmRARoLtZha0x39kAXMQ-EB1s1eyUYXobJYxMOo?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=SyjIJf)
 
+- **Included interviews:** Interviews 1, 2, 3, and 4
 ### Interview Podcast Summary
 
 The podcast summarizes the most relevant findings from the interviews conducted during MS2. Although the interviews explored different problems, several recurring behaviors appeared across the participants' experiences.
@@ -844,6 +846,27 @@ Here we put different ideas we had since the interviews. Also, since we had diff
 Then we use this Ideas to create a categories and make these ideas into different solutions solutions to work on the course.
 
 <img width="1324" height="751" alt="Captura de pantalla 2026-08-14 a la(s) 12 20 21 p m" src="https://github.com/user-attachments/assets/bb192584-de92-47fa-9c09-469251510966" />
+
+### Generated Solution List
+
+The following solutions were generated and organized during the Padlet brainstorming process:
+
+| # | Generated Solution | Related Problem or Opportunity |
+|---|---|---|
+| 1 | A digital assistant or chatbot that helps students discover and evaluate academic resources. | Difficulty finding reliable digital academic materials. |
+| 2 | A social marketplace where students can sell, donate, lend, or exchange academic materials. | Useful academic materials remain stored and unused after courses. |
+| 3 | A physical shop near the university supported by a mobile application for donating or exchanging materials. | Students do not know who currently needs their unused materials. |
+| 4 | A system that tracks food expiration dates and reminds students to use products before they spoil. | Groceries remain unused until they expire. |
+| 5 | Quick recipe recommendations based on available ingredients and preparation time. | Students avoid cooking when preparation requires too much time or effort. |
+| 6 | A comparison between cooking, delivery, and nearby restaurants based on time and price. | Students lack a clear way to compare realistic meal alternatives. |
+| 7 | A university food guide displaying nearby restaurants, menus, prices, opening hours, and dietary information. | Restaurant information is often discovered only after visiting the establishment. |
+| 8 | Structured student reviews describing portion size, taste, freshness, waiting time, and price-quality value. | Students cannot evaluate restaurant quality before purchasing food. |
+| 9 | A system for reselling remaining restaurant food at a reduced price near the end of the day. | Food may remain unsold while students need affordable options. |
+| 10 | CampusMeal, an integrated meal assistant combining food inventory, expiration tracking, quick recipes, nearby restaurant information, and meal comparisons. | Students must decide between using food at home and obtaining an external meal with incomplete information. |
+| 11 | A shared availability grid that displays only free time slots and highlights the options with the greatest attendance. | Students manually compare availability through separate WhatsApp messages. |
+| 12 | An “Available now?” confirmation before searching for future meeting times. | Groups may spend unnecessary time scheduling when everyone is already available. |
+| 13 | Privacy-preserving availability sharing without revealing complete calendar details. | Students want to coordinate while protecting private schedule information. |
+| 14 | An asynchronous meeting summary containing decisions, tasks, deadlines, and shared materials. | Some members cannot participate when no common meeting time exists. |
 
 
 ## 9.4 Selected Solution
@@ -941,7 +964,7 @@ The video explains the proposed solution and how it emerged from the team's brai
 | Team Member | Interview   | Analysis | Journey Map | Brainstorming | Prototype | Video |
 | ----------- | ----------- | -------- | ----------- | ------------- | --------- | ----- |
 | Natalia Espitia  | Interview 1 | ✅        | ✅           |✅          | ✅  |    ✅  |
-| [Member 2]  | Interview 2 | [ ]      | [ ]         | [ ]           | [ ]       | [ ]   |
+| Carlos Poveda | Interview 2 | ✅ |  ✅ | ✅ | ✅ | ✅ |
 | Daniel   | Interview 3 |✅      | ✅         | ✅           | ✅      | ✅   |
 | Juan Pablo Bedoya Cruz | Interview 4 | ✅      | ✅         | ✅            | ✅       | ✅   |
 
