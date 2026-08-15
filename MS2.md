@@ -923,8 +923,10 @@ The prototype is intended to validate whether users understand the proposed navi
 
 Additional prototype images:
 
-* [Image / sketch]
-* [Image / sketch]
+* 
+<img width="318" height="680" alt="image" src="https://github.com/user-attachments/assets/7672221e-917f-4bde-ba69-05d2825a715f" />
+
+* <img width="318" height="683" alt="image" src="https://github.com/user-attachments/assets/7940a91c-c1ad-4eb8-9d90-d5923fd92f41" />
 
 ## 10.3 Prototype Video
 
