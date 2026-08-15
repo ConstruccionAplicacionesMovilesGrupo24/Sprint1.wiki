@@ -835,24 +835,72 @@ Then we use this Ideas to create a categories and make these ideas into differen
 
 ## 9.4 Selected Solution
 
-**Solution:** [Selected solution]
+**Solution:** CampusMeal - Smart Meal Decision Assistant
 
-**Description:**
-[Explain the proposed solution.]
+**Description:**  
+CampusMeal is a mobile application that helps university students decide whether to prepare food they already have or obtain a meal near the university. The application brings together the information required at the main decision point identified in the Journey Map: available time, food stored at home, upcoming expiration dates, preparation effort, nearby restaurants, current menus, prices, and expected quality.
 
-**Why was it selected?**
+The application would provide four connected functions:
 
-[Explain how the interviews, situations, Journey Maps, and brainstorming process led to this solution.]
+* **Food inventory and expiration tracking:** Students can register groceries manually or by scanning a receipt, barcode, or photograph. The application highlights food that should be consumed soon and sends timely reminders before it spoils.
+* **Quick meal suggestions:** CampusMeal recommends simple meals based on available ingredients and the student's available preparation time, including options that can be completed within a 5-10 minute threshold.
+* **Nearby university food guide:** Students can explore nearby restaurants before walking to them and consult updated menus, prices, opening information, food style, portion references, and dietary characteristics.
+* **Decision comparison:** The main screen compares realistic alternatives such as “prepare with what I have,” “walk to a nearby restaurant,” or “order food.” The comparison considers preparation or travel time, estimated cost, ingredients close to expiration, and student-reported quality.
+
+After eating, the user can record a short structured evaluation of portion size, taste, freshness, waiting time, and price-quality value. This information improves future recommendations and helps other students evaluate unfamiliar restaurants.
+
+**Why was it selected?**  
+CampusMeal was selected because Interviews 3 and 4 revealed a common problem: students struggle to decide between using food they already have and buying a prepared meal. Interview 3 showed that limited time, forgotten expiration dates, and convenience can lead to food waste and unnecessary spending. Interview 4 showed that restaurant decisions are also difficult because students often lack updated information about prices, menus, portions, and quality before making a purchase.
+
+The What-How-Why situations and Journey Map confirmed that the key decision occurs when students compare preparation time, available groceries, cost, and external food options. The brainstorming process proposed features such as expiration tracking, recipe suggestions, menu and price information, cost comparisons, and reliable reviews.
+
+CampusMeal combines these ideas into a mobile solution that helps students compare their available food with nearby meal alternatives, supporting faster decisions, lower spending, reduced food waste, and more confidence when choosing where or what to eat. Its simple decision flow also makes it suitable for a low-fidelity mobile prototype.
 
 ---
 
 # 10. Low-Fidelity Prototype
 
-<!-- TODO: Complete after the brainstorming activity. -->
-
 ## 10.1 Prototype Description
 
-[Describe the low-fidelity solution/prototype.]
+The low-fidelity prototype represents the initial mobile version of **CampusMeal**, a meal-decision assistant designed for university students. Its main purpose is to help users choose among preparing food they already have, eating at a restaurant near the university, or ordering prepared food.
+
+The prototype focuses on the main decision point identified in the Journey Map. At this moment, students compare their available time, preparation effort, budget, food stored at home, expiration dates, nearby restaurants, and expected meal quality.
+
+The interface uses grayscale wireframes, simple icons, text labels, placeholders, and a limited accent color. This visual approach keeps the evaluation focused on the information architecture, navigation, screen hierarchy, and user flow.
+
+### Main Prototype Functions
+
+* **Meal decision screen:** Allows users to enter their available time and budget, review food that will expire soon, and compare cooking, nearby restaurants, and delivery.
+* **Food inventory:** Displays stored products, quantities, and expiration dates. Users can add food manually or simulate scanning a receipt, barcode, or photograph.
+* **Quick meal recommendations:** Suggests recipes based on available ingredients and the user's preparation-time limit.
+* **Nearby restaurant discovery:** Shows restaurants near the university with walking time, menus, prices, opening status, dietary information, and student ratings.
+* **Restaurant details:** Provides information about portion size, taste, freshness, waiting time, and price-quality value.
+* **Meal outcome:** Allows users to record their experience and update future recommendations.
+
+### Main User Flow
+
+The primary flow begins on the home screen, where the user enters the available time and budget. CampusMeal then compares three alternatives:
+
+1. Prepare a meal using available ingredients.
+2. Walk to a nearby restaurant.
+3. Order prepared food.
+
+If the user selects the cooking option, the prototype presents a quick recipe and allows the ingredients to be marked as used. If the user chooses a restaurant, the prototype displays nearby establishments, their current information, and a detailed restaurant view. After eating, the user can record the outcome and return to an updated home screen.
+
+Additional flows allow users to manage their food inventory, register new products, view expiration warnings, and reconsider cooking after reviewing a restaurant.
+
+### Relationship With the Research
+
+Each major screen responds to evidence collected during Interviews 3 and 4:
+
+* The food inventory and expiration warnings address groceries being forgotten until they spoil.
+* Quick recipes respond to the reported 5–10 minute preparation threshold.
+* Restaurant discovery addresses students finding food options through chance and informal recommendations.
+* Restaurant details address the lack of accessible menus, current prices, portion information, and quality references.
+* The comparison screen supports the main decision identified in the Journey Map.
+* The meal-outcome screen creates structured information that can help other students evaluate unfamiliar options.
+
+The prototype is intended to validate whether users understand the proposed navigation, comparison process, and relationship between food at home and external meal options. Detailed branding, real restaurant data, automatic recognition, recommendation algorithms, and technical integrations remain outside the scope of this initial low-fidelity version.
 
 ## 10.2 Prototype Evidence
 
@@ -875,10 +923,10 @@ The video explains the proposed solution and how it emerged from the team's brai
 
 | Team Member | Interview   | Analysis | Journey Map | Brainstorming | Prototype | Video |
 | ----------- | ----------- | -------- | ----------- | ------------- | --------- | ----- |
-| Natalia Espitia  | Interview 1 | ✅        | ✅           |✅          | [ ]       | [ ]   |
+| Natalia Espitia  | Interview 1 | ✅        | ✅           |✅          | ✅       ✅  |
 | [Member 2]  | Interview 2 | [ ]      | [ ]         | [ ]           | [ ]       | [ ]   |
-| Daniel   | Interview 3 |✅      | ✅         | ✅           | [ ]       | [ ]   |
-| Juan Pablo Bedoya Cruz | Interview 4 | ✅      | ✅         | ✅            | [ ]       | [ ]   |
+| Daniel   | Interview 3 |✅      | ✅         | ✅           | ✅      | ✅   |
+| Juan Pablo Bedoya Cruz | Interview 4 | ✅      | ✅         | ✅            | ✅       | ✅   |
 
 ---
 
