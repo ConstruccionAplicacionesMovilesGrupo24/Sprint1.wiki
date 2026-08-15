@@ -917,7 +917,9 @@ The prototype is intended to validate whether users understand the proposed navi
 
 ## 10.2 Prototype Evidence
 
-![Prototype](ADD-IMAGE-URL-HERE)
+![Prototype]
+<img width="318" height="680" alt="image" src="https://github.com/user-attachments/assets/2f080a70-52b9-428e-8860-8246dfd3e7d8" />
+
 
 Additional prototype images:
 
@@ -926,7 +928,7 @@ Additional prototype images:
 
 ## 10.3 Prototype Video
 
-**Video:** [Add link here]
+**Video:** [[Video](https://uniandes-my.sharepoint.com/:v:/g/personal/d_vargasl2_uniandes_edu_co/IQDJQwhFUae5RrByWgQMyK-FAXf4wo2kneVYQNenJAE7e4c?e=7XoQU7)]
 
 The video explains the proposed solution and how it emerged from the team's brainstorming process.
 
