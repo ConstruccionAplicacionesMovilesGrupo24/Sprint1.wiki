@@ -923,7 +923,7 @@ The video explains the proposed solution and how it emerged from the team's brai
 
 | Team Member | Interview   | Analysis | Journey Map | Brainstorming | Prototype | Video |
 | ----------- | ----------- | -------- | ----------- | ------------- | --------- | ----- |
-| Natalia Espitia  | Interview 1 | ✅        | ✅           |✅          | ✅       ✅  |
+| Natalia Espitia  | Interview 1 | ✅        | ✅           |✅          | ✅  |    ✅  |
 | [Member 2]  | Interview 2 | [ ]      | [ ]         | [ ]           | [ ]       | [ ]   |
 | Daniel   | Interview 3 |✅      | ✅         | ✅           | ✅      | ✅   |
 | Juan Pablo Bedoya Cruz | Interview 4 | ✅      | ✅         | ✅            | ✅       | ✅   |
