@@ -51,6 +51,8 @@ After eating, the user can record a short structured evaluation of portion size,
 
 **Source:** [Link to MS2 intervew](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS2#33-interview-3---smart-food-management)
 
+[Empathy Map 1](https://uniandes-my.sharepoint.com/:b:/g/personal/d_vargasl2_uniandes_edu_co/IQAH1h9GDJFKRI9beKAqVVlfAXabzDSYa-Hd7XOtoaeYC84?e=ztBKm6)
+
 **1. WHO are we empathizing with?**
 Daniel is a university student who lives off-campus with three roommates. Each roommate manages their own food completely independently — Daniel has his own dedicated fridge, not a shared one. He is the sole person responsible for buying and managing his own food, with no one else sharing that load or checking in on it.
 
