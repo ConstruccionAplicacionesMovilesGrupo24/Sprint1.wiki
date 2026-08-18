@@ -102,7 +102,34 @@ Daniel is a university student who lives off-campus with three roommates. Each r
 
 ### Empathy Map 2 — "The Campus Restaurant Decider" (based on Interview 4: Oferta Gastronómica)
 
-> TODO 
+**Source:** [Link to MS2](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS2)
+
+[Empathy Map 2](https://drive.google.com/file/d/15JdYA1Yj6Gkg65EBRHRDU5tOz8NlOkEI/view?usp=drive_link)
+
+- *1. WHO:* A university student who usually brings food from home but occasionally buys lunch near the university. When buying food, they prioritize healthy, reasonably home-style meals and judge options mainly through price and quality. They normally reserve at least one hour for lunch, often eat alone, and may know few nearby restaurants at first, learning about them through trial and classmates.
+
+- *2. GOAL (what do they need to DO):* Decide whether to eat the food they brought or buy a nearby meal. Find a suitable restaurant before spending time walking there, check current menus and prices, and judge healthiness, quality, portion, and value. They also need to discover new options without depending only on chance or trial-and-error and adapt when semester price increases make a familiar place poor value. Success means getting a healthy, satisfying meal at an acceptable price, with confidence before paying.
+
+- *3. What do they SEE:* Nearby restaurant façades, where during early semesters the first visible option may become the first restaurant they try. Menus and prices are usually available only after reaching the restaurant and asking in person. They see classmates pointing out additional places nearby and notice prices changing when a new semester begins. The real portion size, taste, and quality usually become visible only after the meal has already been purchased.
+
+- *4. What do they SAY:* Key statements that describe their decision-making process —
+  > "I usually bring my food."
+
+  > "The two main variables I consider are price and quality."
+
+  > "It has always been in person: go there and ask for the menu."
+
+  > "It starts to be expensive for what they offer."
+
+  > "If it is healthy, balanced, fresh, and tastes good, I am willing to pay."
+
+- *5. What do they DO:* Usually brings lunch from home and buys food near the university only occasionally. Sets aside at least one hour for lunch, so service speed is usually secondary. During early semesters, tries the first restaurant found and gradually learns other options from classmates. Walks to restaurants and asks for the menu in person. Compares price and quality before choosing and stops returning when a price increase no longer feels justified. Tries unfamiliar places to discover them, then evaluates taste, portion, freshness, and value after eating.
+
+- *6. What do they HEAR:* Classmates recommending alternatives nearby: "Look, there is this other place..." Restaurant staff explaining the current menu and prices in person. Word-of-mouth gradually expands the set of restaurants the student knows, while peer recommendations provide a practical reference when the area or a restaurant is unfamiliar.
+
+- *7. THINK & FEEL:*
+  - *Pains:* Uncertainty about unfamiliar restaurants because taste, portion, and value are unknown before paying. Frustration when a familiar restaurant raises prices enough to weaken the price-quality relationship. Disappointment after paying for a small, overly salty, expensive meal. Current menu information often arrives too late, after reaching the restaurant.
+  - *Gains:* Wants confidence that the meal will justify its price before walking to the restaurant or paying. Wants healthy, fresh, balanced food that fits the budget. Wants current menu and price information when choosing. Wants reliable ways to discover alternatives when a usual place changes or an unfamiliar option feels risky.
 
 ---
 
