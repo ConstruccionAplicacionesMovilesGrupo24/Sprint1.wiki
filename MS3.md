@@ -1,7 +1,5 @@
 # MS3 — Defining a Solution: Problem, Solution, Empathy Maps, and Personas
 
-> Wiki page skeleton for the MS3 deliverable (ISIS-3510, deadline Aug 22, 2026 – 5:00am GMT-5). Paste this directly into a new **MS3** page in your GitHub Wiki repo — the course only accepts GitHub Wiki Markdown, not PDF/Word/Docs. Sections marked `> TODO` still need to be written; everything else below is ready to use.
-
 ---
 
 ## 1. Brainstorming Process
