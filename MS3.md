@@ -4,7 +4,46 @@
 
 ## 1. Brainstorming Process
 
-> TODO — Describe the brainstorming process that followed MS2-C3: what smart features you explored, how they connect back to the situations/journey maps/interviews, and include evidence (screenshots of the brainstorming board, sticky notes, Miro/FigJam session, etc.).
+Since there was a correction on the MS2 feedback, here we will describe the selection criteria and the voting we used to decide the problem.
+
+|Criterion | Description|
+|--- | --- |
+Research Evidence | How strongly the idea responds to problems, behaviors, or needs identified during the interviews, situations, and Journey Maps.
+User Impact | The potential of the idea to reduce food waste, unnecessary spending, uncertainty, or effort during meal decisions.
+Feasibility | Whether the idea could realistically be designed and developed within the scope of the semester as a mobile application.
+Problem Coverage | Whether the idea addresses only one isolated pain point or supports multiple stages of the user's meal-decision process.
+Smart Feature Potential | Whether intelligent or contextual features such as recommendations, alerts, comparisons, or automated food registration could meaningfully improve the experience.
+
+### 1.2 Dot Voting
+
+After discussing the alternatives using the selection criteria, the team used Dot Voting as the final convergence technique.
+The team consists of four members. Each member received three votes, which could be distributed among the alternatives they considered most promising. This resulted in a total of 12 votes. While voting, team members considered the previously defined criteria:
+
+* Research evidence.
+* User impact.
+* Feasibility.
+* Problem coverage.
+* Smart feature potential.
+
+<img width="400" height="800" alt="WhatsApp Image 2026-08-21 at 4 32 43 PM" src="https://github.com/user-attachments/assets/cb843f85-0a6d-4c73-8b91-43c530c6427d" />
+
+The voting showed that CampusMeal - Smart Meal Decision Assistant received the strongest support, with votes from all four team members.
+
+The results were:
+
+* **CampusMeal - Smart Meal Decision Assistant:** 4 votes
+* **University Restaurant Guide:** 3 votes
+* **Food Inventory Manager:** 2 votes
+* **Recipe Recommendation App:** 2 votes
+* **Expiration Reminder App:** 1 vote
+
+The University Restaurant Guide also received considerable support because the interviews showed uncertainty around restaurant prices, menus, portions, and quality.
+
+The Food Inventory Manager and Recipe Recommendation App addressed important findings related to food waste and preparation effort.
+
+However, these alternatives focused on individual parts of the problem.
+
+CampusMeal was preferred because it could combine several of these ideas while still focusing on one central user decision.
 
 ---
 
