@@ -47,7 +47,7 @@ After eating, the user can record a short structured evaluation of portion size,
 
 ### Empathy Map 1 — "The Home Food Manager" (based on Daniel, Interview 3: Smart Food Management)
 
-**Source:** [Link to MS2 intervew](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS2#33-interview-3---smart-food-management)
+**Source:** [Link to MS2 interview](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS2#33-interview-3---smart-food-management)
 
 [Empathy Map 1](https://uniandes-my.sharepoint.com/:b:/g/personal/d_vargasl2_uniandes_edu_co/IQAH1h9GDJFKRI9beKAqVVlfAXabzDSYa-Hd7XOtoaeYC84?e=ztBKm6)
 
@@ -128,6 +128,110 @@ Daniel is a university student who lives off-campus with three roommates. Each r
 - *7. THINK & FEEL:*
   - *Pains:* Uncertainty about unfamiliar restaurants because taste, portion, and value are unknown before paying. Frustration when a familiar restaurant raises prices enough to weaken the price-quality relationship. Disappointment after paying for a small, overly salty, expensive meal. Current menu information often arrives too late, after reaching the restaurant.
   - *Gains:* Wants confidence that the meal will justify its price before walking to the restaurant or paying. Wants healthy, fresh, balanced food that fits the budget. Wants current menu and price information when choosing. Wants reliable ways to discover alternatives when a usual place changes or an unfamiliar option feels risky.
+
+---
+
+### Empathy Map 3 — "The Independent Convenience Planner"
+
+**Based on Juan, Interview 3: Smart Food Management**
+**Source:** [Link to MS2 interview](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS2#33-interview-3---smart-food-management)
+
+[Empathy Map 3](https://uniandes-my.sharepoint.com/:b:/g/personal/n_espitiam_uniandes_edu_co/IQAC7VRCFIlORr0Md_pP1TpPARIYCo-B8w1CR0rxY3wXh0w?e=y1obVm)
+
+### 1. WHO are we empathizing with?
+
+Juan is a university student who lives alone near the university and manages his food decisions independently.
+
+Unlike students who regularly prepare their main meals at home, Juan usually eats his main meals outside and only occasionally orders delivery. His grocery shopping is mainly focused on smaller foods such as fruit, nuts, snacks, coffee, and similar products that help him throughout the day.
+---
+
+### 2. What do they need to DO? (Goal)
+
+* Decide efficiently where and how to obtain a meal.
+* Find convenient food options near the university or his home.
+* Avoid unnecessary stress when ordering food.
+* Balance convenience, price, and the effort required to obtain a meal.
+* Maintain control over the amount of groceries he purchases.
+* Consume perishable food before it expires.
+* Prioritize food according to how quickly it needs to be consumed.
+* Avoid buying more food than he can realistically use.
+
+---
+
+### 3. What do they SEE?
+
+* Nearby restaurants around his home and the university.
+* Delivery applications as an alternative to physically going to restaurants.
+* Small quantities of groceries such as fruit, nuts, snacks, and coffee.
+* Walking or transportation as realistic alternatives to ordering delivery.
+* Perishable foods that need to be consumed before other products.
+* His own food inventory, which is easier to manage because he lives alone.
+
+---
+
+### 4. What do they SAY?
+
+Key statements that describe Juan's experience:
+
+> "Generally, I buy a lot of fruit, nuts, snacks, coffee, and things like that."
+
+> "I generally order maybe two deliveries a month."
+
+> "I feel that there aren't good applications, or they don't really do their job well."
+
+> "I think delivery involves much more stress than it should."
+
+> "In the case of Rappi, you have to pay memberships to get a decent service."
+
+> "The fruits I always finish long before they start getting too ripe or bad."
+
+> "I try to make a mix to use first what expires faster."
+
+---
+
+### 5. What do they DO?
+
+* Lives alone and manages his food independently.
+* Shops approximately once per week.
+* Buys relatively small quantities of groceries.
+* Mainly purchases fruit, nuts, snacks, coffee, and similar products.
+* Usually obtains his main meals outside rather than preparing them at home.
+* Orders delivery only occasionally, approximately twice per month.
+* Prefers walking or traveling to nearby restaurants instead of relying heavily on delivery applications.
+* Evaluates whether going to a restaurant may cost approximately the same as ordering delivery.
+* Finishes perishable products before they spoil.
+* Prioritizes food that expires sooner.
+* Adjusts the amount he buys according to his personal consumption habits.
+
+---
+
+### 6. What do they HEAR?
+
+This aspect was **not directly explored during the interview**.
+
+Juan did not mention recommendations from friends, classmates, family members, social media, restaurant advertisements, or online reviews as important influences on his food decisions.
+
+---
+
+### 7. What do they THINK and FEEL?
+
+#### Pains — fears, frustrations, anxieties
+
+* Delivery applications create more stress than he believes they should.
+* Paying for memberships just to obtain an acceptable level of service feels unnecessary.
+* Delivery fees and additional costs can reduce the perceived value of ordering.
+* Comparing delivery with physically going to a restaurant may require unnecessary effort.
+* He may prefer avoiding services that add complexity instead of making the meal process easier.
+
+#### Gains — wants, needs, hopes
+
+* Wants convenient access to meals without unnecessary friction.
+* Wants to maintain control over his food spending.
+* Wants to continue minimizing grocery waste.
+* Benefits from knowing which food should be consumed first.
+* Wants realistic nearby alternatives to delivery.
+* Values being able to choose between eating outside, ordering, or using what he already has.
+* Wants solutions that adapt to his existing habits rather than forcing him to completely change how he eats.
 
 ---
 
