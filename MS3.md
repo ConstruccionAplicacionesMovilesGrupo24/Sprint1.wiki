@@ -10,8 +10,6 @@
 
 ## 2. Problem Description and Decision
 
-> TODO — Explain, using a convergence/divergence technique from class (e.g., dot voting, affinity diagram, How-Now-Wow), how you narrowed the brainstormed ideas down to CampusMeal. A draft rationale you already wrote is below — expand it with the actual technique used and any voting/scoring evidence.
-
 **Why CampusMeal was selected:**
 
 CampusMeal was selected because Interviews 3 and 4 revealed a common problem: students struggle to decide between using food they already have and buying a prepared meal. Interview 3 showed that limited time, forgotten expiration dates, and convenience can lead to food waste and unnecessary spending. Interview 4 showed that restaurant decisions are also difficult because students often lack updated information about prices, menus, portions, and quality before making a purchase.
