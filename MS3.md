@@ -177,9 +177,8 @@ Daniel is a university student who lives off-campus with three roommates. Each r
 
 ### 1. WHO are we empathizing with?
 
-Juan is a university student who lives alone near the university and manages his food decisions independently.
+Juan is a university student who lives alone near the university and manages his food decisions independently. Unlike students who regularly prepare their main meals at home, Juan usually eats his main meals outside and only occasionally orders delivery. His grocery shopping is mainly focused on smaller foods such as fruit, nuts, snacks, coffee, and similar products that help him throughout the day.
 
-Unlike students who regularly prepare their main meals at home, Juan usually eats his main meals outside and only occasionally orders delivery. His grocery shopping is mainly focused on smaller foods such as fruit, nuts, snacks, coffee, and similar products that help him throughout the day.
 ---
 
 ### 2. What do they need to DO? (Goal)
