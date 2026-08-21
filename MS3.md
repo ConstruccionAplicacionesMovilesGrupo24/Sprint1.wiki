@@ -237,6 +237,21 @@ Juan did not mention recommendations from friends, classmates, family members, s
 
 ## 5. Personas 
 
-> Reminder from the rubric: teams of 6 submit at least 3 personas; teams of 5, 4, and 3 submit at least 2. Use the course's Persona template (`Sprint 1/MS3/Persona Template.html`) — basic info, demographics, and goals — once both empathy maps are finalized, since each persona should be a synthesis of one or more empathy maps.
+### Persona 1 — The Independent Meal Planner
 
-> TODO — not started yet. Suggested next step: turn Empathy Map 1 (Daniel) into Persona 1, and Empathy Map 2 into Persona 2, using the course template's three fields (Basic information, Demographics, Goals).
+This persona was derived from **Empathy Map 3** and the findings collected during **Interview 3 — Smart Food Management**.
+
+The persona represents a university student who lives independently near campus and usually obtains their main meals outside rather than cooking at home. They manage small grocery purchases carefully, rarely waste food, and value convenience when deciding where and how to eat.
+
+Their main goals are to **find convenient meal options with minimal effort**, **maintain control over food spending**, and **avoid unnecessary food waste**. At the same time, delivery applications can introduce additional stress, fees, and friction, which may make walking to a nearby restaurant more attractive.
+
+This persona complements the other food-related prospective users by representing a student who already manages groceries efficiently but still needs support when comparing nearby restaurants, delivery alternatives, cost, travel effort, and convenience.
+
+### Persona Diagram
+
+* [Persona file](https://drive.google.com/file/d/1vGQc_7r52Hq_EgYqLWZvKdXXnW-5tSZm/view?usp=sharing)
+
+
+<img width="1522" height="1637" alt="image" src="https://github.com/user-attachments/assets/3db115eb-5ea2-427f-9e05-234c98cd5582" />
+
+
