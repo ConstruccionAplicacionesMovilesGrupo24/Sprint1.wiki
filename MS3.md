@@ -271,6 +271,113 @@ Juan did not mention recommendations from friends, classmates, family members, s
 
 ---
 
+## Empathy Map 4 — The Hybrid Meal Decider
+
+This empathy map represents a composite prospective user derived from Interviews 3 and 4 and the food-decision Journey Map.
+
+**Prepared by:** Carlos Poveda
+
+**Evidence sources:**
+
+- [Interview 3 — Smart Food Management](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS2#33-interview-3---smart-food-management)
+- [Interview 4 — Food Options Around the University](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS2#34-interview-4---food-options-around-the-university)
+- [Journey Map — From Available Food to the Final Meal Outcome](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS2#62-journey-map---from-available-food-to-the-final-meal-outcome)
+
+### Empathy Map Diagram
+
+[View Empathy Map 4]([EmpathyMap4.pdf](https://github.com/user-attachments/files/31326285/EmpathyMap4.pdf))
+
+### 1. Who are we empathizing with?
+
+The Hybrid Meal Decider is a university student who must regularly choose between preparing food already available at home, eating at a restaurant near the university, or ordering a meal through a delivery application.
+
+The student has limited time and considers preparation effort, budget, food expiration dates, travel time, restaurant information, and expected quality before making a decision.
+
+### 2. What do they need to do?
+
+- Decide how to obtain their next meal.
+- Determine whether cooking is realistic within the available time.
+- Identify food that should be consumed before it expires.
+- Compare cooking, nearby restaurants, and delivery.
+- Find current menus, prices, opening hours, and walking times.
+- Avoid unnecessary spending and food waste.
+- Obtain a satisfying meal without excessive time or effort.
+
+### 3. What do they see?
+
+- Food stored at home that may remain unused.
+- Perishable products approaching their expiration dates.
+- Nearby restaurants with different prices and food options.
+- Delivery applications with additional fees.
+- Menus and prices that may only be available after visiting a restaurant.
+- Recommendations from classmates.
+- Uncertainty about portion size, freshness, taste, and value.
+
+### 4. What do they say?
+
+- “If something takes more than five or ten minutes to prepare, I probably will not do it.”
+- “Sometimes paying more feels easier than cooking.”
+- “Delivery applications create more stress than they should.”
+- “Price and quality are the two main variables I consider.”
+- “I usually have to visit the restaurant and ask for the menu.”
+
+### 5. What do they do?
+
+- Check whether food is available at home.
+- Estimate how much time and effort cooking would require.
+- Prepare simple meals when time is limited.
+- Search for recipes when more time is available.
+- Walk to nearby restaurants instead of ordering delivery.
+- Ask for menus and prices in person.
+- Compare restaurant prices with expected quality.
+- Evaluate taste, freshness, portion size, and value after eating.
+
+### 6. What do they hear?
+
+- Classmates recommending nearby restaurants.
+- Students describing their experiences with different food options.
+- Restaurant employees communicating current menus and prices.
+- Informal opinions about food quality, portions, and value.
+
+The interviews provided limited evidence about the influence of family members, advertisements, or social media.
+
+### 7. What do they think and feel?
+
+#### Thinks
+
+- “Is cooking worth the time and effort right now?”
+- “Which food should I use before it expires?”
+- “Would walking to a restaurant be easier than ordering delivery?”
+- “Does this restaurant offer enough quality for its price?”
+- “Which alternative is best for my current time and budget?”
+
+#### Feels
+
+- Uncertain when evaluating an unfamiliar restaurant.
+- Frustrated when food expires before being used.
+- Stressed by delivery fees and unreliable service.
+- Resistant to cooking when preparation appears time-consuming.
+- Disappointed when a meal has poor quality or a small portion.
+- Satisfied after finding a convenient and affordable option.
+
+### Pains
+
+- Food may be forgotten until it expires.
+- Cooking may require too much time or effort.
+- Restaurant menus and prices may be unavailable before arriving.
+- Food quality and portion size are difficult to evaluate before purchasing.
+- Delivery applications may introduce fees and unnecessary stress.
+- Comparing alternatives requires information from different sources.
+
+### Gains
+
+- Make faster and more confident meal decisions.
+- Identify food that should be consumed soon.
+- Receive quick recipe suggestions.
+- Compare cooking, restaurants, and delivery in one place.
+- Access updated menus, prices, and opening hours.
+- Reduce food waste and unnecessary spending.
+
 ## 5. Personas 
 
 ### Persona 1 — The Independent Meal Planner
