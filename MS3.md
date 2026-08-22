@@ -80,6 +80,8 @@ After eating, the user can record a short structured evaluation of portion size,
 
 ## 4. Empathy Maps
 
+> Reminder from the rubric: teams of 6 and 5 submit at least 5 empathy maps, teams of 4 at least 4, and teams of 3 at least 3. The two below cover the two interview themes (home food management and campus restaurant decisions) — add more if your team size requires it.
+
 ### Empathy Map 1 — "The Home Food Manager" (based on Daniel, Interview 3: Smart Food Management)
 
 **Source:** [Link to MS2 interview](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS2#33-interview-3---smart-food-management)
@@ -394,5 +396,25 @@ This persona complements the other food-related prospective users by representin
 
 
 <img width="1522" height="1637" alt="image" src="https://github.com/user-attachments/assets/3db115eb-5ea2-427f-9e05-234c98cd5582" />
+
+## Persona 2 — The Time-Constrained Food Manager
+
+This persona was derived from Empathy Map 1 and Interview 3 — Smart Food Management.
+
+Mateo represents a university student who lives off-campus with roommates and independently manages his groceries and meals. His food decisions are strongly affected by limited time and preparation effort.
+
+His main goals are to decide quickly what to eat, use groceries before they spoil, reduce food waste, and maintain convenience. However, he frequently forgets perishable products, considers cooking too time-consuming, and may choose prepared food even when it costs more.
+
+His principal needs include receiving expiration reminders, identifying food that should be consumed soon, and finding meals that require minimal preparation time.
+
+### Persona Diagram
+
+<img width="1522" height="1636" alt="PERSONA2 — Time-Constrained Food Manager drawio" src="https://github.com/user-attachments/assets/31b34255-949f-453d-be25-92ed067e4fa3" />
+
+
+### Evidence Sources
+
+- [Empathy Map 1 — The Home Food Manager](ADD-EMPATHY-MAP-LINK)
+- [Interview 3 — Smart Food Management](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS2#33-interview-3---smart-food-management)
 
 
