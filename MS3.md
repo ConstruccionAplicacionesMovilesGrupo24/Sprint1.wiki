@@ -4,15 +4,27 @@
 
 ## 1. Brainstorming Process
 
-Since there was a correction on the MS2 feedback, here we will describe the selection criteria and the voting we used to decide the problem.
-
-|Criterion | Description|
-|--- | --- |
-Research Evidence | How strongly the idea responds to problems, behaviors, or needs identified during the interviews, situations, and Journey Maps.
-User Impact | The potential of the idea to reduce food waste, unnecessary spending, uncertainty, or effort during meal decisions.
-Feasibility | Whether the idea could realistically be designed and developed within the scope of the semester as a mobile application.
-Problem Coverage | Whether the idea addresses only one isolated pain point or supports multiple stages of the user's meal-decision process.
-Smart Feature Potential | Whether intelligent or contextual features such as recommendations, alerts, comparisons, or automated food registration could meaningfully improve the experience.
+### 1.1 Individual Brainwriting and Idea Consolidation
+Before narrowing down to a shortlist, the team used **Individual Brainwriting followed by Group Consolidation**: each of the four team members independently wrote down rough ideas addressing the pain points found in Interview 3 (Smart Food Management) and Interview 4 (Oferta Gastronómica), and the main decision point identified in the Journey Map, before meeting as a group to cluster overlapping ideas into a shortlist.
+Each raw idea already considered a possible **smart feature** — an intelligent or contextual capability (recognition, notification, live data, or automated comparison) that could make the idea meaningfully better than a plain checklist or directory.
+|Team member | Raw idea | Interview / Journey Map evidence it responds to | Smart feature considered|
+|--- | --- | --- | ---|
+Carlos | Warn me before groceries expire | Daniel (Interview 3): "two eggs are about to go bad... I haven't touched them in two weeks" | Automatic expiration tracking from a scanned receipt/barcode/photo, with push reminders
+Carlos | Suggest something to cook with what I already have | Daniel (Interview 3): the 5–10 minute cooking threshold and the recurring waste cycle | Recipe suggestions filtered by available ingredients *and* available prep time
+Natalia | Show whether walking to a restaurant is actually worth it vs. ordering delivery | Juan (Interview 3): "I think delivery involves much more stress than it should"; compares walking cost/time to delivery cost | A simple time/cost comparison between the two options, calculated automatically
+Natalia | Stop paying for delivery memberships just to get decent service | Juan (Interview 3): Rappi membership frustration | Delivery bypass — surfacing nearby walkable alternatives instead of defaulting to delivery apps
+Juan Pablo | Live, always-current restaurant menus and prices | Interview 4: "it has always been in person: go there and ask for the menu" | Centralized, regularly-updated restaurant profiles instead of having to visit in person
+Juan Pablo | Let students rate portion, taste, and price-fairness | Interview 4: "paid for papas that were bastante costoso... y estaban saladas" | Crowd-sourced, structured post-meal ratings feeding into future recommendations
+Daniel | One screen that just tells me: cook, walk, or order | Journey Map's central decision point (comparing time, groceries, cost, and external options) | A single comparison engine that scores all three alternatives at once
+Daniel | Combine what's about to expire with what's nearby and convenient right now | Journey Map + both interviews | Contextual recommendation that cross-references expiring inventory with real-time restaurant data
+**Consolidation:** When the group compared notes, it became clear that several raw ideas were solving *fragments* of the same underlying decision from the Journey Map rather than four unrelated problems. The team grouped them into five shortlisted concepts for the next step (Dot Voting):
+* **Expiration Reminder App** — from the expiration-tracking idea alone.
+* **Recipe Recommendation App** — from the ingredient/time-based recipe idea alone.
+* **University Restaurant Guide** — from the live-menu and rating ideas.
+* **Food Inventory Manager** — a broader version of the expiration tracker, including manual/scanned registration.
+* **CampusMeal – Smart Meal Decision Assistant** — the idea that combined the comparison engine with inventory, recipes, and restaurant data into a single decision-support flow, instead of shipping four separate narrow apps.
+This consolidated shortlist is what the team then evaluated against the selection criteria below and voted on using Dot Voting.
+---
 
 ### 1.2 Dot Voting
 
@@ -79,8 +91,6 @@ After eating, the user can record a short structured evaluation of portion size,
 ---
 
 ## 4. Empathy Maps
-
-> Reminder from the rubric: teams of 6 and 5 submit at least 5 empathy maps, teams of 4 at least 4, and teams of 3 at least 3. The two below cover the two interview themes (home food management and campus restaurant decisions) — add more if your team size requires it.
 
 ### Empathy Map 1 — "The Home Food Manager" (based on Daniel, Interview 3: Smart Food Management)
 
@@ -271,7 +281,7 @@ Juan did not mention recommendations from friends, classmates, family members, s
 
 ---
 
-## Empathy Map 4 — The Hybrid Meal Decider
+### Empathy Map 4 — The Hybrid Meal Decider
 
 This empathy map represents a composite prospective user derived from Interviews 3 and 4 and the food-decision Journey Map.
 
@@ -397,7 +407,7 @@ This persona complements the other food-related prospective users by representin
 
 <img width="1522" height="1637" alt="image" src="https://github.com/user-attachments/assets/3db115eb-5ea2-427f-9e05-234c98cd5582" />
 
-## Persona 2 — The Time-Constrained Food Manager
+### Persona 2 — The Time-Constrained Food Manager
 
 This persona was derived from Empathy Map 1 and Interview 3 — Smart Food Management.
 
