@@ -412,9 +412,5 @@ His principal needs include receiving expiration reminders, identifying food tha
 <img width="1522" height="1636" alt="PERSONA2 — Time-Constrained Food Manager drawio" src="https://github.com/user-attachments/assets/31b34255-949f-453d-be25-92ed067e4fa3" />
 
 
-### Evidence Sources
-
-- [Empathy Map 1 — The Home Food Manager](ADD-EMPATHY-MAP-LINK)
-- [Interview 3 — Smart Food Management](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS2#33-interview-3---smart-food-management)
 
 
