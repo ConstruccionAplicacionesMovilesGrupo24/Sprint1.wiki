@@ -285,7 +285,7 @@ This empathy map represents a composite prospective user derived from Interviews
 
 ### Empathy Map Diagram
 
-[View Empathy Map 4][EmpathyMap4.pdf](https://github.com/user-attachments/files/31326285/EmpathyMap4.pdf)
+[View Empathy Map 4](EmpathyMap4.pdf](https://github.com/user-attachments/files/31326285/EmpathyMap4.pdf)
 
 ### 1. Who are we empathizing with?
 
