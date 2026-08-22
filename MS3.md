@@ -80,8 +80,6 @@ After eating, the user can record a short structured evaluation of portion size,
 
 ## 4. Empathy Maps
 
-> Reminder from the rubric: teams of 6 and 5 submit at least 5 empathy maps, teams of 4 at least 4, and teams of 3 at least 3. The two below cover the two interview themes (home food management and campus restaurant decisions) — add more if your team size requires it.
-
 ### Empathy Map 1 — "The Home Food Manager" (based on Daniel, Interview 3: Smart Food Management)
 
 **Source:** [Link to MS2 interview](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS2#33-interview-3---smart-food-management)
