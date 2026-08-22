@@ -411,6 +411,20 @@ His principal needs include receiving expiration reminders, identifying food tha
 
 <img width="1522" height="1636" alt="PERSONA2 — Time-Constrained Food Manager drawio" src="https://github.com/user-attachments/assets/31b34255-949f-453d-be25-92ed067e4fa3" />
 
+---
+### Persona 3 — The Quality-Conscious Campus Diner
+
+This persona was derived from **Empathy Map 2** and the findings collected during **Interview 4 — Oferta Gastronómica**.
+
+The persona represents a university student who usually brings food from home but occasionally has to decide where to eat near campus, within the roughly one-hour window they set aside for lunch. Unlike Persona 1 and Persona 2, whose central challenge is managing groceries and cooking at home, this persona's central challenge happens after leaving home: judging unfamiliar or changing restaurants without reliable, up-to-date information on menus, prices, portions, and quality.
+
+Their main goals are to make **confident meal choices near campus** and get **real value for quality food** — they need to know menus and prices before walking somewhere, and to trust a restaurant's quality before paying, since a bad choice wastes both their limited lunch time and their money. Price increases at the start of each semester, long lines at the places that are actually worth it, and the lack of any centralized way to discover or compare nearby restaurants beyond trial-and-error and classmates' word of mouth, are their main sources of friction.
+
+This persona complements Persona 1 and Persona 2 by representing the "eating near campus" side of the decision — where the other two personas already manage groceries and cooking at home in different ways, this persona needs support specifically when comparing nearby restaurants by price, quality, and value before committing time and money to them.
+
+### Persona Diagram
+* [Persona file](https://uniandes-my.sharepoint.com/:u:/g/personal/d_vargasl2_uniandes_edu_co/IQCJoJkgvbY3S7i1K8CQXBYbATwBvBoQy4hnkYQ6yGKloyU?e=LQK2HT)
+<img width="1522" height="1637" alt="Persona 3" src="https://github.com/user-attachments/assets/ba50cbc4-7aca-4c8d-b0b2-db58e0b01a86" />
 
 
 
