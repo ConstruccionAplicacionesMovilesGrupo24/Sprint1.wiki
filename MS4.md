@@ -11,5 +11,5 @@ University students often struggle to decide what and where to eat during the da
 ## Extra Analytics Persona
 
 [Persona file](https://drive.google.com/file/d/1dztIs_cBzDOU_HetdIb__foipK0UqZC9/view?usp=sharing)
-<img width="1796" height="1882" alt="Analytical_Persona" src="https://github.com/user-attachments/assets/8613bb03-2dd0-40b2-8e09-0dd5218612d8" />
+<img width="1224" height="1882" alt="Analytical_Persona" src="https://github.com/user-attachments/assets/8613bb03-2dd0-40b2-8e09-0dd5218612d8" />
 
