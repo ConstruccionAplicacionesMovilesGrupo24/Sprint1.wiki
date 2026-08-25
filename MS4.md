@@ -32,7 +32,7 @@ University students often struggle to decide what and where to eat during the da
 
 ### Problem and Solution Statement
 
-CampusMeal addresses the difficulty university students experience when deciding whether to prepare food they already have, walk to a nearby restaurant, or order a meal. Students often make this decision with limited time and fragmented information about their food inventory, expiration dates, restaurant menus, prices, travel time, and expected quality.
+CampusMeal addresses the difficulty university students experience when deciding whether to prepare food they already have, walk to a nearby restaurant, or order a meal. Students often make this decision with limited time and fragmented information about their food inventory, expiration dates, restaurant menus, prices, time, and expected quality.
 
 CampusMeal focuses on university students and provides a contextual meal-decision assistant intended to reduce food waste, unnecessary spending, uncertainty, and decision effort.
 
