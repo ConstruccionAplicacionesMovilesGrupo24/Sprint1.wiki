@@ -29,7 +29,6 @@ University students often struggle to decide what and where to eat during the da
  
 ## Context Canvas
 
-The CampusMeal Context Canvas connects the personas, application features, mobile-device interactions, backend services, and constraints required by the proposed solution.
 
 ### Problem and Solution Statement
 
