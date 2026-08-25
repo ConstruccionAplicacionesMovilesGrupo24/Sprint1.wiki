@@ -191,3 +191,13 @@ The CampusMeal VD Map follows the course structure:
 | BQ8 | Recommendation impressions, explanation type, selections, user context | Calculate selection rate for each explanation and compare by context | Explanation-effectiveness bar chart |
 | BQ9 | Anonymized searches and selections, categories, prices, times, campus zones | Remove identifiers; aggregate demand by category, price range, time, and coarse zone | Partner demand report and heat map |
 | BQ10 | Anonymized demand, restaurant supply, categories, zones, preferences | Aggregate demand and supply; calculate demand-supply gaps; rank alternatives | User recommendations and authorized partner opportunity dashboard |
+
+### VD Map Data Availability
+
+All raw-data sources are either generated through CampusMeal interactions or obtained through public or authorized restaurant and map services.
+
+Continuous arrows in the VD Map represent data sources already available through the proposed solution. Dotted arrows represent external or partner sources whose availability must still be validated.
+
+[View the editable VD Map](ADD-EDITABLE-VD-MAP-LINK)
+
+![CampusMeal VD Map](ADD-VD-MAP-IMAGE-LINK)
