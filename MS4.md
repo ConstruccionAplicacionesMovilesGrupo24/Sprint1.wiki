@@ -175,5 +175,19 @@ The business questions were classified according to the framework presented in t
 
 ## VD Map
  
-_TO-DO_
+The CampusMeal VD Map follows the course structure:
 
+**Raw Data → Aggregation or Processing → Visualization → Business Question**
+
+| BQ | Raw Data | Processing | Visualization |
+|---|---|---|---|
+| BQ1 | Crash logs, loading times, device model, OS version, app version | Group by device and version; calculate crash rate and 95th-percentile loading time; filter values above the thresholds | Internal performance table and trend chart |
+| BQ2 | Inventory, expiration dates, quantities, consumption status | Calculate remaining days; filter items expiring within three days; sort by expiration | User expiration-warning list and push notification |
+| BQ3 | Inventory, preferences, time limit, recipe requirements | Filter recipes by ingredients, dietary compatibility, and preparation time; rank matches | Ranked recipe cards |
+| BQ4 | User location, available time, budget, dietary preferences, restaurant menus and hours | Filter open restaurants; estimate walking time; filter by budget and diet; rank results | Restaurant map and ranked list |
+| BQ5 | Preparation time, travel time, delivery time, cost, inventory, expiration risk | Calculate estimated time and cost for each alternative; prioritize expiring food; rank alternatives | Cook/walk/order comparison screen |
+| BQ6 | Feature events, user IDs, monthly-active-user records | Count monthly use per feature and user; calculate percentage below the usage threshold | Feature-adoption dashboard |
+| BQ7 | Registration starts, completions, abandonment events, errors, registration method | Calculate completion, abandonment, and error rates by method | Registration funnel chart |
+| BQ8 | Recommendation impressions, explanation type, selections, user context | Calculate selection rate for each explanation and compare by context | Explanation-effectiveness bar chart |
+| BQ9 | Anonymized searches and selections, categories, prices, times, campus zones | Remove identifiers; aggregate demand by category, price range, time, and coarse zone | Partner demand report and heat map |
+| BQ10 | Anonymized demand, restaurant supply, categories, zones, preferences | Aggregate demand and supply; calculate demand-supply gaps; rank alternatives | User recommendations and authorized partner opportunity dashboard |
