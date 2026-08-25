@@ -27,7 +27,134 @@ University students often struggle to decide what and where to eat during the da
 | 8 | "I repeatedly spend time comparing similar food options because the information I find does not take into account my usual budget, preferred food quality, health preferences, and past choices." | I mentally compare the same factors each time, reuse restaurants that worked before, or search several apps until I find an acceptable option. | A personalized recommendation system that learns from previous decisions and lets the user set priorities such as budget, distance, quality, healthiness, preparation time, and home-style food, then ranks the available alternatives according to the current context. |
 ## Context Canvas
  
-_TO-DO_
+## Context Canvas
+
+The CampusMeal Context Canvas connects the personas, application features, mobile-device interactions, backend services, and constraints required by the proposed solution.
+
+### Problem and Solution Statement
+
+CampusMeal addresses the difficulty university students experience when deciding whether to prepare food they already have, walk to a nearby restaurant, or order a meal. Students often make this decision with limited time and fragmented information about their food inventory, expiration dates, restaurant menus, prices, travel time, and expected quality.
+
+CampusMeal focuses on university students and provides a contextual meal-decision assistant intended to reduce food waste, unnecessary spending, uncertainty, and decision effort.
+
+### Personas and Top Features
+
+#### Time-Constrained Food Manager
+
+Given that the user has limited preparation time, they want to receive quick meal suggestions using available ingredients so they can avoid unnecessary spending and food waste.  
+**Interaction:** Tapping a recommendation and swiping through recipe alternatives.
+
+#### Independent Meal Planner
+
+Given that the user independently manages food and usually obtains meals outside, they want to compare nearby restaurants, delivery, and available food so they can select the most convenient option.  
+**Interaction:** Setting time and budget filters and selecting an alternative.
+
+#### Campus Restaurant Decider
+
+Given that the user does not know all nearby food options, they want to review current menus, prices, walking times, and structured student ratings before visiting a restaurant.  
+**Interaction:** Browsing a map, applying filters, and opening restaurant details.
+
+#### Analytics Persona
+
+The analytics persona needs to monitor application performance, feature adoption, recommendation effectiveness, food-waste outcomes, and aggregated demand patterns so that product and partnership decisions can be supported with evidence.  
+**Interaction:** Reviewing dashboards, filtering reports, and comparing indicators.
+
+### Environmental Conditions
+
+CampusMeal may be used:
+
+- During short breaks between classes.
+- While walking through or around the university.
+- In crowded or noisy environments.
+- Under direct sunlight or low-light conditions.
+- With limited or unstable internet connectivity.
+- When the user has limited attention and needs a fast decision.
+- At home while checking available food.
+- Near restaurants while comparing alternatives.
+
+### Other Applications
+
+CampusMeal may interact with:
+
+- A map application for location, distance, and walking routes.
+- A camera application for barcode, receipt, or food-image capture.
+- A notification service for expiration and meal reminders.
+- A browser or external restaurant page when additional public information is required.
+
+### Information Stored on the Device
+
+- Authentication session information.
+- User preferences and dietary restrictions.
+- Cached food inventory and expiration warnings.
+- Recently viewed restaurants and recommendations.
+- Pending inventory updates created while offline.
+- Cached menus and restaurant details.
+- Notification preferences.
+
+Sensitive information should be minimized and protected using platform-secure storage.
+
+### Information Queried from the Device
+
+- Approximate location, with permission.
+- Current date and time.
+- Camera input, with permission.
+- Network-connectivity status.
+- Device and operating-system version for telemetry.
+- Notification permission and delivery status.
+
+### Differentiation
+
+CampusMeal differs from traditional recipe, inventory, restaurant, and delivery applications because it connects food already available at home with external meal alternatives in one contextual decision.
+
+Instead of treating inventory management, recipes, restaurant discovery, and delivery as separate processes, CampusMeal compares them according to the user's available time, budget, preferences, location, and food-expiration risk.
+
+### Backend Services
+
+| Service | Purpose | Interface |
+|---|---|---|
+| Authentication and user-profile service | Manage accounts, preferences, consent, and dietary information. | REST API over HTTPS |
+| Food-inventory service | Store products, quantities, expiration dates, and consumption outcomes. | REST API over HTTPS |
+| Recommendation engine | Rank recipes, restaurants, and meal alternatives according to context. | REST API over HTTPS |
+| Recipe catalog | Provide ingredients, preparation times, instructions, and dietary classifications. | REST API over HTTPS |
+| Restaurant-information service | Provide restaurant locations, menus, prices, opening hours, and categories. | REST API over HTTPS |
+| Map and travel-time service | Estimate walking distance and travel time. | Public map API or mobile SDK |
+| Review and rating service | Store structured user evaluations of price, quality, portion, freshness, and waiting time. | REST API over HTTPS |
+| Notification service | Deliver expiration and contextual meal reminders. | Push-notification API |
+| Analytics service | Process telemetry, feature usage, recommendation outcomes, and anonymized demand patterns. | Event API and analytics dashboard |
+| Image and barcode-processing service | Interpret receipts, barcodes, or photographs used for food registration. | REST or code API |
+
+### Persona Constraints
+
+- Limited time and attention.
+- Different budgets and dietary needs.
+- Users may reject complex food-registration processes.
+- Privacy concerns regarding location, diet, and consumption behavior.
+- Users may not consistently update their inventories.
+
+### Application and Device Constraints
+
+- Limited or unstable connectivity.
+- Location and camera permissions may be denied.
+- Menus and prices may become outdated.
+- GPS and travel-time estimates may be inaccurate.
+- Battery, storage, and network usage should remain limited.
+- Cached data must clearly display its last update time.
+- The interface must remain usable under outdoor lighting and time pressure.
+
+### Backend Constraints
+
+- Restaurant information may not be available through standardized APIs.
+- Recommendation quality depends on complete and current data.
+- Image and receipt recognition may produce incorrect results.
+- Analytics data must be anonymized and access-controlled.
+- External map and notification services may fail or impose usage limits.
+- Partner information must be validated and updated regularly.
+
+### Visual Artifact
+
+[View the editable Context Canvas](ADD-EDITABLE-CONTEXT-CANVAS-LINK)
+
+![CampusMeal Context Canvas](ADD-CONTEXT-CANVAS-IMAGE-LINK)
  
 ## Business Questions
 
