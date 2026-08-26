@@ -1,7 +1,10 @@
 # Wiki for all work related to Sprint 1 of the Mobile Application Development course ISIS-3510 for the period 202620
+
 ## Links for the mini-sprints:
-[MS2](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS2)
-[MS3](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS3)
-[MS4](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS4)
+* [MS2](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS2)
+
+* [MS3](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS3)
+
+* [MS4](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS4)
 
 
