@@ -28,7 +28,7 @@ University students often struggle to decide what and where to eat during the da
 
 ## Context Canvas
 
-[Canvas file]()
+[Canvas file](https://drive.google.com/file/d/1lYZ0Yo0SPaxOVtlNF-7wFc0E_xXrMFoN/view?usp=sharing)
 
 <img width="1600" height="884" alt="WhatsApp Image 2026-08-26 at 9 16 04 AM" src="https://github.com/user-attachments/assets/1d738416-bfda-4a54-a4c8-aff3910afbb7" />
 
@@ -150,12 +150,6 @@ Instead of treating inventory management, recipes, restaurant discovery, and del
 - Analytics data must be anonymized and access-controlled.
 - External map and notification services may fail or impose usage limits.
 - Partner information must be validated and updated regularly.
-
-### Visual Artifact
-
-[View the editable Context Canvas](ADD-EDITABLE-CONTEXT-CANVAS-LINK)
-
-![CampusMeal Context Canvas](ADD-CONTEXT-CANVAS-IMAGE-LINK)
  
 ## Business Questions
 
