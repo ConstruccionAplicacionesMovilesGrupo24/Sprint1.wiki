@@ -25,10 +25,8 @@ University students often struggle to decide what and where to eat during the da
 | 6 | "I sometimes have food at home that I could use, but I forget what I have or when it will expire until it is too late and I end up throwing it away." | I try to remember what is in the fridge, occasionally check expiration dates manually, or notice ingredients only when I am about to cook. | A lightweight food inventory that tracks ingredients and expiration dates, sends alerts for items that should be used soon, and gives those ingredients priority when suggesting meals. |
 | 7 | "Even when I know what ingredients I have at home, I may still buy food because figuring out what I can prepare quickly takes too much effort." | I improvise a familiar meal, search recipes manually using individual ingredients, prepare the easiest thing I remember, or decide to buy something instead. | A smart recipe generator that combines the user's available ingredients with their available preparation time and prioritizes simple meals that use ingredients close to expiration. |
 | 8 | "I repeatedly spend time comparing similar food options because the information I find does not take into account my usual budget, preferred food quality, health preferences, and past choices." | I mentally compare the same factors each time, reuse restaurants that worked before, or search several apps until I find an acceptable option. | A personalized recommendation system that learns from previous decisions and lets the user set priorities such as budget, distance, quality, healthiness, preparation time, and home-style food, then ranks the available alternatives according to the current context. |
-## Context Canvas
- 
-## Context Canvas
 
+## Context Canvas
 
 ### Problem and Solution Statement
 
