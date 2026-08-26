@@ -28,6 +28,10 @@ University students often struggle to decide what and where to eat during the da
 
 ## Context Canvas
 
+[Canvas file]()
+
+<img width="1600" height="884" alt="WhatsApp Image 2026-08-26 at 9 16 04 AM" src="https://github.com/user-attachments/assets/1d738416-bfda-4a54-a4c8-aff3910afbb7" />
+
 ### Problem and Solution Statement
 
 CampusMeal addresses the difficulty university students experience when deciding whether to prepare food they already have, walk to a nearby restaurant, or order a meal. Students often make this decision with limited time and fragmented information about their food inventory, expiration dates, restaurant menus, prices, time, and expected quality.
