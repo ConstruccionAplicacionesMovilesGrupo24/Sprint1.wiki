@@ -197,5 +197,5 @@ Continuous arrows in the VD Map represent data sources already available through
 
 <img width="2552" height="1313" alt="VD map drawio" src="https://github.com/user-attachments/assets/6881c8d4-ecf6-406b-b5a4-238eb926d106" />
 
-
+[VD map.drawio.pdf](https://github.com/user-attachments/files/31557448/VD.map.drawio.pdf)
 
