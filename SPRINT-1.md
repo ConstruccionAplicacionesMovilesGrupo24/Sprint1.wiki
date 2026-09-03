@@ -41,6 +41,44 @@ After eating, the user can record a short structured evaluation of portion size,
 
 ### 1.3 Revenue Model and Business Model
 
+#### Business Model
+
+CampusMeal operates as a multi-sided digital platform that connects university students with restaurants and food providers located around campus. Students receive support for choosing among cooking with available ingredients, walking to a nearby restaurant, or ordering food. Restaurant partners receive a channel for publishing reliable information, reaching relevant customers, and understanding aggregated demand patterns.
+
+The core student experience remains free. This approach reduces adoption barriers for a price-sensitive university population and helps the application build the activity required for useful reviews, recommendations, and demand insights. Restaurants may create a basic profile and maintain essential information such as their location, opening hours, menu items, prices, and availability. Paid partner services provide additional visibility, profile-management tools, promotional options and analytics.
+
+The model creates the following value cycle:
+
+1. Restaurants provide current menus, prices, opening hours, availability, and dietary information.
+2. Students use this information to compare meal alternatives and contribute structured reviews after eating.
+3. CampusMeal processes interactions and feedback to improve recommendations and generate anonymized and aggregated demand indicators.
+4. Restaurant partners use these indicators to adjust menus, prices, schedules, and promotions.
+5. Better information and greater restaurant participation increase the usefulness of CampusMeal for students.
+
+| Participant | Value Received | Main Contribution |
+|---|---|---|
+| University students | Free meal comparisons, expiration reminders, quick recipes, updated restaurant information, and recommendations adapted to their time, budget, and preferences. | Inventory information, preferences, searches, selections, and structured restaurant reviews. |
+| Restaurant partners | Greater visibility among nearby students, direct control over published information, promotional tools, and access to aggregated demand insights. | Updated menus, prices, availability, opening hours, and payments for optional services. |
+| CampusMeal | Recurring partner revenue and the information required to improve the service. | Platform operation, recommendation tools, data processing, moderation, security, and partner support. |
+| Universities or campus programs | Information that may support student well-being and food-waste initiatives. | Possible institutional partnerships, communication channels, and support for campus adoption. |
+
+The principal activities include maintaining the mobile application and backend services, validating restaurant information, moderating reviews, improving the recommendation engine, supporting partner accounts, and protecting user data. The main costs include software development, cloud infrastructure, map and notification services, data storage, moderation, security, and restaurant onboarding.
+
+#### Revenue Model
+
+CampusMeal follows a freemium B2B model. Students use the essential application functions without payment, while participating restaurants pay for optional commercial and analytical services.
+
+| Revenue Stream | Paying Customer | Paid Offering | Role in the Model |
+|---|---|---|---|
+| Restaurant partner subscription | Restaurants near the university | Verified profile, menu-management tools, update history, performance indicators, demand trends, and enhanced partner support. | Primary recurring revenue stream. |
+| Sponsored promotions | Restaurant partners | Clearly labeled, time-limited offers displayed to students whose location, budget, and dietary filters match the promotion. | Secondary campaign-based revenue stream. |
+| Aggregated analytics service | Restaurants or food-service groups | Dashboards and periodic reports about anonymized demand by campus zone, time range, meal category, and price range. | Higher-value B2B service connected to the Analytics Persona and business questions. |
+| Institutional partnerships | Universities or student well-being and sustainability programs | Campus-level implementation, communication campaigns, and aggregate reports about adoption and food-waste outcomes. | Optional future revenue stream for expansion to additional campuses. |
+
+Basic restaurant participation remains free because updated menus and prices are essential to the student experience. Paid plans provide additional management, visibility, promotion, and analytics capabilities. Prices and package limits must be validated through interviews with restaurant owners before implementation.
+
+Sponsored content must be visibly identified and displayed separately from the organic recommendation ranking. Restaurant payments cannot override a student's budget, dietary restrictions, available time, or food-expiration priorities. Analytics products use aggregated and anonymized information, apply minimum group-size thresholds, and exclude individual consumption histories, precise movement traces, and identifiable personal profiles.
+
 > **FALTA COMPLETAR - VER ISSUE [#16](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/issues/16)**
 
 ### 1.4 Value Proposition
