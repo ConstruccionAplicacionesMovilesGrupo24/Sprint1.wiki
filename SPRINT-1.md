@@ -24,14 +24,14 @@ CampusMeal combines these ideas into a mobile solution that helps students compa
 
 ### 1.2 Proposed Solution
 
-#### Selected Solution: CampusMeal â€” Smart Meal Decision Assistant
+#### Selected Solution: CampusMeal - Smart Meal Decision Assistant
 
 CampusMeal is a mobile application that helps university students decide whether to prepare food they already have or obtain a meal near the university. The application brings together the information required at the main decision point identified in the Journey Map: available time, food stored at home, upcoming expiration dates, preparation effort, nearby restaurants, current menus, prices, and expected quality.
 
 The application would provide four connected functions:
 
 - **Food inventory and expiration tracking:** Students can register groceries manually or by scanning a receipt, barcode, or photograph. The application highlights food that should be consumed soon and sends timely reminders before it spoils.
-- **Quick meal suggestions:** CampusMeal recommends simple meals based on available ingredients and the student's available preparation time, including options that can be completed within a 5â€“10 minute threshold.
+- **Quick meal suggestions:** CampusMeal recommends simple meals based on available ingredients and the student's available preparation time, including options that can be completed within a 5-10 minute threshold.
 - **Nearby university food guide:** Students can explore nearby restaurants before walking to them and consult updated menus, prices, opening information, food style, portion references, and dietary characteristics.
 - **Decision comparison:** The main screen compares realistic alternatives such as "prepare with what I have," "walk to a nearby restaurant," or "order food." The comparison considers preparation or travel time, estimated cost, ingredients close to expiration, and student-reported quality.
 
@@ -199,9 +199,9 @@ For a group of four, the required set is at least two prospective personas and o
 
 ### 4.1 Prospective Personas
 
-#### Persona 1 â€” The Independent Meal Planner
+#### Persona 1 - The Independent Meal Planner
 
-This persona was derived from **Empathy Map 3** and the findings collected during **Interview 3 â€” Smart Food Management**.
+This persona was derived from **Empathy Map 3** and the findings collected during **Interview 3 - Smart Food Management**.
 
 The persona represents a university student who lives independently near campus and usually obtains their main meals outside rather than cooking at home. They manage small grocery purchases carefully, rarely waste food, and value convenience when deciding where and how to eat.
 
@@ -218,7 +218,7 @@ This persona complements the other food-related prospective users by representin
 
 #### Persona 2 The Time-Constrained Food Manager
 
-This persona was derived from Empathy Map 1 and Interview 3 â€” Smart Food Management.
+This persona was derived from Empathy Map 1 and Interview 3 - Smart Food Management.
 
 Mateo represents a university student who lives off-campus with roommates and independently manages his groceries and meals. His food decisions are strongly affected by limited time and preparation effort.
 
@@ -228,18 +228,18 @@ His principal needs include receiving expiration reminders, identifying food tha
 
 ##### Persona Diagram
 
-<img width="1522" height="1636" alt="PERSONA2 â€” Time-Constrained Food Manager drawio" src="https://github.com/user-attachments/assets/31b34255-949f-453d-be25-92ed067e4fa3" />
+<img width="1522" height="1636" alt="PERSONA2 - Time-Constrained Food Manager drawio" src="https://github.com/user-attachments/assets/31b34255-949f-453d-be25-92ed067e4fa3" />
 
 ---
 #### Persona 3 The Quality-Conscious Campus Diner
 
-This persona was derived from **Empathy Map 2** and the findings collected during **Interview 4 â€” Oferta GastronÃ³mica**.
+This persona was derived from **Empathy Map 2** and the findings collected during **Interview 4 - Oferta GastronÃ³mica**.
 
 The persona represents a university student who usually brings food from home but occasionally has to decide where to eat near campus, within the roughly one-hour window they set aside for lunch. Unlike Persona 1 and Persona 2, whose central challenge is managing groceries and cooking at home, this persona's central challenge happens after leaving home: judging unfamiliar or changing restaurants without reliable, up-to-date information on menus, prices, portions, and quality.
 
-Their main goals are to make **confident meal choices near campus** and get **real value for quality food** â€” they need to know menus and prices before walking somewhere, and to trust a restaurant's quality before paying, since a bad choice wastes both their limited lunch time and their money. Price increases at the start of each semester, long lines at the places that are actually worth it, and the lack of any centralized way to discover or compare nearby restaurants beyond trial-and-error and classmates' word of mouth, are their main sources of friction.
+Their main goals are to make **confident meal choices near campus** and get **real value for quality food** - they need to know menus and prices before walking somewhere, and to trust a restaurant's quality before paying, since a bad choice wastes both their limited lunch time and their money. Price increases at the start of each semester, long lines at the places that are actually worth it, and the lack of any centralized way to discover or compare nearby restaurants beyond trial-and-error and classmates' word of mouth, are their main sources of friction.
 
-This persona complements Persona 1 and Persona 2 by representing the "eating near campus" side of the decision â€” where the other two personas already manage groceries and cooking at home in different ways, this persona needs support specifically when comparing nearby restaurants by price, quality, and value before committing time and money to them.
+This persona complements Persona 1 and Persona 2 by representing the "eating near campus" side of the decision - where the other two personas already manage groceries and cooking at home in different ways, this persona needs support specifically when comparing nearby restaurants by price, quality, and value before committing time and money to them.
 
 ##### Persona Diagram
 * [Persona file](https://uniandes-my.sharepoint.com/:u:/g/personal/d_vargasl2_uniandes_edu_co/IQCJoJkgvbY3S7i1K8CQXBYbATwBvBoQy4hnkYQ6yGKloyU?e=LQK2HT)
@@ -257,60 +257,60 @@ For a group of four, the required set is at least three empathy maps. Each map m
 
 > **FALTA COMPLETAR - VER ISSUE [#19](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/issues/19)**
 
-### Empathy Map 1 â€” "The Home Food Manager" (based on Daniel, Interview 3: Smart Food Management)
+### Empathy Map 1 - "The Home Food Manager" (based on Daniel, Interview 3: Smart Food Management)
 
 **Source:** [Link to MS2 interview](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS2#33-interview-3---smart-food-management)
 
 [Empathy Map 1](https://uniandes-my.sharepoint.com/:b:/g/personal/d_vargasl2_uniandes_edu_co/IQAH1h9GDJFKRI9beKAqVVlfAXabzDSYa-Hd7XOtoaeYC84?e=ztBKm6)
 
 **1. WHO are we empathizing with?**
-Daniel is a university student who lives off-campus with three roommates. Each roommate manages their own food completely independently â€” Daniel has his own dedicated fridge, not a shared one. He is the sole person responsible for buying and managing his own food, with no one else sharing that load or checking in on it.
+Daniel is a university student who lives off-campus with three roommates. Each roommate manages their own food completely independently - Daniel has his own dedicated fridge, not a shared one. He is the sole person responsible for buying and managing his own food, with no one else sharing that load or checking in on it.
 
 **2. What do they need to DO? (Goal)**
-- Decide, in the moment he's hungry, whether to cook with what he already has or spend money to get food elsewhere â€” a decision that repeats several times a week.
+- Decide, in the moment he's hungry, whether to cook with what he already has or spend money to get food elsewhere - a decision that repeats several times a week.
 - Notice which food is about to spoil *before* it does, since he currently forgets about it until it's too late.
-- Get to a meal within a short personal effort window â€” he applies an informal "5â€“10 minute" threshold for how long he's willing to cook.
+- Get to a meal within a short personal effort window - he applies an informal "5-10 minute" threshold for how long he's willing to cook.
 - Success = eating something quickly, spending only what he intended to, and not later discovering food he paid for has gone to waste.
 
 **3. What do they SEE?**
 - His own fridge holding items that have sat untouched for about two weeks (two eggs about to spoil, several vegetables).
-- His roommates each handling their food completely separately â€” no shared visibility into what anyone has or what's about to expire.
+- His roommates each handling their food completely separately - no shared visibility into what anyone has or what's about to expire.
 - Recipes he looks up occasionally when he has time, often complemented with ChatGPT.
-- *Not covered in the interview:* what he sees in terms of nearby restaurant menus, prices, or offers â€” a gap worth validating with follow-up questions.
+- *Not covered in the interview:* what he sees in terms of nearby restaurant menus, prices, or offers - a gap worth validating with follow-up questions.
 
 **4. What do they SAY?**
-- "There's an invisible barrier for me â€” if something takes too long to make, I just don't do it."
+- "There's an invisible barrier for me - if something takes too long to make, I just don't do it."
 - "More than half of what I buy can easily go bad."
 - Asked if he'd rather spend extra money for the comfort of not cooking: **"Definitely, definitely."**
-- "Two eggs are about to go bad â€” they've been sitting there for about two weeks and I haven't touched them."
+- "Two eggs are about to go bad - they've been sitting there for about two weeks and I haven't touched them."
 
 **5. What do they DO?**
-- Buys groceries irregularly, roughly every week and a half depending on the point in the semester â€” and this semester he hasn't grocery-shopped at all.
+- Buys groceries irregularly, roughly every week and a half depending on the point in the semester - and this semester he hasn't grocery-shopped at all.
 - Lets perishables (eggs, vegetables) sit until they spoil instead of using them in time.
 - When he has time: looks up a recipe and complements it with ChatGPT.
-- When he doesn't: makes something very simple â€” a side of vegetables plus a protein, cooked in the air fryer.
+- When he doesn't: makes something very simple - a side of vegetables plus a protein, cooked in the air fryer.
 - Chooses to spend extra money on convenience (eating out) instead of cooking when time-pressured, even when it isn't actually cheaper or faster.
 - Eventually stops buying groceries mid-semester after recognizing the pattern isn't working for him.
 
 **6. What do they HEAR?**
-- Not directly addressed in the interview â€” Daniel doesn't mention advice or comments from roommates, friends, or media about food management. Worth probing in a follow-up interview.
-- Lightly inferable from context: each roommate "just has their own fridge," reinforcing that food management is treated as an individual, unsupervised responsibility in his household â€” nobody checks in on anyone else's food.
+- Not directly addressed in the interview - Daniel doesn't mention advice or comments from roommates, friends, or media about food management. Worth probing in a follow-up interview.
+- Lightly inferable from context: each roommate "just has their own fridge," reinforcing that food management is treated as an individual, unsupervised responsibility in his household - nobody checks in on anyone else's food.
 
 **7. What do they THINK and FEEL?**
 
 *Pains (fears, frustrations, anxieties)*
 - Frustration and mild guilt about wasting more than half of what he buys.
 - Feels stuck in a cycle he recognizes but hasn't managed to break.
-- Time pressure feels like a hard wall: anything estimated at more than 5â€“10 minutes gets skipped, even when the paid alternative costs about the same in time or money.
+- Time pressure feels like a hard wall: anything estimated at more than 5-10 minutes gets skipped, even when the paid alternative costs about the same in time or money.
 
 *Gains (wants, needs, hopes)*
 - Wants a fast, low-effort way to decide what to eat without having to think it through from scratch.
 - Wants to stop losing money on groceries he never gets to use.
-- Wants convenience without the guilt of waste â€” something that works *with* his real time constraints instead of assuming he'll change them.
+- Wants convenience without the guilt of waste - something that works *with* his real time constraints instead of assuming he'll change them.
 
 ---
 
-### Empathy Map 2 â€” "The Campus Restaurant Decider" (based on Interview 4: Oferta GastronÃ³mica)
+### Empathy Map 2 - "The Campus Restaurant Decider" (based on Interview 4: Oferta GastronÃ³mica)
 
 **Source:** [Link to MS2](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS2)
 
@@ -322,7 +322,7 @@ Daniel is a university student who lives off-campus with three roommates. Each r
 
 - *3. What do they SEE:* Nearby restaurant faÃ§ades, where during early semesters the first visible option may become the first restaurant they try. Menus and prices are usually available only after reaching the restaurant and asking in person. They see classmates pointing out additional places nearby and notice prices changing when a new semester begins. The real portion size, taste, and quality usually become visible only after the meal has already been purchased.
 
-- *4. What do they SAY:* Key statements that describe their decision-making process â€”
+- *4. What do they SAY:* Key statements that describe their decision-making process -
   > "I usually bring my food."
 
   > "The two main variables I consider are price and quality."
@@ -343,7 +343,7 @@ Daniel is a university student who lives off-campus with three roommates. Each r
 
 ---
 
-### Empathy Map 3 â€” "The Independent Convenience Planner"
+### Empathy Map 3 - "The Independent Convenience Planner"
 
 **Based on Juan, Interview 3: Smart Food Management**
 **Source:** [Link to MS2 interview](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS2#33-interview-3---smart-food-management)
@@ -426,7 +426,7 @@ Juan did not mention recommendations from friends, classmates, family members, s
 
 #### 7. What do they THINK and FEEL?
 
-##### Pains â€” fears, frustrations, anxieties
+##### Pains - fears, frustrations, anxieties
 
 * Delivery applications create more stress than he believes they should.
 * Paying for memberships just to obtain an acceptable level of service feels unnecessary.
@@ -434,7 +434,7 @@ Juan did not mention recommendations from friends, classmates, family members, s
 * Comparing delivery with physically going to a restaurant may require unnecessary effort.
 * He may prefer avoiding services that add complexity instead of making the meal process easier.
 
-##### Gains â€” wants, needs, hopes
+##### Gains - wants, needs, hopes
 
 * Wants convenient access to meals without unnecessary friction.
 * Wants to maintain control over his food spending.
@@ -446,7 +446,7 @@ Juan did not mention recommendations from friends, classmates, family members, s
 
 ---
 
-### Empathy Map 4 â€” The Hybrid Meal Decider
+### Empathy Map 4 - The Hybrid Meal Decider
 
 This empathy map represents a composite prospective user derived from Interviews 3 and 4 and the food-decision Journey Map.
 
@@ -454,9 +454,9 @@ This empathy map represents a composite prospective user derived from Interviews
 
 **Evidence sources:**
 
-- [Interview 3 â€” Smart Food Management](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS2#33-interview-3---smart-food-management)
-- [Interview 4 â€” Food Options Around the University](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS2#34-interview-4---food-options-around-the-university)
-- [Journey Map â€” From Available Food to the Final Meal Outcome](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS2#62-journey-map---from-available-food-to-the-final-meal-outcome)
+- [Interview 3 - Smart Food Management](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS2#33-interview-3---smart-food-management)
+- [Interview 4 - Food Options Around the University](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS2#34-interview-4---food-options-around-the-university)
+- [Journey Map - From Available Food to the Final Meal Outcome](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS2#62-journey-map---from-available-food-to-the-final-meal-outcome)
 
 #### Empathy Map Diagram
 
@@ -571,8 +571,8 @@ The business questions were classified according to the framework presented in t
 | BQ4 | Type 2 | Which currently open restaurants are reachable within the user's available lunch time and offer at least one meal within the user's budget and dietary preferences? | Help the user choose an appropriate nearby restaurant before walking there. | Current location, available time, restaurant location, opening status, menus, prices, and dietary categories. | CampusMeal profile and restaurant catalog, combined with a public map service. | Ranked restaurant list and map displayed to the user. |
 | BQ5 | Type 2 | Among cooking, walking to a restaurant, and ordering delivery, which available alternative has the lowest combined estimated time and cost while prioritizing food that expires within three days? | Help the user choose between realistic meal alternatives. | Preparation time, travel time, delivery time, cost, inventory, and expiration dates. | CampusMeal inventory and interaction data, restaurant information, and public map data. | Three-option comparison screen with a recommended alternative. |
 | BQ6 | Type 3 | Which core CampusMeal features are used fewer than two times per month by at least 80% of monthly active users? | Identify features that should be redesigned, simplified, repositioned, or removed. | Feature events, user identifiers, monthly active users, and usage frequency. | CampusMeal interaction logs. | Internal feature-adoption dashboard. |
-| BQ7 | Type 3 | Which food-registration methodâ€”manual entry, barcode scanning, receipt scanning, or photograph recognitionâ€”has the highest completion rate and the lowest abandonment rate? | Decide which registration methods should be prioritized or redesigned. | Registration method, start events, completion events, abandonment events, and processing errors. | CampusMeal food-registration logs. | Funnel chart comparing completion and abandonment by method. |
-| BQ8 | Type 3 | Which recommendation explanationâ€”lower cost, shorter time, reduced food waste, or better preference matchâ€”produces the highest selection rate? | Decide which explanations should be emphasized in the recommendation interface. | Recommendation displayed, explanation type, selection event, and user context. | CampusMeal recommendation and interaction logs. | Internal comparison chart showing selection rate by explanation. |
+| BQ7 | Type 3 | Which food-registration method-manual entry, barcode scanning, receipt scanning, or photograph recognition-has the highest completion rate and the lowest abandonment rate? | Decide which registration methods should be prioritized or redesigned. | Registration method, start events, completion events, abandonment events, and processing errors. | CampusMeal food-registration logs. | Funnel chart comparing completion and abandonment by method. |
+| BQ8 | Type 3 | Which recommendation explanation-lower cost, shorter time, reduced food waste, or better preference match-produces the highest selection rate? | Decide which explanations should be emphasized in the recommendation interface. | Recommendation displayed, explanation type, selection event, and user context. | CampusMeal recommendation and interaction logs. | Internal comparison chart showing selection rate by explanation. |
 | BQ9 | Type 4 | Which anonymized meal categories, price ranges, and hours show the highest demand in each campus zone, and how could these aggregated trends support restaurant partners' menu and promotion decisions? | Determine whether anonymized demand reports can provide value to restaurant partners. | Anonymized searches, selections, meal categories, price ranges, timestamps, and approximate campus zones. | Aggregated CampusMeal interaction data. | Partner report containing demand charts and zone-level heat maps. |
 | BQ10 | Type * | Which restaurant categories have high anonymized demand but low current availability in each campus zone, so CampusMeal can recommend suitable alternatives to users while providing aggregated opportunity reports to restaurant partners? | Improve user recommendations while also creating potential value for restaurant partners. | User preferences, anonymized demand, restaurant supply, categories, zones, menus, and selections. | CampusMeal interaction data and restaurant catalog. | Personalized alternatives for users and an aggregated opportunity dashboard for authorized partners. |
 
