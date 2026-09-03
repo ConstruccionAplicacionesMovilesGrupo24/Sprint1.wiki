@@ -216,7 +216,7 @@ This persona complements the other food-related prospective users by representin
 
 <img width="1522" height="1637" alt="image" src="https://github.com/user-attachments/assets/3db115eb-5ea2-427f-9e05-234c98cd5582" />
 
-#### Persona 2 â€” The Time-Constrained Food Manager
+#### Persona 2 The Time-Constrained Food Manager
 
 This persona was derived from Empathy Map 1 and Interview 3 â€” Smart Food Management.
 
@@ -231,7 +231,7 @@ His principal needs include receiving expiration reminders, identifying food tha
 <img width="1522" height="1636" alt="PERSONA2 â€” Time-Constrained Food Manager drawio" src="https://github.com/user-attachments/assets/31b34255-949f-453d-be25-92ed067e4fa3" />
 
 ---
-#### Persona 3 â€” The Quality-Conscious Campus Diner
+#### Persona 3 The Quality-Conscious Campus Diner
 
 This persona was derived from **Empathy Map 2** and the findings collected during **Interview 4 â€” Oferta GastronÃ³mica**.
 
