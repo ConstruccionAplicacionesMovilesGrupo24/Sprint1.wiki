@@ -81,7 +81,51 @@ Sponsored content must be visibly identified and displayed separately from the o
 
 ### 1.4 Value Proposition
 
-> **FALTA COMPLETAR - VER ISSUE [#17](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/issues/17)**
+#### Value Proposition Statement
+
+For university students who need to decide what and where to eat under limited time and budget conditions, CampusMeal is a contextual meal-decision assistant that compares cooking with available ingredients, walking to a nearby restaurant, and ordering prepared food. It combines food inventory, expiration dates, preparation time, restaurant menus, prices, walking times, dietary preferences, and student reviews to recommend the most suitable option for the user's current situation.
+
+CampusMeal helps students make faster and more informed meal decisions, reduce unnecessary spending, use groceries before they expire, and evaluate restaurants with greater confidence.
+
+#### Value for Each Customer Segment
+
+| Customer Segment | Current Difficulty | Value Provided by CampusMeal |
+|---|---|---|
+| Time-constrained students | They avoid cooking when preparation requires too much time and may spend money on prepared food while groceries remain unused. | Quick recipes based on available ingredients, preparation-time limits, and expiration priority. |
+| Students who usually eat outside | They must compare walking, delivery, cost, and convenience using information from different applications or personal estimates. | A single comparison among cooking, walking to a restaurant, and ordering food. |
+| Students exploring restaurants near campus | Menus, prices, portions, and food quality may remain unknown until they reach the restaurant or purchase the meal. | Updated restaurant information, walking times, dietary filters, and structured student reviews available before visiting. |
+| Restaurant partners | They have limited access to current information about student demand, preferences, and price ranges. | Greater visibility, direct menu-management tools, promotions, and aggregated demand analytics. |
+| Universities and campus programs | They may lack information about student food decisions and food-waste patterns. | Aggregated indicators that can support student well-being and sustainability initiatives. |
+
+#### Main Benefits
+
+- **Faster decisions:** Students evaluate realistic meal alternatives from one screen according to their available time and budget.
+- **Reduced food waste:** Products close to expiration receive priority in reminders and meal recommendations.
+- **Better spending control:** The application compares estimated costs before the student chooses an option.
+- **Greater restaurant confidence:** Updated menus, prices, opening hours, and recent reviews reduce uncertainty before visiting or purchasing.
+- **Context-aware recommendations:** Results adapt to location, time, dietary preferences, available ingredients, and previous choices.
+- **Useful information for restaurants:** Aggregated demand patterns help partners make informed decisions about menus, prices, schedules, and promotions.
+
+#### Differentiation
+
+CampusMeal brings together capabilities that are usually distributed across inventory applications, recipe platforms, maps, restaurant directories, and delivery services. Its central feature is the contextual comparison of three immediate alternatives:
+
+1. Prepare food already available.
+2. Walk to a nearby restaurant.
+3. Order prepared food.
+
+The recommendation considers the complete decision context, including preparation effort, travel time, estimated cost, food-expiration risk, dietary preferences, and expected quality. Each recommendation also explains the factors that influenced its ranking, allowing the student to understand and evaluate the suggested option.
+
+#### Research Support
+
+The value proposition responds directly to the evidence collected during Interviews 3 and 4 and represented in the Journey Map:
+
+- Limited preparation time can prevent students from using groceries they already purchased.
+- Forgotten perishable products can produce food waste and unnecessary spending.
+- Delivery applications may create stress through additional fees, memberships, and service friction.
+- Restaurant menus and prices are frequently obtained only after visiting the establishment.
+- Students evaluate restaurants mainly through price, quality, healthiness, freshness, and portion size.
+- Unfamiliar restaurants involve uncertainty because their real value becomes clear after the purchase.
 
 ---
 
