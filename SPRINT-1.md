@@ -79,8 +79,6 @@ Basic restaurant participation remains free because updated menus and prices are
 
 Sponsored content must be visibly identified and displayed separately from the organic recommendation ranking. Restaurant payments cannot override a student's budget, dietary restrictions, available time, or food-expiration priorities. Analytics products use aggregated and anonymized information, apply minimum group-size thresholds, and exclude individual consumption histories, precise movement traces, and identifiable personal profiles.
 
-> **FALTA COMPLETAR - VER ISSUE [#16](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/issues/16)**
-
 ### 1.4 Value Proposition
 
 > **FALTA COMPLETAR - VER ISSUE [#17](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/issues/17)**
