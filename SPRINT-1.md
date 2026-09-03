@@ -289,8 +289,6 @@ This persona complements Persona 1 and Persona 2 by representing the "eating nea
 
 ## 5. Empathy Maps
 
-For a group of four, the required set is at least three empathy maps. Each map must cover what the user thinks, sees, feels, and does, and connect these observations to the selected problem.
-
 > **FALTA COMPLETAR - VER ISSUE [#19](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/issues/19)**
 
 ### Empathy Map 1 - "The Home Food Manager" (based on Daniel, Interview 3: Smart Food Management)
