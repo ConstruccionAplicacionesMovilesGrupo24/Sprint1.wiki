@@ -605,49 +605,47 @@ The student has limited time and considers preparation effort, budget, food expi
 
 #### 2. What do they need to do?
 
-- Decide how to obtain their next meal.
-- Determine whether cooking is realistic within the available time.
-- Identify food that should be consumed before it expires.
-- Compare cooking, nearby restaurants, and delivery.
-- Find current menus, prices, opening hours, and walking times.
-- Avoid unnecessary spending and food waste.
-- Obtain a satisfying meal without excessive time or effort.
+-Decide which meal alternative best fits the current schedule and location.
+-Determine whether there is enough time to return home and cook.
+-Compare eating near campus with ordering when the available break is short.
+-Adapt meal decisions when classes, assignments, or unexpected academic activities change the planned schedule.
+-Avoid wasting time moving between locations unnecessarily.
+-Select the most practical alternative according to time, location, cost, and effort.
 
 #### 3. What do they see?
 
-- Food stored at home that may remain unused.
-- Perishable products approaching their expiration dates.
-- Nearby restaurants with different prices and food options.
-- Delivery applications with additional fees.
-- Menus and prices that may only be available after visiting a restaurant.
-- Recommendations from classmates.
-- Uncertainty about portion size, freshness, taste, and value.
+-A university schedule with different gaps between classes.
+-Nearby restaurants when staying on campus.
+-Food available at home when there is enough time to return.
+-Delivery options when classes finish late.
+-Changes in travel time depending on the student's current location.
+-Academic activities that may unexpectedly reduce the available meal time.
 
 #### 4. What do they say?
 
-- â€œIf something takes more than five or ten minutes to prepare, I probably will not do it.â€
-- â€œSometimes paying more feels easier than cooking.â€
-- â€œDelivery applications create more stress than they should.â€
-- â€œPrice and quality are the two main variables I consider.â€
-- â€œI usually have to visit the restaurant and ask for the menu.â€
+-“It depends on how much time I have between classes.”
+-“If I have a long break, going home may make sense.”
+-“If I only have a short break, I need something close to campus.”
+-“After a late class, ordering may be easier than going somewhere else.”
+-“The best option changes depending on where I am and what my schedule looks like.”
 
 #### 5. What do they do?
 
-- Check whether food is available at home.
-- Estimate how much time and effort cooking would require.
-- Prepare simple meals when time is limited.
-- Search for recipes when more time is available.
-- Walk to nearby restaurants instead of ordering delivery.
-- Ask for menus and prices in person.
-- Compare restaurant prices with expected quality.
-- Evaluate taste, freshness, portion size, and value after eating.
+-Checks the time available before the next academic activity.
+-Considers their current location before deciding where to eat.
+-Returns home and cooks when the schedule allows it.
+-Eats near campus during shorter breaks.
+-Occasionally orders food after late or demanding academic days.
+-Changes the original meal plan when classes or assignments take longer than expected.
+-Compares time, effort, and cost before choosing an alternative.
 
 #### 6. What do they hear?
 
-- Classmates recommending nearby restaurants.
-- Students describing their experiences with different food options.
-- Restaurant employees communicating current menus and prices.
-- Informal opinions about food quality, portions, and value.
+-Classmates suggesting nearby places during breaks.
+-Friends asking where to eat between classes.
+-Information about schedule changes or academic activities.
+-Restaurant staff communicating current options.
+-Delivery applications providing estimated delivery times.
 
 The interviews provided limited evidence about the influence of family members, advertisements, or social media.
 
@@ -655,38 +653,34 @@ The interviews provided limited evidence about the influence of family members, 
 
 ##### Thinks
 
-- â€œIs cooking worth the time and effort right now?â€
-- â€œWhich food should I use before it expires?â€
-- â€œWould walking to a restaurant be easier than ordering delivery?â€
-- â€œDoes this restaurant offer enough quality for its price?â€
-- â€œWhich alternative is best for my current time and budget?â€
+-“Do I have enough time to go home?”
+-“Can I eat somewhere nearby before my next class?”
+-“Would ordering save time today?”
+-“Which option fits my current location and schedule?”
+-“Will I have enough time to eat without being late?”
 
 ##### Feels
 
-- Uncertain when evaluating an unfamiliar restaurant.
-- Frustrated when food expires before being used.
-- Stressed by delivery fees and unreliable service.
-- Resistant to cooking when preparation appears time-consuming.
-- Disappointed when a meal has poor quality or a small portion.
-- Satisfied after finding a convenient and affordable option.
+- Pressured when the available meal window suddenly becomes shorter.
+-Frustrated when a planned meal option no longer fits the schedule.
+-Uncertain when several alternatives appear equally convenient.
+-Relieved when a suitable option can be identified quickly.
 
 ##### Pains
 
-- Food may be forgotten until it expires.
-- Cooking may require too much time or effort.
-- Restaurant menus and prices may be unavailable before arriving.
-- Food quality and portion size are difficult to evaluate before purchasing.
-- Delivery applications may introduce fees and unnecessary stress.
-- Comparing alternatives requires information from different sources.
+-Irregular schedules make meal planning difficult.
+-The best option changes depending on location and available time.
+-Unexpected academic activities can invalidate previous plans.
+-Comparing several alternatives can consume part of a short break.
+-Traveling unnecessarily can reduce the actual time available for eating.
 
 ##### Gains
 
-- Make faster and more confident meal decisions.
-- Identify food that should be consumed soon.
-- Receive quick recipe suggestions.
-- Compare cooking, restaurants, and delivery in one place.
-- Access updated menus, prices, and opening hours.
-- Reduce food waste and unnecessary spending.
+-Quickly identify the best option for the current context.
+-Adapt meal decisions to schedule changes.
+-Reduce unnecessary travel and decision time.
+-Compare home, campus, and delivery alternatives in one place.
+-Make meal decisions without risking being late for the next activity.
 
 ---
 
