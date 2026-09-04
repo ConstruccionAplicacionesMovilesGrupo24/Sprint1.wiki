@@ -598,7 +598,8 @@ This empathy map represents a composite prospective user derived from Interviews
 
 #### 1. Who are we empathizing with?
 
-The Hybrid Meal Decider is a university student who must regularly choose between preparing food already available at home, eating at a restaurant near the university, or ordering a meal through a delivery application.
+The Hybrid Meal Decider is a university student with an irregular weekly schedule whose location, available time, and academic workload change significantly throughout the day. On days with longer gaps between classes, the student may return home and prepare food; during short campus breaks, eating at a nearby restaurant becomes more practical; and after late classes or particularly demanding days, ordering food may become the most convenient alternative.
+Unlike the other prospective users, the Hybrid Meal Decider's main challenge is not specifically food waste, restaurant uncertainty, or delivery stress. The defining problem is that the most suitable meal option changes continuously according to the student's schedule, location, available time, and energy level.
 
 The student has limited time and considers preparation effort, budget, food expiration dates, travel time, restaurant information, and expected quality before making a decision.
 
