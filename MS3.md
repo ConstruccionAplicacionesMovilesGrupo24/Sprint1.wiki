@@ -295,7 +295,10 @@ This empathy map represents a composite prospective user derived from Interviews
 
 ### Empathy Map Diagram
 
-[View Empathy Map 4](https://github.com/user-attachments/files/31326285/EmpathyMap4.pdf)
+
+![Hybrid Meal Decider Empathy Map]([EmpathyMap4.pdf](https://github.com/user-attachments/files/31854734/EmpathyMap4.pdf))
+
+[View full-size Empathy Map PDF]([EmpathyMap4.pdf](https://github.com/user-attachments/files/31854729/EmpathyMap4.pdf))
 
 ### 1. Who are we empathizing with?
 
