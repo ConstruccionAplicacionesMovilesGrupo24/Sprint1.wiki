@@ -582,105 +582,106 @@ Juan did not mention recommendations from friends, classmates, family members, s
 
 ### Empathy Map 4 - The Hybrid Meal Decider
 
-This empathy map represents a composite prospective user derived from Interviews 3 and 4 and the food-decision Journey Map.
+This empathy map represents a prospective university student whose meal decisions change according to variations in schedule, location, and available time. It is derived from the food-decision contexts identified in Interviews 3 and 4 and the Journey Map.
 
 **Prepared by:** Carlos Poveda
 
 **Evidence sources:**
 
-- [[Interview 3 - Smart Food Management](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS2#33-interview-3---smart-food-management)](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS2#33-interview-3---smart-food-management)
-- [[Interview 4 - Food Options Around the University](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS2#34-interview-4---food-options-around-the-university)](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS2#34-interview-4---food-options-around-the-university)
-- [[Journey Map - From Available Food to the Final Meal Outcome](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS2#62-journey-map---from-available-food-to-the-final-meal-outcome)](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS2#62-journey-map---from-available-food-to-the-final-meal-outcome)
+- [Interview 3 - Smart Food Management](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS2#33-interview-3---smart-food-management)
+- [Interview 4 - Food Options Around the University](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS2#34-interview-4---food-options-around-the-university)
+- [Journey Map - From Available Food to the Final Meal Outcome](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS2#62-journey-map---from-available-food-to-the-final-meal-outcome)
 
 #### Empathy Map Diagram
 
-[[View Empathy Map 4](https://github.com/user-attachments/files/31326285/EmpathyMap4.pdf)](https://github.com/user-attachments/files/31326285/EmpathyMap4.pdf)
+[View Empathy Map 4]([EmpathyMap4.pdf](https://github.com/user-attachments/files/31854578/EmpathyMap4.pdf))
 
 #### 1. Who are we empathizing with?
 
-The Hybrid Meal Decider is a university student with an irregular weekly schedule whose location, available time, and academic workload change significantly throughout the day. On days with longer gaps between classes, the student may return home and prepare food; during short campus breaks, eating at a nearby restaurant becomes more practical; and after late classes or particularly demanding days, ordering food may become the most convenient alternative.
-Unlike the other prospective users, the Hybrid Meal Decider's main challenge is not specifically food waste, restaurant uncertainty, or delivery stress. The defining problem is that the most suitable meal option changes continuously according to the student's schedule, location, available time, and energy level.
+The Hybrid Meal Decider is a university student with a changing academic schedule whose location and available meal time vary throughout the day.
 
-The student has limited time and considers preparation effort, budget, food expiration dates, travel time, restaurant information, and expected quality before making a decision.
+When there is a long gap between activities, returning home and preparing food may be practical. During a short break on campus, eating at a nearby restaurant may be the most realistic option. After a late or demanding academic day, ordering food may become more convenient.
+
+Unlike the other prospective users, the Hybrid Meal Decider's defining challenge is not specifically food waste, restaurant uncertainty, or delivery stress. The main challenge is that the best meal alternative changes according to the student's current schedule, location, and available time.
 
 #### 2. What do they need to do?
 
--Decide which meal alternative best fits the current schedule and location.
--Determine whether there is enough time to return home and cook.
--Compare eating near campus with ordering when the available break is short.
--Adapt meal decisions when classes, assignments, or unexpected academic activities change the planned schedule.
--Avoid wasting time moving between locations unnecessarily.
--Select the most practical alternative according to time, location, cost, and effort.
+- Decide which meal alternative best fits the current schedule and location.
+- Determine whether there is enough time to return home and prepare food.
+- Choose a nearby option when the available break is short.
+- Adapt the meal decision when academic activities change unexpectedly.
+- Avoid unnecessary travel during limited meal windows.
+- Select the most practical alternative according to time, location, cost, and effort.
 
 #### 3. What do they see?
 
--A university schedule with different gaps between classes.
--Nearby restaurants when staying on campus.
--Food available at home when there is enough time to return.
--Delivery options when classes finish late.
--Changes in travel time depending on the student's current location.
--Academic activities that may unexpectedly reduce the available meal time.
+- A university schedule with different gaps between classes and activities.
+- Nearby restaurants when staying on campus.
+- Food available at home when there is enough time to return.
+- Delivery alternatives after late academic activities.
+- Different travel times depending on the current location.
+- Unexpected academic activities that may reduce the available meal time.
 
 #### 4. What do they say?
 
--“It depends on how much time I have between classes.”
--“If I have a long break, going home may make sense.”
--“If I only have a short break, I need something close to campus.”
--“After a late class, ordering may be easier than going somewhere else.”
--“The best option changes depending on where I am and what my schedule looks like.”
+- The amount of time available between activities affects where they can eat.
+- A long break can make returning home practical.
+- During a short break, an option close to campus is more convenient.
+- After finishing late, ordering may be more practical than traveling elsewhere.
+- The best meal option depends on the current location and schedule.
 
 #### 5. What do they do?
 
--Checks the time available before the next academic activity.
--Considers their current location before deciding where to eat.
--Returns home and cooks when the schedule allows it.
--Eats near campus during shorter breaks.
--Occasionally orders food after late or demanding academic days.
--Changes the original meal plan when classes or assignments take longer than expected.
--Compares time, effort, and cost before choosing an alternative.
+- Checks the time available before the next academic activity.
+- Considers the current location before choosing a meal alternative.
+- Returns home and prepares food when the schedule allows it.
+- Eats near campus during shorter breaks.
+- Occasionally orders food after late or demanding academic days.
+- Changes the original meal plan when academic activities take longer than expected.
+- Compares time, travel effort, and cost before making the final decision.
 
 #### 6. What do they hear?
 
--Classmates suggesting nearby places during breaks.
--Friends asking where to eat between classes.
--Information about schedule changes or academic activities.
--Restaurant staff communicating current options.
--Delivery applications providing estimated delivery times.
+- Classmates suggesting nearby places during breaks.
+- Friends discussing where to eat between classes.
+- Information about schedule changes or additional academic activities.
+- Restaurant staff communicating available meal options.
+- Delivery applications providing estimated delivery times.
 
-The interviews provided limited evidence about the influence of family members, advertisements, or social media.
+The available interviews provide limited evidence about the influence of family members, advertisements, or social media on this specific decision context.
 
 #### 7. What do they think and feel?
 
 ##### Thinks
 
--“Do I have enough time to go home?”
--“Can I eat somewhere nearby before my next class?”
--“Would ordering save time today?”
--“Which option fits my current location and schedule?”
--“Will I have enough time to eat without being late?”
+- Do I have enough time to go home?
+- Can I eat somewhere nearby before my next activity?
+- Would ordering save time today?
+- Which alternative fits my current location and schedule?
+- Will I have enough time to eat without being late?
 
 ##### Feels
 
-- Pressured when the available meal window suddenly becomes shorter.
--Frustrated when a planned meal option no longer fits the schedule.
--Uncertain when several alternatives appear equally convenient.
--Relieved when a suitable option can be identified quickly.
+- Pressured when the available meal window becomes shorter.
+- Frustrated when a planned meal option no longer fits the schedule.
+- Uncertain when several alternatives appear similarly convenient.
+- Relieved when an appropriate option can be identified quickly.
 
 ##### Pains
 
--Irregular schedules make meal planning difficult.
--The best option changes depending on location and available time.
--Unexpected academic activities can invalidate previous plans.
--Comparing several alternatives can consume part of a short break.
--Traveling unnecessarily can reduce the actual time available for eating.
+- Changing schedules make meal planning difficult.
+- The most practical meal option changes depending on location and available time.
+- Unexpected academic activities can invalidate previous meal plans.
+- Comparing alternatives can consume part of a short break.
+- Unnecessary travel reduces the actual time available for eating.
 
 ##### Gains
 
--Quickly identify the best option for the current context.
--Adapt meal decisions to schedule changes.
--Reduce unnecessary travel and decision time.
--Compare home, campus, and delivery alternatives in one place.
--Make meal decisions without risking being late for the next activity.
+- Quickly identify the best meal alternative for the current context.
+- Adapt meal decisions to schedule changes.
+- Reduce unnecessary travel and decision time.
+- Compare home, campus, and delivery alternatives according to the current situation.
+- Make meal decisions without risking being late for the next activity.
 
 ---
 
