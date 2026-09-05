@@ -358,6 +358,7 @@ His principal needs include receiving expiration reminders, identifying food tha
 <a href="https://github.com/user-attachments/assets/31b34255-949f-453d-be25-92ed067e4fa3" target="_blank">
   <img src="https://github.com/user-attachments/assets/31b34255-949f-453d-be25-92ed067e4fa3" alt="Time-Constrained Food Manager Persona" width="700" />
 </a>
+
 ---
 
 ### Persona 3 The Quality-Conscious Campus Diner
