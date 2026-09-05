@@ -2,45 +2,6 @@
 <p>This page consolidates the required Sprint 1 wiki deliverables developed across MS2-MS4</p>
 <p><strong>Supporting research and design process:</strong> <a href="https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS2">MS2 - Design Thinking Process Practice</a></p>
 <hr>
-<h2>1. Selected Problem, Proposed Solution, Revenue Model, and Value Proposition</h2>
-<h3>1.1 Selected Problem</h3>
-<p>University students often struggle to decide what and where to eat during the day because they have limited time and incomplete information about nearby food options. Restaurant menus, prices, portion sizes, and food quality are hard to compare in advance, while food at home may expire and become waste. This uncertainty can increase decision time, unnecessary spending, and food waste.</p>
-<p><strong>Why CampusMeal was selected:</strong></p>
-<p>CampusMeal was selected because Interviews 3 and 4 revealed a common problem: students struggle to decide between using food they already have and buying a prepared meal. Interview 3 showed that limited time, forgotten expiration dates, and convenience can lead to food waste and unnecessary spending. Interview 4 showed that restaurant decisions are also difficult because students often lack updated information about prices, menus, portions, and quality before making a purchase.</p>
-<p>The What-How-Why situations and Journey Map confirmed that the key decision occurs when students compare preparation time, available groceries, cost, and external food options. The brainstorming process proposed features such as expiration tracking, recipe suggestions, menu and price information, cost comparisons, and reliable reviews.</p>
-<p>CampusMeal combines these ideas into a mobile solution that helps students compare their available food with nearby meal alternatives, supporting faster decisions, lower spending, reduced food waste, and more confidence when choosing where or what to eat. Its simple decision flow also makes it suitable for a low-fidelity mobile prototype.</p>
-<hr>
-<h3>1.2 Proposed Solution</h3>
-<h4>Selected Solution: CampusMeal - Smart Meal Decision Assistant</h4>
-<p>CampusMeal is a mobile application that helps university students decide whether to prepare food they already have or obtain a meal near the university. The application brings together the information required at the main decision point identified in the Journey Map: available time, food stored at home, upcoming expiration dates, preparation effort, nearby restaurants, current menus, prices, and expected quality.</p>
-<p>The application would provide four connected functions:</p>
-<ul>
-<li><strong>Food inventory and expiration tracking:</strong> Students can register groceries manually or by scanning a receipt, barcode, or photograph. The application highlights food that should be consumed soon and sends timely reminders before it spoils.</li>
-<li><strong>Quick meal suggestions:</strong> CampusMeal recommends simple meals based on available ingredients and the student's available preparation time, including options that can be completed within a 5-10 minute threshold.</li>
-<li><strong>Nearby university food guide:</strong> Students can explore nearby restaurants before walking to them and consult updated menus, prices, opening information, food style, portion references, and dietary characteristics.</li>
-<li><strong>Decision comparison:</strong> The main screen compares realistic alternatives such as "prepare with what I have," "walk to a nearby restaurant," or "order food." The comparison considers preparation or travel time, estimated cost, ingredients close to expiration, and student-reported quality.</li>
-</ul>
-<p>After eating, the user can record a short structured evaluation of portion size, taste, freshness, waiting time, and price-quality value. This information improves future recommendations and helps other students evaluate unfamiliar restaurants.</p>
-<hr>
-<h3>1.3 Revenue Model and Business Model</h3>
-<h4>Business Model</h4>
-<p>CampusMeal operates as a multi-sided digital platform that connects university students with restaurants and food providers located around campus. Students receive support for choosing among cooking with available ingredients, walking to a nearby restaurant, or ordering food. Restaurant partners receive a channel for publishing reliable information, reaching relevant customers, and understanding aggregated demand patterns.</p>
-<p>The core student experience remains free. This approach reduces adoption barriers for a price-sensitive university population and helps the application build the activity required for useful reviews, recommendations, and demand insights. Restaurants may create a basic profile and maintain essential information such as their location, opening hours, menu items, prices, and availability. Paid partner services provide additional visibility, profile-management tools, promotional options and analytics.</p>
-<p>The model creates the following value cycle:</p>
-<ol>
-<li>Restaurants provide current menus, prices, opening hours, availability, and dietary information.</li>
-<li>Students use this information to compare meal alternatives and contribute structured reviews after eating.</li>
-<li>CampusMeal processes interactions and feedback to improve recommendations and generate anonymized and aggregated demand indicators.</li>
-<li>Restaurant partners use these indicators to adjust menus, prices, schedules, and promotions.</li>
-<li>Better information and greater restaurant participation increase the usefulness of CampusMeal for students.</li>
-</ol>
-
-Participant | Value Received | Main Contribution
--- | -- | --
-University students | Free meal comparisons, expiration reminders, quick recipes, updated restaurant information, and recommendations adapted to their time, budget, and preferences. | Inventory information, preferences, searches, selections, and structured restaurant reviews.
-Restaurant partners | Greater visibility among nearby students, direct control over published information, promotional tools, and access to aggregated demand insights. | Updated menus, prices, availability, opening hours, and payments for optional services.
-CampusMeal | Recurring partner revenue and the information required to improve the service. | Platform operation, recommendation tools, data processing, moderation, security, and partner support.
-Universities or campus programs | Information that may support student well-being and food-waste initiatives. | Possible institutional partnerships, communication channels, and support for campus adoption.
 
 
 
