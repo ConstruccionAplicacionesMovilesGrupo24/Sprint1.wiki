@@ -827,14 +827,6 @@ The business questions were classified according to the framework presented in t
 
 ## 7. VD Map
 
-The final VD Map must contain all 14 business questions. Every data source must be obtainable through CampusMeal or be publicly available.
-
-> **FALTA COMPLETAR - VER ISSUE [[#21](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/issues/21)](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/issues/21)**
-
-The CampusMeal VD Map follows the course structure:
-
-**Raw Data â†’ Aggregation or Processing â†’ Visualization â†’ Business Question**
-
 | BQ | Raw Data | Processing | Visualization |
 |---|---|---|---|
 | BQ1 | Crash logs, loading times, device model, OS version, app version | Group by device and version; calculate crash rate and 95th-percentile loading time; filter values above the thresholds | Internal performance table and trend chart |
@@ -854,13 +846,9 @@ All raw-data sources are either generated through CampusMeal interactions or obt
 
 Continuous arrows in the VD Map represent data sources already available through the proposed solution. Dotted arrows represent external or partner sources whose availability must still be validated.
 
-[[View the VD Map](https://drive.google.com/file/d/16vooP_BktTMNPTiaUY13ODa-KzgCb9um/view?usp=sharing)](https://drive.google.com/file/d/16vooP_BktTMNPTiaUY13ODa-KzgCb9um/view?usp=sharing)
-
-<a href="https://github.com/user-attachments/assets/13482a1e-b77f-43fe-b6ef-efb6807cefc3" target="_blank">
-  <img src="https://github.com/user-attachments/assets/13482a1e-b77f-43fe-b6ef-efb6807cefc3" alt="VD map" width="100%" />
-</a>
-
-[[VD map.drawio.pdf](https://github.com/user-attachments/files/31557448/VD.map.drawio.pdf)](https://github.com/user-attachments/files/31557448/VD.map.drawio.pdf)
+[View the VD Map](https://drive.google.com/file/d/16vooP_BktTMNPTiaUY13ODa-KzgCb9um/view?usp=sharing)
+<img width="2222" height="1835" alt="VD map drawio" src="https://github.com/user-attachments/assets/cca8d379-296c-44f2-be7d-5cf49a0c1c67" />
+[VD map.drawio.pdf](https://github.com/user-attachments/files/31858019/VD.map.drawio.1.pdf)
 
 ---
 
