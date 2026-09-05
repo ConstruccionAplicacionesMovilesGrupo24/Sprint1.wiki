@@ -855,9 +855,11 @@ Continuous arrows in the VD Map represent data sources already available through
 
 [View the VD Map](https://drive.google.com/file/d/16vooP_BktTMNPTiaUY13ODa-KzgCb9um/view?usp=sharing)
 [VD map.drawio.pdf](https://github.com/user-attachments/files/31858019/VD.map.drawio.1.pdf)
-[VD map.drawio.svg](<img width="2222" height="1835" alt="VD map drawio" src="https://github.com/user-attachments/assets/6d0c1b2c-6327-49ca-bf73-080166631011" />)
+### VD map.drawio.svg
 <img width="2222" height="1835" alt="VD map drawio" src="https://github.com/user-attachments/assets/cca8d379-296c-44f2-be7d-5cf49a0c1c67" />
 
+### VD map.drawio.png
+<img width="2222" height="1835" alt="VD map drawio" src="https://github.com/user-attachments/assets/bc154cfc-0574-4665-829e-825a20134d4a" />
 
 ---
 
