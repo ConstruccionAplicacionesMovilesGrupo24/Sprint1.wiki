@@ -373,17 +373,18 @@ This persona complements Persona 1 and Persona 2 by representing the "eating nea
 <a href="https://github.com/user-attachments/assets/ba50cbc4-7aca-4c8d-b0b2-db58e0b01a86" target="_blank">
   <img width="1522" height="1637" alt="Persona 3" src="https://github.com/user-attachments/assets/ba50cbc4-7aca-4c8d-b0b2-db58e0b01a86" />
 </a>
-### 4.2 Analytics Persona
+
+###4.2 Analytics Persona
 
 #### Laura Gómez — CampusMeal Product and Partnerships Analyst
 
 #### Analytics Persona Diagram
 
-<a href="PEGA_AQUI_EL_LINK_DE_LA_IMAGEN" target="_blank">
-  <img src="PEGA_AQUI_EL_LINK_DE_LA_IMAGEN" alt="Laura Gómez - CampusMeal Analytics Persona" width="100%" />
+<a href="https://github.com/user-attachments/assets/e1b894ca-dc6b-4aa1-9a3f-a151b492af0d" target="_blank">
+  <img src="https://github.com/user-attachments/assets/e1b894ca-dc6b-4aa1-9a3f-a151b492af0d" alt="Laura Gómez - CampusMeal Analytics Persona" width="100%" />
 </a>
 
-[View Analytics Persona PDF](PEGA_AQUI_EL_LINK_DEL_PDF)
+[View Analytics Persona PDF](https://github.com/user-attachments/files/31857913/PERSONA.1.Time-Constrained.Food.Manager.drawio.pdf)
 
 **Role:** Product and Partnerships Analyst
 
