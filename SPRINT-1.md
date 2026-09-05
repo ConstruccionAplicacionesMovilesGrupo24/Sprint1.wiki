@@ -195,7 +195,7 @@ The team has four members; therefore, this deliverable must contain at least eig
 [[Canvas file](https://drive.google.com/file/d/1lYZ0Yo0SPaxOVtlNF-7wFc0E_xXrMFoN/view?usp=sharing)](https://drive.google.com/file/d/1lYZ0Yo0SPaxOVtlNF-7wFc0E_xXrMFoN/view?usp=sharing)
 
 <a href="https://github.com/user-attachments/assets/1d738416-bfda-4a54-a4c8-aff3910afbb7" target="_blank">
-  <img width="1600" height="884" alt="WhatsApp Image 2026-08-26 at 9 16 04 AM" src="https://github.com/user-attachments/assets/1d738416-bfda-4a54-a4c8-aff3910afbb7" />
+  <img src="https://github.com/user-attachments/assets/1d738416-bfda-4a54-a4c8-aff3910afbb7" alt="CampusMeal Context Canvas" width="1000" />
 </a>
 ### Problem and Solution Statement
 
