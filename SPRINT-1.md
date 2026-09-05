@@ -375,7 +375,118 @@ This persona complements Persona 1 and Persona 2 by representing the "eating nea
 </a>
 ### 4.2 Analytics Persona
 
-> **FALTA COMPLETAR - VER ISSUE [[#18](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/issues/18)](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/issues/18)**
+
+#### Laura Gómez — CampusMeal Product and Partnerships Analyst
+
+**Role:** Product and Partnerships Analyst
+
+**Age:** 29
+
+**Professional background:** Business analytics, product management, digital platforms, or information systems.
+
+**Technical knowledge:** Intermediate. She can interpret dashboards, filters, KPIs, funnels, trends, and aggregated datasets, but she does not need to develop or maintain the application code.
+
+#### Profile
+
+Laura works with the CampusMeal product and partnerships team. Unlike the prospective personas, she does not use CampusMeal primarily to decide what to eat. Her responsibility is to analyze how the application performs, how students use its features, whether recommendations are effective, and whether restaurant information remains useful and current.
+
+She also evaluates aggregated demand patterns to support product decisions, restaurant partnerships, and food-waste initiatives while ensuring that individual users cannot be identified from analytics reports.
+
+#### Goals
+
+- Understand how students use the main CampusMeal features.
+- Identify features with low adoption or high abandonment.
+- Evaluate whether meal recommendations lead to user selections.
+- Monitor the reliability of notifications and other critical services.
+- Detect outdated restaurant menus, prices, and opening information.
+- Identify anonymized demand patterns by campus zone, time, meal category, and price range.
+- Evaluate whether restaurant promotions are useful and relevant.
+- Support product, restaurant-partnership, and sustainability decisions with evidence.
+
+#### Decisions she needs to make
+
+- Which application features should be improved, simplified, or removed.
+- Which food-registration methods should receive greater product investment.
+- Whether the onboarding and permission-request flow should be redesigned.
+- Which recommendation explanations should be emphasized.
+- Which restaurant partners require support because their information is outdated.
+- Which campus zones show unmet demand for specific meal categories.
+- Whether restaurant promotions and analytics services provide measurable value.
+- Which technical problems should be prioritized according to performance and reliability indicators.
+
+#### Indicators monitored
+
+- Crash rate.
+- Screen loading time.
+- Notification delivery and open rates.
+- Monthly feature usage.
+- Food-registration completion and abandonment rates.
+- Recommendation selection rates.
+- Onboarding abandonment.
+- Menu and price update frequency.
+- Restaurant selection and review scores.
+- Aggregated demand by campus zone, meal category, price range, and time.
+- Promotion impressions and redemption rates.
+- Food-expiration alerts and related user actions.
+
+#### Business questions
+
+Laura uses the fourteen CampusMeal business questions defined in this Sprint to analyze:
+
+- Application performance and reliability.
+- User-facing meal and restaurant recommendations.
+- Feature adoption and redesign opportunities.
+- Aggregated restaurant demand.
+- Partner performance.
+- Promotion effectiveness.
+- Opportunities that create value for both students and restaurant partners.
+
+#### Dashboards and tools
+
+Laura regularly uses:
+
+- Application-performance dashboard.
+- Feature-adoption dashboard.
+- Registration funnel.
+- Onboarding funnel.
+- Recommendation-effectiveness dashboard.
+- Restaurant partner health report.
+- Aggregated demand dashboard.
+- Campus-zone heat maps.
+- Promotion-performance dashboard.
+
+#### Common filters
+
+- Date range.
+- Campus zone.
+- Application version.
+- Device operating system.
+- Feature.
+- Restaurant.
+- Meal category.
+- Price range.
+- Time of day.
+
+#### Pains
+
+- Incomplete or outdated restaurant information can produce misleading conclusions.
+- Low-volume groups may create privacy risks if analytics are too granular.
+- Metrics without context may lead to incorrect product decisions.
+- Different teams may interpret the same indicator differently.
+- External services such as maps or notifications may affect application performance.
+
+#### Needs
+
+- Reliable and clearly defined metrics.
+- Aggregated and anonymized analytics.
+- Consistent dashboards.
+- Filters that support comparisons without exposing individual users.
+- Updated restaurant information.
+- Clear links between business questions, available data, and decisions.
+
+#### Work context
+
+Laura usually reviews CampusMeal dashboards from a desktop environment during product and restaurant-partnership meetings. She compares current indicators with previous periods, investigates significant changes, and prepares evidence-based recommendations for the product team and restaurant partners.
 
 ---
 
