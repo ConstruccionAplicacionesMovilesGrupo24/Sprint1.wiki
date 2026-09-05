@@ -295,7 +295,7 @@ This persona complements the other food-related prospective users by representin
   <img src="https://github.com/user-attachments/assets/3db115eb-5ea2-427f-9e05-234c98cd5582" alt="Independent Meal Planner Persona" width="700" />
 </a>
 
-### Persona 2 The Time-Constrained Food Manager
+### Persona 2 - The Time-Constrained Food Manager
 
 This persona was derived from Empathy Map 1 and Interview 3 - Smart Food Management.
 
@@ -313,9 +313,9 @@ His principal needs include receiving expiration reminders, identifying food tha
 
 ---
 
-### Persona 3 The Quality-Conscious Campus Diner
+### Persona 3 - The Quality-Conscious Campus Diner
 
-This persona was derived from **Empathy Map 2** and the findings collected during **Interview 4 - Oferta GastronÃ³mica**.
+This persona was derived from **Empathy Map 2** and the findings collected during **Interview 4 - Oferta Gastronómica**.
 
 The persona represents a university student who usually brings food from home but occasionally has to decide where to eat near campus, within the roughly one-hour window they set aside for lunch. Unlike Persona 1 and Persona 2, whose central challenge is managing groceries and cooking at home, this persona's central challenge happens after leaving home: judging unfamiliar or changing restaurants without reliable, up-to-date information on menus, prices, portions, and quality.
 
@@ -331,7 +331,7 @@ This persona complements Persona 1 and Persona 2 by representing the "eating nea
 
 ### 4.2 Analytics Persona
 
-#### Laura Gómez — CampusMeal Product and Partnerships Analyst
+#### Laura Gómez - CampusMeal Product and Partnerships Analyst
 
 #### Analytics Persona Diagram
 
@@ -512,7 +512,7 @@ Daniel is a university student who lives off-campus with three roommates. Each r
 
 ---
 
-### Empathy Map 2 - "The Campus Restaurant Decider" (based on Interview 4: Oferta GastronÃ³mica)
+### Empathy Map 2 - "The Campus Restaurant Decider" (based on Interview 4 - Oferta Gastronómica)
 
 **Source:** [[Link to MS2](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS2)](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS2)
 
