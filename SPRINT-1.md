@@ -372,7 +372,7 @@ This persona complements Persona 1 and Persona 2 by representing the "eating nea
 ### Persona Diagram
 * [[Persona file](https://uniandes-my.sharepoint.com/:u:/g/personal/d_vargasl2_uniandes_edu_co/IQCJoJkgvbY3S7i1K8CQXBYbATwBvBoQy4hnkYQ6yGKloyU?e=LQK2HT)](https://uniandes-my.sharepoint.com/:u:/g/personal/d_vargasl2_uniandes_edu_co/IQCJoJkgvbY3S7i1K8CQXBYbATwBvBoQy4hnkYQ6yGKloyU?e=LQK2HT)
 <a href="https://github.com/user-attachments/assets/ba50cbc4-7aca-4c8d-b0b2-db58e0b01a86" target="_blank">
-  <img width="1522" height="1637" alt="Persona 3" src="https://github.com/user-attachments/assets/ba50cbc4-7aca-4c8d-b0b2-db58e0b01a86" />
+  <img src="https://github.com/user-attachments/assets/ba50cbc4-7aca-4c8d-b0b2-db58e0b01a86" alt="Quality-Conscious Campus Diner Persona" width="700" />
 </a>
 
 ### 4.2 Analytics Persona
