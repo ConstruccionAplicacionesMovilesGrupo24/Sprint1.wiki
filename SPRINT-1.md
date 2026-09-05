@@ -322,9 +322,9 @@ Instead of treating inventory management, recipes, restaurant discovery, and del
 
 For a group of four, the required set is at least two prospective personas and one Analytics Persona.
 
-### 4.1 Prospective Personas
+## 4.1 Prospective Personas
 
-#### Persona 1 - The Independent Meal Planner
+### Persona 1 - The Independent Meal Planner
 
 This persona was derived from **Empathy Map 3** and the findings collected during **Interview 3 - Smart Food Management**.
 
@@ -334,7 +334,7 @@ Their main goals are to **find convenient meal options with minimal effort**, **
 
 This persona complements the other food-related prospective users by representing a student who already manages groceries efficiently but still needs support when comparing nearby restaurants, delivery alternatives, cost, travel effort, and convenience.
 
-##### Persona Diagram
+### Persona Diagram
 
 * [[Persona file](https://drive.google.com/file/d/1vGQc_7r52Hq_EgYqLWZvKdXXnW-5tSZm/view?usp=sharing)](https://drive.google.com/file/d/1vGQc_7r52Hq_EgYqLWZvKdXXnW-5tSZm/view?usp=sharing)
 
@@ -342,7 +342,7 @@ This persona complements the other food-related prospective users by representin
 <a href="https://github.com/user-attachments/assets/3db115eb-5ea2-427f-9e05-234c98cd5582" target="_blank">
   <img width="1522" height="1637" alt="image" src="https://github.com/user-attachments/assets/3db115eb-5ea2-427f-9e05-234c98cd5582" />
 </a>
-#### Persona 2 The Time-Constrained Food Manager
+### Persona 2 The Time-Constrained Food Manager
 
 This persona was derived from Empathy Map 1 and Interview 3 - Smart Food Management.
 
@@ -352,13 +352,13 @@ His main goals are to decide quickly what to eat, use groceries before they spoi
 
 His principal needs include receiving expiration reminders, identifying food that should be consumed soon, and finding meals that require minimal preparation time.
 
-##### Persona Diagram
+### Persona Diagram
 
 <a href="https://github.com/user-attachments/assets/31b34255-949f-453d-be25-92ed067e4fa3" target="_blank">
   <img width="1522" height="1636" alt="PERSONA2 - Time-Constrained Food Manager drawio" src="https://github.com/user-attachments/assets/31b34255-949f-453d-be25-92ed067e4fa3" />
 </a>
 ---
-#### Persona 3 The Quality-Conscious Campus Diner
+### Persona 3 The Quality-Conscious Campus Diner
 
 This persona was derived from **Empathy Map 2** and the findings collected during **Interview 4 - Oferta GastronÃ³mica**.
 
@@ -368,7 +368,7 @@ Their main goals are to make **confident meal choices near campus** and get **re
 
 This persona complements Persona 1 and Persona 2 by representing the "eating near campus" side of the decision - where the other two personas already manage groceries and cooking at home in different ways, this persona needs support specifically when comparing nearby restaurants by price, quality, and value before committing time and money to them.
 
-##### Persona Diagram
+### Persona Diagram
 * [[Persona file](https://uniandes-my.sharepoint.com/:u:/g/personal/d_vargasl2_uniandes_edu_co/IQCJoJkgvbY3S7i1K8CQXBYbATwBvBoQy4hnkYQ6yGKloyU?e=LQK2HT)](https://uniandes-my.sharepoint.com/:u:/g/personal/d_vargasl2_uniandes_edu_co/IQCJoJkgvbY3S7i1K8CQXBYbATwBvBoQy4hnkYQ6yGKloyU?e=LQK2HT)
 <a href="https://github.com/user-attachments/assets/ba50cbc4-7aca-4c8d-b0b2-db58e0b01a86" target="_blank">
   <img width="1522" height="1637" alt="Persona 3" src="https://github.com/user-attachments/assets/ba50cbc4-7aca-4c8d-b0b2-db58e0b01a86" />
@@ -478,13 +478,13 @@ Daniel is a university student who lives off-campus with three roommates. Each r
 
 [[Empathy Map 3](https://uniandes-my.sharepoint.com/:b:/g/personal/n_espitiam_uniandes_edu_co/IQAC7VRCFIlORr0Md_pP1TpPARIYCo-B8w1CR0rxY3wXh0w?e=y1obVm)](https://uniandes-my.sharepoint.com/:b:/g/personal/n_espitiam_uniandes_edu_co/IQAC7VRCFIlORr0Md_pP1TpPARIYCo-B8w1CR0rxY3wXh0w?e=y1obVm)
 
-#### 1. WHO are we empathizing with?
+### 1. WHO are we empathizing with?
 
 Juan is a university student who lives alone near the university and manages his food decisions independently. Unlike students who regularly prepare their main meals at home, Juan usually eats his main meals outside and only occasionally orders delivery. His grocery shopping is mainly focused on smaller foods such as fruit, nuts, snacks, coffee, and similar products that help him throughout the day.
 
 ---
 
-#### 2. What do they need to DO? (Goal)
+### 2. What do they need to DO? (Goal)
 
 * Decide efficiently where and how to obtain a meal.
 * Find convenient food options near the university or his home.
@@ -497,7 +497,7 @@ Juan is a university student who lives alone near the university and manages his
 
 ---
 
-#### 3. What do they SEE?
+### 3. What do they SEE?
 
 * Nearby restaurants around his home and the university.
 * Delivery applications as an alternative to physically going to restaurants.
@@ -508,7 +508,7 @@ Juan is a university student who lives alone near the university and manages his
 
 ---
 
-#### 4. What do they SAY?
+### 4. What do they SAY?
 
 Key statements that describe Juan's experience:
 
@@ -528,7 +528,7 @@ Key statements that describe Juan's experience:
 
 ---
 
-#### 5. What do they DO?
+### 5. What do they DO?
 
 * Lives alone and manages his food independently.
 * Shops approximately once per week.
@@ -544,7 +544,7 @@ Key statements that describe Juan's experience:
 
 ---
 
-#### 6. What do they HEAR?
+### 6. What do they HEAR?
 
 This aspect was **not directly explored during the interview**.
 
@@ -552,9 +552,9 @@ Juan did not mention recommendations from friends, classmates, family members, s
 
 ---
 
-#### 7. What do they THINK and FEEL?
+### 7. What do they THINK and FEEL?
 
-##### Pains - fears, frustrations, anxieties
+### Pains - fears, frustrations, anxieties
 
 * Delivery applications create more stress than he believes they should.
 * Paying for memberships just to obtain an acceptable level of service feels unnecessary.
@@ -562,7 +562,7 @@ Juan did not mention recommendations from friends, classmates, family members, s
 * Comparing delivery with physically going to a restaurant may require unnecessary effort.
 * He may prefer avoiding services that add complexity instead of making the meal process easier.
 
-##### Gains - wants, needs, hopes
+### Gains - wants, needs, hopes
 
 * Wants convenient access to meals without unnecessary friction.
 * Wants to maintain control over his food spending.
@@ -586,11 +586,11 @@ This empathy map represents a prospective university student whose meal decision
 - [Interview 4 - Food Options Around the University](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS2#34-interview-4---food-options-around-the-university)
 - [Journey Map - From Available Food to the Final Meal Outcome](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS2#62-journey-map---from-available-food-to-the-final-meal-outcome)
 
-#### Empathy Map Diagram
+### Empathy Map Diagram
 
 [View Empathy Map 4](https://github.com/user-attachments/files/31854578/EmpathyMap4.pdf)
 
-#### 1. Who are we empathizing with?
+### 1. Who are we empathizing with?
 
 The Hybrid Meal Decider is a university student with a changing academic schedule whose location and available meal time vary throughout the day.
 
@@ -598,7 +598,7 @@ When there is a long gap between activities, returning home and preparing food m
 
 Unlike the other prospective users, the Hybrid Meal Decider's defining challenge is not specifically food waste, restaurant uncertainty, or delivery stress. The main challenge is that the best meal alternative changes according to the student's current schedule, location, and available time.
 
-#### 2. What do they need to do?
+### 2. What do they need to do?
 
 - Decide which meal alternative best fits the current schedule and location.
 - Determine whether there is enough time to return home and prepare food.
@@ -607,7 +607,7 @@ Unlike the other prospective users, the Hybrid Meal Decider's defining challenge
 - Avoid unnecessary travel during limited meal windows.
 - Select the most practical alternative according to time, location, cost, and effort.
 
-#### 3. What do they see?
+### 3. What do they see?
 
 - A university schedule with different gaps between classes and activities.
 - Nearby restaurants when staying on campus.
@@ -616,7 +616,7 @@ Unlike the other prospective users, the Hybrid Meal Decider's defining challenge
 - Different travel times depending on the current location.
 - Unexpected academic activities that may reduce the available meal time.
 
-#### 4. What do they say?
+### 4. What do they say?
 
 - The amount of time available between activities affects where they can eat.
 - A long break can make returning home practical.
@@ -624,7 +624,7 @@ Unlike the other prospective users, the Hybrid Meal Decider's defining challenge
 - After finishing late, ordering may be more practical than traveling elsewhere.
 - The best meal option depends on the current location and schedule.
 
-#### 5. What do they do?
+### 5. What do they do?
 
 - Checks the time available before the next academic activity.
 - Considers the current location before choosing a meal alternative.
@@ -634,7 +634,7 @@ Unlike the other prospective users, the Hybrid Meal Decider's defining challenge
 - Changes the original meal plan when academic activities take longer than expected.
 - Compares time, travel effort, and cost before making the final decision.
 
-#### 6. What do they hear?
+### 6. What do they hear?
 
 - Classmates suggesting nearby places during breaks.
 - Friends discussing where to eat between classes.
@@ -644,9 +644,9 @@ Unlike the other prospective users, the Hybrid Meal Decider's defining challenge
 
 The available interviews provide limited evidence about the influence of family members, advertisements, or social media on this specific decision context.
 
-#### 7. What do they think and feel?
+### 7. What do they think and feel?
 
-##### Thinks
+### Thinks
 
 - Do I have enough time to go home?
 - Can I eat somewhere nearby before my next activity?
@@ -654,14 +654,14 @@ The available interviews provide limited evidence about the influence of family 
 - Which alternative fits my current location and schedule?
 - Will I have enough time to eat without being late?
 
-##### Feels
+### Feels
 
 - Pressured when the available meal window becomes shorter.
 - Frustrated when a planned meal option no longer fits the schedule.
 - Uncertain when several alternatives appear similarly convenient.
 - Relieved when an appropriate option can be identified quickly.
 
-##### Pains
+### Pains
 
 - Changing schedules make meal planning difficult.
 - The most practical meal option changes depending on location and available time.
@@ -669,7 +669,7 @@ The available interviews provide limited evidence about the influence of family 
 - Comparing alternatives can consume part of a short break.
 - Unnecessary travel reduces the actual time available for eating.
 
-##### Gains
+### Gains
 
 - Quickly identify the best meal alternative for the current context.
 - Adapt meal decisions to schedule changes.
