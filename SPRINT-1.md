@@ -839,8 +839,12 @@ The business questions were classified according to the framework presented in t
 | BQ8 | Recommendation impressions, explanation type, selections, user context | Calculate selection rate for each explanation and compare by context | Explanation-effectiveness bar chart |
 | BQ9 | Anonymized searches and selections, categories, prices, times, campus zones | Remove identifiers; aggregate demand by category, price range, time, and coarse zone | Partner demand report and heat map |
 | BQ10 | Anonymized demand, restaurant supply, categories, zones, preferences | Aggregate demand and supply; calculate demand-supply gaps; rank alternatives | User recommendations and authorized partner opportunity dashboard |
+| BQ11 | Notification-send events, delivery confirmations, open events, device OS, app version, timestamps | Group by OS and app version; calculate delivery rate and open rate within five minutes; compute delivery delays; flag values below target thresholds | Notification reliability dashboard with delivery-rate and open-rate charts |
+| BQ12 | Onboarding-step events, permission prompts shown, granted and denied events, abandonment events, permission order | Reconstruct onboarding funnels; calculate abandonment rate by permission step; compare grant and denial rates; identify the step with the highest drop-off | Onboarding funnel chart and permission drop-off comparison |
+| BQ13 | Menu-update timestamps, price-update timestamps, restaurant IDs, selection events, review scores | Calculate days since last menu or price update; classify listings by freshness; aggregate selection rates and average review scores; compare performance by update frequency | Partner health dashboard with freshness ranking and performance comparison |
+| BQ14 | Promotion impressions, redemption events, user budget, inventory expiration context, restaurant, discount, promotion time window | Filter valid promotions by budget and context; detect food close to expiration; calculate redemption rate; compare promotion effectiveness by context; rank relevant offers | Personalized promotion cards and aggregated promotion-performance dashboard |
 
-### VD Map Data Availability
+### VD Map Data 
 
 All raw-data sources are either generated through CampusMeal interactions or obtained through public or authorized restaurant and map services.
 
