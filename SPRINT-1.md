@@ -854,7 +854,9 @@ All raw-data sources are either generated through CampusMeal interactions or obt
 Continuous arrows in the VD Map represent data sources already available through the proposed solution. Dotted arrows represent external or partner sources whose availability must still be validated.
 
 [View the VD Map](https://drive.google.com/file/d/16vooP_BktTMNPTiaUY13ODa-KzgCb9um/view?usp=sharing)
+
 [VD map.drawio.pdf](https://github.com/user-attachments/files/31858019/VD.map.drawio.1.pdf)
+
 ### VD map.drawio.svg
 <img width="2222" height="1835" alt="VD map drawio" src="https://github.com/user-attachments/assets/cca8d379-296c-44f2-be7d-5cf49a0c1c67" />
 
