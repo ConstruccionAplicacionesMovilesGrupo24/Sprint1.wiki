@@ -374,7 +374,7 @@ This persona complements Persona 1 and Persona 2 by representing the "eating nea
   <img width="1522" height="1637" alt="Persona 3" src="https://github.com/user-attachments/assets/ba50cbc4-7aca-4c8d-b0b2-db58e0b01a86" />
 </a>
 
-###4.2 Analytics Persona
+### 4.2 Analytics Persona
 
 #### Laura Gómez — CampusMeal Product and Partnerships Analyst
 
