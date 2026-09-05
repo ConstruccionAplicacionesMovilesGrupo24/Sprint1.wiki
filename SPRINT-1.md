@@ -1,7 +1,6 @@
 <html><head></head><body><h1>Sprint 1 - Solution Context and Design</h1>
 <p>This page consolidates the required Sprint 1 wiki deliverables developed across MS2-MS4</p>
 <p><strong>Supporting research and design process:</strong> <a href="https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS2">MS2 - Design Thinking Process Practice</a></p>
-<hr>
 
 ---
 
