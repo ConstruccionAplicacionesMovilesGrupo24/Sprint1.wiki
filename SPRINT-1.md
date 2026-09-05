@@ -5,9 +5,7 @@
 
 
 
-This page consolidates the required Sprint 1 wiki deliverables developed across MS2-MS4
-
-**Supporting research and design process:** [[MS2 - Design Thinking Process Practice](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS2)](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS2)
+[[MS2 - Design Thinking Process Practice](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS2)](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS2)
 
 ---
 
