@@ -175,8 +175,6 @@ The value proposition responds directly to the evidence collected during Intervi
 
 ## 2. Problems-Alternatives-Solutions (PAS)
 
-The team has four members; therefore, this deliverable must contain at least eight PAS hypotheses.
-
 | # | Problem | Alternatives (how they solve it today) | Solution |
 |---|---------|-------------------------------------------|----------|
 | 1 | "Multiple times a week I have to decide whether to cook, walk to a restaurant, or order food, and I end up spending extra money on convenience even when it isn't actually cheaper or faster." | I decide on the spot, usually based on how tired or rushed I feel, without comparing the actual time and cost of each option. | A single comparison screen that scores the three alternatives (cook / walk / order) at once, based on prep or travel time, estimated cost, and ingredients close to expiration. |
@@ -505,8 +503,6 @@ Laura usually reviews CampusMeal dashboards from a desktop environment during pr
 
 ## 5. Empathy Maps
 
-> **FALTA COMPLETAR - VER ISSUE [[#19](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/issues/19)](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/issues/19)**
-
 ### Empathy Map 1 - "The Home Food Manager" (based on Daniel, Interview 3: Smart Food Management)
 
 **Source:** [[Link to MS2 interview](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS2#33-interview-3---smart-food-management)](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS2#33-interview-3---smart-food-management)
@@ -805,8 +801,6 @@ The available interviews provide limited evidence about the influence of family 
 
 ## 6. Business Questions
 
-The final version must contain 14 business questions: at least two Type 1, four Type 2, four Type 3, two Type 4, and two Type 5 questions.
-
 The business questions were classified according to the framework presented in the course. Type 1 focuses on application telemetry; Type 2 provides information directly to users; Type 3 supports decisions about application features; Type 4 obtains business value from aggregated data; and Type 5 combines objectives from multiple types.
 
 | ID | Type | Business Question | Decision Supported | Required Data | Data Source | Answer Presentation |
@@ -867,8 +861,6 @@ Continuous arrows in the VD Map represent data sources already available through
 
 ## 8. Functional Scenarios
 
-For a group of four, this section must contain at least eight functional scenarios. Each scenario must specify the user action, system response, and execution context.
-
 | ID | Scenario | User Action | System Response | Execution Context |
 |---|---|---|---|---|
 | FS1 | Register a food item via barcode scan | The user opens the inventory screen, taps "Add item," and scans a product barcode with the camera. | The system looks up the barcode against the product database, pre-fills name, category, and a default expiration estimate, and asks the user to confirm quantity and purchase date. | At home, right after grocery shopping, with a stable connection and camera permission already granted. |
@@ -881,9 +873,175 @@ For a group of four, this section must contain at least eight functional scenari
 | FS8 | Submit a post-meal evaluation | After eating, the user opens (or responds to a prompt for) a structured evaluation of portion size, taste, freshness, waiting time, and price-quality value. | The system stores the structured review, updates the restaurant's aggregate rating, and feeds the evaluation into future recommendation ranking for that user and similar users. | Shortly after finishing a meal, at the restaurant or back on campus, possibly with limited time before the next class. |
 
 ---
-
 ## 9. Quality Scenarios
 
-For a group of four, this section must contain at least eight quality scenarios. Each scenario must specify its name, quality attribute, application status and context, change in context, and system reaction.
+The following quality scenarios describe situations that CampusMeal may face in its real execution environment.
 
-> **FALTA COMPLETAR - VER ISSUE [[#23](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/issues/23)](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/issues/23)**
+Each scenario includes the application status and runtime context, a change in that context, and the expected system reaction.
+
+---
+
+### QS1 — Meal Decision With Unstable Connectivity
+
+**Quality attributes:** Eventual Connectivity, Availability, Usability
+
+**App status and context:**  
+The Independent Meal Planner is on campus during lunch time and opens the Cook / Walk / Order comparison screen. The application has previously synchronized the user's food inventory and some nearby restaurant information.
+
+**Changes in the context:**  
+The user's mobile connection becomes unstable or is completely lost while the application is loading restaurant information and meal recommendations.
+
+**System reaction to the changes in the context:**  
+CampusMeal must continue displaying locally available information, including the user's cached inventory and the most recently synchronized restaurant data. Cached restaurant information must clearly indicate when it was last updated. Features that require connectivity must be identified as temporarily unavailable instead of blocking the entire application. Any user action that can be synchronized later should be queued and retried when connectivity returns.
+
+---
+
+### QS2 — Slow Recommendation Generation During Lunch Peak
+
+**Quality attributes:** Performance, GUI Responsiveness, Scalability
+
+**App status and context:**  
+A student has a limited lunch break and requests a comparison between cooking, walking to a restaurant, and ordering food. The recommendation engine must evaluate inventory, expiration dates, preparation time, nearby restaurants, prices, and user preferences.
+
+**Changes in the context:**  
+Many students around campus use CampusMeal simultaneously during the lunch period, increasing the number of recommendation and restaurant-search requests.
+
+**System reaction to the changes in the context:**  
+CampusMeal must remain responsive while recommendations are calculated. The interface should display a loading state immediately and keep navigation controls usable. The backend should prioritize the information necessary for the first recommendation results instead of waiting for every candidate to be processed. Under normal expected peak load, the first useful recommendations should be returned within a few seconds and the application should not freeze or become unresponsive.
+
+---
+
+### QS3 — Location Permission Is Denied
+
+**Quality attributes:** Privacy, Security, Usability, Resilience
+
+**App status and context:**  
+The Campus Restaurant Decider opens the nearby restaurant feature for the first time. The application requests permission to access the device location.
+
+**Changes in the context:**  
+The user denies location permission because they do not want to continuously share their precise location.
+
+**System reaction to the changes in the context:**  
+CampusMeal must not prevent the user from using restaurant discovery. The application should explain why location is useful and provide alternatives such as manually selecting the university campus or entering a general location. Precise location must not be collected without permission, and the application should continue providing restaurant results using the manually selected context.
+
+---
+
+### QS4 — External Map or Travel-Time Service Fails
+
+**Quality attributes:** Resilience, Availability, Fault Tolerance
+
+**App status and context:**  
+A user is comparing nearby restaurants using walking-time estimates provided by an external map service.
+
+**Changes in the context:**  
+The map or routing service becomes unavailable, returns an error, or exceeds an external API usage limit.
+
+**System reaction to the changes in the context:**  
+CampusMeal must continue showing restaurant information that does not depend on the failed service, such as menus, prices, opening hours, reviews, and previously known distance information. The application should clearly indicate that live walking-time estimates are temporarily unavailable. The failure of the external service must not cause the complete meal-decision flow to fail.
+
+---
+
+### QS5 — Incorrect Item Detected From Receipt or Image
+
+**Quality attributes:** Resilience, Data Integrity, Usability
+
+**App status and context:**  
+The Time-Constrained Food Manager registers groceries by scanning a receipt, barcode, or photograph instead of entering each item manually.
+
+**Changes in the context:**  
+The recognition service incorrectly identifies an ingredient, quantity, product name, or expiration-related information.
+
+**System reaction to the changes in the context:**  
+CampusMeal must allow the user to review and correct detected information before it becomes part of the active inventory. Low-confidence values should be visibly marked for confirmation. The application should not automatically overwrite existing inventory data with uncertain recognition results. If recognition fails completely, manual registration must remain available.
+
+---
+
+### QS6 — Restaurant Information Is Outdated
+
+**Quality attributes:** Data Freshness, Reliability, Usability
+
+**App status and context:**  
+The Campus Restaurant Decider is considering a restaurant based on its menu, price, opening hours, and other information available in CampusMeal.
+
+**Changes in the context:**  
+The restaurant information has not been updated recently, or the partner has changed prices or menu items without updating CampusMeal.
+
+**System reaction to the changes in the context:**  
+CampusMeal must display the date or time of the last verified update. Information considered stale should be clearly identified and may receive a lower confidence or ranking than recently updated alternatives. Users should not be presented with outdated information as if it were confirmed current data. Restaurant partners should be encouraged to update stale information.
+
+---
+
+### QS7 — User With Visual Accessibility Needs
+
+**Quality attributes:** Accessibility, Usability
+
+**App status and context:**  
+A university student with low vision or a user relying on the operating system's accessibility features uses CampusMeal to review meal recommendations and restaurant information.
+
+**Changes in the context:**  
+The user increases the system font size, enables a screen reader, or uses the application under difficult outdoor lighting conditions.
+
+**System reaction to the changes in the context:**  
+CampusMeal must preserve readable layouts when text size increases and avoid clipping essential information. Interactive elements and images must include accessible labels where appropriate. Important states such as expiration warnings must not depend exclusively on color. Text and controls should maintain sufficient visual contrast, and primary actions should remain understandable and operable through assistive technologies.
+
+---
+
+### QS8 — Device Is Running Low on Battery
+
+**Quality attributes:** Energy Efficiency, Performance, Usability
+
+**App status and context:**  
+A student is using CampusMeal throughout the university day. The application may use location information, notifications, restaurant information, inventory synchronization, and recommendation services.
+
+**Changes in the context:**  
+The device enters a low-battery state while the user still needs to decide where or what to eat.
+
+**System reaction to the changes in the context:**  
+CampusMeal should reduce non-essential background operations, repeated location updates, and unnecessary synchronization. Essential user-triggered functions such as viewing inventory, expiration warnings, and meal comparisons should remain available. Battery-saving behavior must not cause data corruption or silently remove important expiration information.
+
+---
+
+### QS9 — Expiration Notification Cannot Be Delivered
+
+**Quality attributes:** Reliability, Eventual Connectivity, Resilience
+
+**App status and context:**  
+CampusMeal has identified food that will expire soon and schedules an expiration reminder for the user.
+
+**Changes in the context:**  
+The device is offline, notification permission has been disabled, or the push-notification provider temporarily fails to deliver the notification.
+
+**System reaction to the changes in the context:**  
+The application must not rely exclusively on the push notification to communicate expiration risk. The warning should also appear inside CampusMeal the next time the user opens the application. When appropriate, failed notifications may be retried after connectivity returns, but duplicate notifications should be avoided. The inventory expiration state must remain correct independently of notification delivery.
+
+---
+
+### QS10 — Unauthorized Access to Analytics Data
+
+**Quality attributes:** Security, Privacy, Confidentiality
+
+**App status and context:**  
+CampusMeal stores anonymized and aggregated information about searches, restaurant selections, demand patterns, preferences, and restaurant performance for analytics and partner dashboards.
+
+**Changes in the context:**  
+A restaurant partner or unauthorized user attempts to access individual student information, precise movement data, another restaurant's private analytics, or data outside their authorized role.
+
+**System reaction to the changes in the context:**  
+CampusMeal must deny the request and enforce role-based access control. Partner-facing analytics must expose only authorized, aggregated information and must not reveal individual consumption histories, exact user locations, or identifiable personal profiles. Unauthorized access attempts should be logged for security monitoring without exposing sensitive information in the error response.
+
+---
+
+## Quality Attribute Coverage
+
+| Scenario | Main Quality Attributes |
+|---|---|
+| **QS1** | Eventual Connectivity, Availability, Usability |
+| **QS2** | Performance, GUI Responsiveness, Scalability |
+| **QS3** | Privacy, Security, Usability, Resilience |
+| **QS4** | Resilience, Availability, Fault Tolerance |
+| **QS5** | Resilience, Data Integrity, Usability |
+| **QS6** | Data Freshness, Reliability, Usability |
+| **QS7** | Accessibility, Usability |
+| **QS8** | Energy Efficiency, Performance |
+| **QS9** | Reliability, Eventual Connectivity, Resilience |
+| **QS10** | Security, Privacy, Confidentiality |
