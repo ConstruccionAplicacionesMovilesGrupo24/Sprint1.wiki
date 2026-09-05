@@ -340,7 +340,7 @@ This persona complements the other food-related prospective users by representin
 
 
 <a href="https://github.com/user-attachments/assets/3db115eb-5ea2-427f-9e05-234c98cd5582" target="_blank">
-  <img width="1522" height="1637" alt="image" src="https://github.com/user-attachments/assets/3db115eb-5ea2-427f-9e05-234c98cd5582" />
+  <img src="https://github.com/user-attachments/assets/3db115eb-5ea2-427f-9e05-234c98cd5582" alt="Independent Meal Planner Persona" width="700" />
 </a>
 ### Persona 2 The Time-Constrained Food Manager
 
