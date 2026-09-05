@@ -375,8 +375,15 @@ This persona complements Persona 1 and Persona 2 by representing the "eating nea
 </a>
 ### 4.2 Analytics Persona
 
-
 #### Laura Gómez — CampusMeal Product and Partnerships Analyst
+
+#### Analytics Persona Diagram
+
+<a href="PEGA_AQUI_EL_LINK_DE_LA_IMAGEN" target="_blank">
+  <img src="PEGA_AQUI_EL_LINK_DE_LA_IMAGEN" alt="Laura Gómez - CampusMeal Analytics Persona" width="100%" />
+</a>
+
+[View Analytics Persona PDF](PEGA_AQUI_EL_LINK_DEL_PDF)
 
 **Role:** Product and Partnerships Analyst
 
@@ -487,6 +494,8 @@ Laura regularly uses:
 #### Work context
 
 Laura usually reviews CampusMeal dashboards from a desktop environment during product and restaurant-partnership meetings. She compares current indicators with previous periods, investigates significant changes, and prepares evidence-based recommendations for the product team and restaurant partners.
+
+
 
 ---
 
