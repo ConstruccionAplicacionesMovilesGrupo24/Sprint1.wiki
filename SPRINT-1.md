@@ -43,12 +43,6 @@ CampusMeal | Recurring partner revenue and the information required to improve t
 Universities or campus programs | Information that may support student well-being and food-waste initiatives. | Possible institutional partnerships, communication channels, and support for campus adoption.
 
 
-<hr>
-<h2>9. Quality Scenarios</h2>
-<p>For a group of four, this section must contain at least eight quality scenarios. Each scenario must specify its name, quality attribute, application status and context, change in context, and system reaction.</p>
-<blockquote>
-<p><strong>FALTA COMPLETAR - VER ISSUE <a href="https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/issues/23">#23</a></strong></p>
-</blockquote></body></html># Sprint 1 - Solution Context and Design
 
 This page consolidates the required Sprint 1 wiki deliverables developed across MS2-MS4
 
