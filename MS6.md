@@ -98,7 +98,7 @@ It is suitable for:
 Using beige also reduces the visual intensity of the interface and helps the food-related accent colours remain noticeable.
 
 
-**White:**White is used to maintain simplicity, cleanliness, and visual separation between interface elements.
+**White:** White is used to maintain simplicity, cleanliness, and visual separation between interface elements.
 
 Within CampusMeal, white is useful for:
 
