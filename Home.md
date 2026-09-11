@@ -7,3 +7,5 @@
   * [MS3](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS3)
   * [MS4](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS4)
 * [SPRINT 2](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/Sprint-2)
+  * [MS6](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS6)
+  * [MS7](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS7)
