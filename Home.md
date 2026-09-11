@@ -9,5 +9,7 @@
 
 * [SPRINT 1](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/SPRINT-1)
 
+* [MS6](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS6)
+
 * [SPRINT 2](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/SPRINT-2)
 
