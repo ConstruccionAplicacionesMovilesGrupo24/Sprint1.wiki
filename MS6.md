@@ -136,7 +136,65 @@ Overall, the palette is intended to create a **friendly, food-oriented, and easy
 
 ***
 
+### Fonts
+
+**Primary typeface: Inter.** CampusMeal uses the typography scale already defined in the Figma **Fundamentos** frame. The same family is used for headings, body text and labels so that the meal alternatives share a consistent visual hierarchy.
+
+#### Typography scale
+
+Sizes and line heights below are Figma values in pixels.
+
+| Existing text style | Size / line height | Weight | Intended role |
+|---|---|---|---|
+| Display/L | 32 / 40 | Bold | Main display heading |
+| Heading/XL | 24 / 32 | Bold | Large screen heading |
+| Heading/L | 20 / 28 | Semibold | Main heading |
+| Heading/M | 17 / 24 | Semibold | Section heading |
+| Body/L | 16 / 24 | Regular | Main body content |
+| Body/M | 15 / 22 | Regular | Supporting body content |
+| Body/S | 13 / 18 | Regular | Compact descriptions |
+| Label/L | 16 / 20 | Semibold | Prominent action label |
+| Label/M | 14 / 18 | Medium | Standard label |
+| Label/S | 12 / 16 | Semibold | Compact label |
+| Caption | 11 / 14 | Medium | Supplementary caption |
+
+#### Rationale and use
+
+Larger and heavier headings establish the reading order, while regular body text keeps descriptions easy to scan. Consistent labels help users recognize actions across screens. Cost, time and expiration information should remain prominent enough to compare; small captions are reserved for supplementary information. Long text and enlarged text should be checked for clipping in the native implementations.
+
+The reference follows the existing design system rather than introducing a second set of text styles. [View Fonts, Icons and Images in Figma](https://www.figma.com/design/n5XwiFX9JwaGvr9pkhoO0L/CampusMealUI?node-id=79-487).
+
+Typeface source and licence: [Inter — SIL Open Font License](https://rsms.me/inter/).
+
+***
+
 ### Icons and images
+
+#### Comparison icons
+
+The **11 Comparación** screen uses three **Material Symbols Rounded** icons to distinguish the main meal alternatives. Each icon is a 24 × 24 vector with an outlined appearance and weight 400. The rounded shapes and warm brown colour complement the existing CampusMeal palette.
+
+| Alternative | Symbol | Meaning |
+|---|---|---|
+| Cook at home | skillet | Prepare food using available ingredients |
+| Walk | directions_walk | Walk to a nearby restaurant |
+| Order | delivery_dining | Order food for delivery |
+
+The icons accompany the existing text labels; they do not replace the explanations, estimated costs or times. [View the updated comparison screen](https://www.figma.com/design/n5XwiFX9JwaGvr9pkhoO0L/CampusMealUI?node-id=24-288).
+
+#### Existing navigation and status indicators
+
+The shared navigation components retain their Home, Inventory, Decide and Profile symbols with visible labels. Expiration indicators combine shapes, colour and text such as **Due today** or **Due in 2 days**. These existing symbols are distinct from the three added Material Symbols; this section does not claim that all prototype icons come from that library.
+
+For implementation, icon-only controls need accessible names. Decorative icons next to equivalent text should avoid duplicate screen-reader announcements. Important states should continue to be understandable without colour alone.
+
+#### Images
+
+The current restaurant artwork is illustrative and is not a photograph of an actual dish. When food photographs are introduced, they should be owned by the team or used under an appropriate licence, with their source recorded. Generic imagery should not be presented as a photograph of a specific restaurant's food.
+
+Use a consistent crop for comparable cards. Keep cost, time and distance outside imagery so that they remain readable. When a photograph is unavailable, use a neutral placeholder with **Photo unavailable**. Meaningful images need accessible descriptions; decorative artwork should not distract from the meal decision.
+
+[View the visual reference and image guidelines](https://www.figma.com/design/n5XwiFX9JwaGvr9pkhoO0L/CampusMealUI?node-id=79-487). Icon source and licence: [Google Material Symbols — Apache License 2.0](https://developers.google.com/fonts/docs/material_symbols).
 
 ***
 
