@@ -200,8 +200,70 @@ Use a consistent crop for comparable cards. Keep cost, time and distance outside
 
 ### UI prototype
 
+CampusMeal's UI/UX design is delivered as a high-fidelity, interactive Figma prototype — not static mockups. It has 20 connected screens, all built from the shared component library (Button, TextField, Chip, UrgencyBadge, StatusPill, AppBar, BottomNav) and the colour/typography tokens defined in the **Fundamentos** page, so every screen shares one consistent visual system.
+
+[View the interactive prototype](https://www.figma.com/proto/n5XwiFX9JwaGvr9pkhoO0L/CampusMealUI?page-id=0%3A1&node-id=18-9&p=f&viewport=111%2C-128%2C0.27&t=k0wz2rOL6PgZfBjn-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=18%3A9&show-proto-sidebar=1)
+
+
+The 20 screens cover the full journey, not just the happy path:
+
+<img width="1472" height="2596" alt="00-all-screens-overview" src="https://github.com/user-attachments/assets/6881d183-1ea8-43f2-b789-156997c8ca93" />
+
+| Group | Screens |
+|---|---|
+| Onboarding & auth | 01 Login · 02 Register · 03 Preferences · 04 Location permission |
+| Core loop | 05 Home · 06 Inventory · 07 Add item · 08 Set context · 09 Restaurants · 10 Restaurant detail · 11 Comparison |
+| Account | 12 Profile |
+| Location edge states | 13 Location granted · 14 Location denied |
+| Data/availability edge states | 15 Empty inventory · 16 No results · 17 Loading recommendation · 18 Routes unavailable |
+| Connectivity/session edge states | 19 Offline with cache · 20 Session expired |
+
+The edge-case screens exist because Sprint 2's business questions (BQ2, BQ4, BQ5, BQ8) all depend on live data — location, routing, and the backend's recommendation scoring — that can be slow, unavailable, or fail. The prototype documents what the interface does in each of those failure modes, not only when everything works.
+
+<img width="390" height="844" alt="01-login" src="https://github.com/user-attachments/assets/0ff3d837-ccef-421a-a7f6-30020e517e5c" />
+
+<img width="390" height="844" alt="05-home-tabbar" src="https://github.com/user-attachments/assets/21aaf865-5c87-4424-a67a-ecaf4ade411a" />
 ***
 
 ### Navigational patterns
 
-***
+The prototype's screen-to-screen connections were inspected directly in Figma (via each button's actual configured interaction), so the patterns below describe what is really wired, not an idealized version.
+
+**1. Stack push, with native back**
+The primary flow — Login → Register → Preferences → Home, and inside Home: Home → Set context → Location permission → Restaurants → Restaurant detail → Comparison — uses push transitions. Every pushed screen's back chevron is wired as a native "back" action, returning one level up the stack rather than to a hardcoded screen, matching standard iOS/Android back behaviour.
+
+<img width="390" height="844" alt="image" src="https://github.com/user-attachments/assets/f49c626a-eccd-4bb0-a0a4-a4e9e46e784f" />
+
+**2. Tab bar — peer navigation, not a stack**
+Home / Inventory / Decide / Profile in the bottom tab bar use a dissolve transition rather than push. This is deliberate: switching tabs moves between sibling destinations at the same level of the app, with no back-stack between them — exactly how native tab bars behave.
+
+**3. Auto-navigation on async completion**
+The "17 Loading recommendation" screen advances to "11 Comparison" automatically after a timeout, with no user action required. This models the real wait for the backend's cook/walk/order scoring (BQ5) to finish calculating.
+
+<img width="390" height="844" alt="17-loading" src="https://github.com/user-attachments/assets/6dca0e3f-de2f-4820-b753-1ae36f8b96f6" />
+
+<img width="390" height="844" alt="image" src="https://github.com/user-attachments/assets/c0624993-45a8-45f9-b8a6-0d6167fb14f8" />
+
+**4. Full-screen state takeovers**
+"20 Session expired" and "19 Offline with cache" replace Home via dissolve instead of push. Both represent the *same screen slot* in a different state — an interstitial or system-level condition — rather than a new place in the app's information architecture. Session expired offers two exits: "Log in" (back to Login) or "Continue offline" (into the offline-with-cache state).
+
+<img width="390" height="844" alt="image" src="https://github.com/user-attachments/assets/00b28f24-d17d-4995-9119-8279d178a196" />
+
+<img width="390" height="844" alt="image" src="https://github.com/user-attachments/assets/2dafd018-8871-48b0-be44-0321439edd86" />
+
+**5. Recovery loops from edge states**
+Each edge-case screen provides a path back into the normal flow once its blocking condition is resolved: "16 No results" can widen the filters, change filters, or fall back to what can be cooked at home; "18 Routes unavailable" can retry the route calculation or continue with partial data; "14 Location denied" can retry location or fall through to "16 No results."
+
+<img width="390" height="844" alt="16-no-results" src="https://github.com/user-attachments/assets/28e9616e-5ae8-435c-9f71-a23a0d08689e" />
+
+**Summary table**
+
+| From | Trigger | Destination | Transition |
+|---|---|---|---|
+| 01 Login | Log in | 05 Home | Push |
+| 01 Login | Create account | 02 Register | Push |
+| Any tab item | Tap | 05 Home / 06 Inventory / 08 Set context / 12 Profile | Dissolve |
+| Any pushed screen | Back chevron | Previous screen | Back |
+| 17 Loading recommendation | Timeout | 11 Comparison | Dissolve (auto) |
+| 12 Profile | Log out | 01 Login | Dissolve |
+| 20 Session expired | Log in / Continue offline | 01 Login / 19 Offline with cache | Dissolve |
