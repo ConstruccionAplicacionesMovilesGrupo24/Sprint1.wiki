@@ -43,3 +43,62 @@ Each responsible member must contribute to all the elements required to implemen
 - Automated tests.
 - Documentation of the implemented solution.
 - Repository evidence through issues, commits, pull requests, and code reviews.
+
+## CampusMeal Analytics Pipeline
+
+```mermaid
+flowchart TD
+    A["Mobile clients<br/>Android — Kotlin<br/>iOS — Swift"]
+    B["External services<br/>Restaurants and routes"]
+    C["NestJS REST API<br/>Data validation and ingestion"]
+    D["PostgreSQL<br/>Operational data and analytics events"]
+
+    A -->|"User data, context and interactions"| C
+    B -->|"Restaurant and route data"| C
+    C -->|"Validated records"| D
+
+    D --> E["Operational analytics<br/>BQ2, BQ4 and BQ5"]
+    D --> F["Historical analytics<br/>BQ8"]
+
+    E --> G["Expiring-product alerts<br/>Context-aware restaurants<br/>Cook–walk–order comparison"]
+    F --> H["Recommendation explanation<br/>selection metrics"]
+
+    G --> I["API results"]
+    H --> I
+
+    I --> A
+    A -->|"Recommendation viewed or selected"| C
+```
+
+### Pipeline description
+
+1. The Android and iOS applications collect user preferences, inventory
+   information, context data, and recommendation interactions.
+
+2. The NestJS REST API receives and validates the data. It also obtains
+   restaurant and route information from external services.
+
+3. PostgreSQL stores operational records and analytics events in a
+   centralized database.
+
+4. The operational analytics process uses the stored data to answer:
+
+   - **BQ2:** Which inventory products are close to expiration?
+   - **BQ4:** Which restaurants are appropriate for the user's current
+     context?
+   - **BQ5:** Which option is more convenient among cooking, walking to a
+     restaurant, or ordering food?
+
+5. The historical analytics process uses recommendation interaction events
+   to answer:
+
+   - **BQ8:** Which recommendation explanations achieve the highest user
+     selection rate?
+
+6. The backend returns the calculated results through the REST API so that
+   both mobile applications can display the same recommendations.
+
+7. When users view or select a recommendation, the application sends a new
+   analytics event to the backend. This interaction completes the feedback
+   loop used by BQ8.
+
