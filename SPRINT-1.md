@@ -1006,6 +1006,8 @@ The team prepared a video discussing the main ethical considerations associated 
 
 * [video link](https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Fbloqueneon.uniandes.edu.co%2Fd2l%2Fcommon%2Fdialogs%2FquickLink%2FquickLink.d2l%3Fou%3D487120%26type%3Ddropbox%26rcode%3DAC170A2A-D71A-4159-83F7-8FCD80D6644C-2318032&data=05%7C02%7Cd.vargasl2%40uniandes.edu.co%7C24a91dc1e04d4dbfea3e08df0ab39421%7Cfabd047cff48492a8bbb8f98b9fb9cca%7C0%7C0%7C639241438547186509%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=ECajcYZriE6FrNDAucHIKugkAtsi7dAtXaxVr4ZuvJw%3D&reserved=0)
 
+* [Updated video link](https://uniandes-my.sharepoint.com/:v:/g/personal/d_vargasl2_uniandes_edu_co/IQCWj8rVWU-2SIW-Ncuau1hrAUoZjhfbWh--_AfKyvumPx0?e=DQBNg5)
+
 ## Collaboration evidence
 
 The team managed Sprint 1 activities using GitHub collaboration tools.
