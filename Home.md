@@ -11,6 +11,6 @@
   * [MS7](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2/wiki/MS7)
 
 # Important Links
-[CampusMeal Back](https://github.com/ConstruccionAplicacionesMovilesGrupo24/CampusMealBack)
-[CampusMeal Front Kotlin](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin)
-[CampusMeal Front Swift](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Swift)
+* [CampusMeal Back](https://github.com/ConstruccionAplicacionesMovilesGrupo24/CampusMealBack)
+* [CampusMeal Front Kotlin](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin)
+* [CampusMeal Front Swift](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Swift)
