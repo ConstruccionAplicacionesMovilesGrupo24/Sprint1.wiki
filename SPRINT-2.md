@@ -449,7 +449,7 @@ The proposed architecture supports all minimum Sprint 2 functionalities using a 
 ## Screenshots
 
 Las capturas de Android provienen de la evidencia adjunta del equipo, tomada el 25 de septiembre de 2026 entre las 21:29 y las 21:48 (hora de Bogotá) en un emulador Android 16 (API 36). El [registro de evidencia de Android](README.md) relaciona cada pantalla con la llamada y el estado HTTP observados por el equipo en el backend local. Las imágenes y ese registro acompañan a esta página.
-
+![alt](url)
 | View | Platform | Owner | Screenshot |
 |---|---|---|---|
 | Login | iOS | Daniel | <img width="250" alt="Login" src="https://github.com/user-attachments/assets/ff30a678-649a-47f5-990f-ec2dc85559fb" /> |
@@ -457,21 +457,21 @@ Las capturas de Android provienen de la evidencia adjunta del equipo, tomada el 
 | Context | iOS | Daniel | <img width="250" alt="Context" src="https://github.com/user-attachments/assets/5d0c3b21-8392-482f-97ea-0416069ec3df" /> |
 | Decision (Cook/Walk/Order) | iOS | Daniel/Carlos | <img width="250" alt="Decision" src="https://github.com/user-attachments/assets/0856a782-bbec-41f8-a7a3-1ac88457ac67" /> |
 | Restaurants | iOS | Daniel | <img width="250" alt="Restaurants" src="https://github.com/user-attachments/assets/2247aa7a-a3db-409f-b9f5-3affa65e9a61" /> |
-| Login | Android | Juan Pablo/Natalia | <img width="250" alt="Android: Login" src="01-login.png" /> |
-| Registro | Android | Juan Pablo/Natalia | <img width="250" alt="Android: Registro" src="02-registro.png" /> |
-| Inicio | Android | Juan Pablo/Natalia | <img width="250" alt="Android: Inicio" src="03-home.png" /> |
-| Inventario: lista | Android | Juan Pablo/Natalia | <img width="250" alt="Android: Inventario: lista" src="04-inventario-lista.png" /> |
-| Inventario: agregar | Android | Juan Pablo/Natalia | <img width="250" alt="Android: Inventario: agregar" src="05-inventario-agregar.png" /> |
-| Inventario: editar | Android | Juan Pablo/Natalia | <img width="250" alt="Android: Inventario: editar" src="06-inventario-editar.png" /> |
-| Inventario: consumido | Android | Juan Pablo/Natalia | <img width="250" alt="Android: Inventario: consumido" src="07-inventario-consumido.png" /> |
-| Formulario de contexto | Android | Juan Pablo/Natalia | <img width="250" alt="Android: Formulario de contexto" src="08-contexto-formulario.png" /> |
-| Resultados de restaurantes | Android | Juan Pablo/Natalia | <img width="250" alt="Android: Resultados de restaurantes" src="09-restaurantes-resultados.png" /> |
-| Detalle del restaurante | Android | Juan Pablo/Natalia | <img width="250" alt="Android: Detalle del restaurante" src="10-restaurante-detalle.png" /> |
-| Comparación Cook / Walk / Order | Android | Juan Pablo/Natalia | <img width="250" alt="Android: Comparación Cook / Walk / Order" src="11-decision-comparacion.png" /> |
-| Alternativas: Order | Android | Juan Pablo/Natalia | <img width="250" alt="Android: Alternativas: Order" src="12-decision-alternativas-order.png" /> |
-| Selección guardada | Android | Juan Pablo/Natalia | <img width="250" alt="Android: Selección guardada" src="13-decision-seleccion-guardada.png" /> |
-| Perfil | Android | Juan Pablo/Natalia | <img width="250" alt="Android: Perfil" src="14-perfil.png" /> |
-| Inventario sin conexión | Android | Juan Pablo/Natalia | <img width="250" alt="Android: Inventario sin conexión" src="15-inventario-sin-conexion.png" /> |
+| Login | Android | Juan Pablo/Natalia | <img width="250" alt="Android: Login" src="https://github.com/user-attachments/assets/c840236f-17ad-477b-8240-5db190235ed7" /> |
+| Registro | Android | Juan Pablo/Natalia | <img width="250" alt="Android: Registro" src="https://github.com/user-attachments/assets/28a6ea51-f2e1-4651-837b-0aeb3783f701" /> |
+| Inicio | Android | Juan Pablo/Natalia | <img width="250" alt="Android: Inicio" src="https://github.com/user-attachments/assets/1071434b-b0d6-4a6c-8cf2-1a49780f62f1" /> |
+| Inventario: lista | Android | Juan Pablo/Natalia | <img width="250" alt="Android: Inventario: lista" src="https://github.com/user-attachments/assets/8e1fc527-9a95-4691-92a1-2e002d9d30ca" /> |
+| Inventario: agregar | Android | Juan Pablo/Natalia | <img width="250" alt="Android: Inventario: agregar" src="https://github.com/user-attachments/assets/c6778b63-44ac-4866-aed0-8f29e3a18603" /> |
+| Inventario: editar | Android | Juan Pablo/Natalia | <img width="250" alt="Android: Inventario: editar" src="https://github.com/user-attachments/assets/d58c974c-ba52-44e4-a120-c0f75758b581" /> |
+| Inventario: consumido | Android | Juan Pablo/Natalia | <img width="250" alt="Android: Inventario: consumido" src="https://github.com/user-attachments/assets/f1684b10-a706-44bc-bcfe-71a82cbae73d" /> |
+| Formulario de contexto | Android | Juan Pablo/Natalia | <img width="250" alt="Android: Formulario de contexto" src="https://github.com/user-attachments/assets/7efc8fda-7d85-4f1d-a4f1-cf27fb26b491" /> |
+| Resultados de restaurantes | Android | Juan Pablo/Natalia | <img width="250" alt="Android: Resultados de restaurantes" src="https://github.com/user-attachments/assets/e21abe88-dcec-456e-8ae2-efc61877c4e1" /> |
+| Detalle del restaurante | Android | Juan Pablo/Natalia | <img width="250" alt="Android: Detalle del restaurante" src="https://github.com/user-attachments/assets/67d0a5df-ea2d-4679-87f9-4c5f733343da" /> |
+| Comparación Cook / Walk / Order | Android | Juan Pablo/Natalia | <img width="250" alt="Android: Comparación Cook / Walk / Order" src="https://github.com/user-attachments/assets/db51ba30-a47b-46c4-87b0-11a1f678be1f" /> |
+| Alternativas: Order | Android | Juan Pablo/Natalia | <img width="250" alt="Android: Alternativas: Order" src="https://github.com/user-attachments/assets/65459e67-e5aa-4913-b58e-76c70b3d3b5c" /> |
+| Selección guardada | Android | Juan Pablo/Natalia | <img width="250" alt="Android: Selección guardada" src="https://github.com/user-attachments/assets/1d9270c8-bc66-4f24-844c-855406b0d4a5" /> |
+| Perfil | Android | Juan Pablo/Natalia | <img width="250" alt="Android: Perfil" src="https://github.com/user-attachments/assets/b3a7f69f-3299-46ef-af82-b7b00ee72c96" /> |
+| Inventario sin conexión | Android | Juan Pablo/Natalia | <img width="250" alt="Android: Inventario sin conexión" src="https://github.com/user-attachments/assets/3c6cf3b5-0b62-48dd-954d-15e9c4f8b816" /> |
 
 ---
 
