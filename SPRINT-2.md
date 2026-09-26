@@ -442,14 +442,14 @@ The proposed architecture supports all minimum Sprint 2 functionalities using a 
 
 ## Screenshots
 
-| View | Platform | Responsible |
-|---|---|---|
-| Login | iOS | Daniel |
-| Home | iOS | Carlos / Daniel |
-| Restaurants | iOS | Daniel |
-| Decision (Cook/Walk/Order) | iOS | Daniel / Carlos |
-| Context | iOS | Daniel |
-| *(equivalent views)* | Android | Juan Pablo / Natalia |
+| View | Platform | Owner | Screenshot |
+|---|---|---|---|
+| Login | iOS | Daniel | <img width="250" alt="Login" src="https://github.com/user-attachments/assets/ff30a678-649a-47f5-990f-ec2dc85559fb" /> |
+| Home | iOS | Carlos/Daniel | <img width="250" alt="Home" src="https://github.com/user-attachments/assets/c1182f1d-4356-4f82-adc7-82b3a63bfba4" /> |
+| Context | iOS | Daniel | <img width="250" alt="Context" src="https://github.com/user-attachments/assets/5d0c3b21-8392-482f-97ea-0416069ec3df" /> |
+| Decision (Cook/Walk/Order) | iOS | Daniel/Carlos | <img width="250" alt="Decision" src="https://github.com/user-attachments/assets/0856a782-bbec-41f8-a7a3-1ac88457ac67" /> |
+| Restaurants | iOS | Daniel | <img width="250" alt="Restaurants" src="https://github.com/user-attachments/assets/2247aa7a-a3db-409f-b9f5-3affa65e9a61" /> |
+| (Android equivalents) | Android | Juan Pablo/Natalia | `[WRITE HERE: Android screenshots]` |
 
 ---
 
