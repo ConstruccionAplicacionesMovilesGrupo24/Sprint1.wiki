@@ -1,5 +1,11 @@
 # Sprint 2
 
+# Important Links
+* [CampusMeal Back](https://github.com/ConstruccionAplicacionesMovilesGrupo24/CampusMealBack)
+* [CampusMeal Front Kotlin](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin)
+* [CampusMeal Front Swift](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Swift)
+* [Ethics video](https://youtu.be/Z_QJbMe9Occ)
+
 ## 1. Implemented Business Questions
 
 The team prioritized BQ2, BQ4 and BQ5 because they connect food-waste prevention with a practical meal decision: identify food nearing expiration, find restaurants that fit the current context, and compare cooking, walking and ordering. BQ8 then evaluates which explanation is associated with users choosing an alternative, using historical impression and selection events to inform later product decisions.
@@ -351,8 +357,6 @@ Las capturas de Android provienen de la evidencia adjunta del equipo, tomada el 
 ---
 
 ## List of Implemented Features
-
-*(New section — the deliverable requires it explicitly and it did not exist in the wiki. "Failure to submit this component will result in the deliverable not being graded".)*
 
 ### iOS (Swift)
 
