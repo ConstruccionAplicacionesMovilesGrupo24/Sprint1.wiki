@@ -195,51 +195,10 @@ The mobile applications and backend use separate internal patterns suited to the
 
 **Diagram 3 — Internal Patterns and Responsibilities**
 
-## Diagram 3 — Internal Patterns and Responsibilities
+<img width="1402" height="982" alt="CampusMeal_cross_platform_internal_architecture drawio" src="https://github.com/user-attachments/assets/db00d3fc-94e9-4798-b3d9-74953e60b3ff" />
 
-```mermaid
-flowchart TD
-    subgraph ANDROID_ARCH["Android architecture — Juan Pablo"]
-        AND_UI["Compose view"]
-        AND_VM["ViewModel — MVVM"]
-        AND_REPO["Repository pattern"]
-        AND_REMOTE["Remote data source"]
-        AND_UI --> AND_VM
-        AND_VM --> AND_REPO
-        AND_REPO --> AND_REMOTE
-    end
+[Diagram 3 viewer draw.io](https://drive.google.com/file/d/1wmia730EqLAbnWl_wapi9FxYzkbFWOzm/view?usp=sharing)
 
-    subgraph IOS_ARCH["iOS architecture — Daniel"]
-        IOS_UI["SwiftUI view"]
-        IOS_STATE["@Observable state (SessionManager, ContextStore)"]
-        IOS_REPO["Repository-per-feature (AuthRepository, InventoryRepository, RestaurantsRepository, DecisionRepository)"]
-        IOS_CLIENT["Core/Network — APIClient"]
-        IOS_UI --> IOS_STATE
-        IOS_UI --> IOS_REPO
-        IOS_REPO --> IOS_CLIENT
-    end
-
-    subgraph SERVER["Backend layered architecture — Natalia"]
-        CONTROLLER["Controller layer"]
-        SERVICE["Application service layer"]
-        PORTS["Repository ports"]
-        CONTROLLER --> SERVICE
-        SERVICE --> PORTS
-    end
-
-    subgraph PATTERNS["Backend design patterns — Daniel"]
-        STRATEGY["Recommendation Strategy pattern<br/>(TimeFit, BudgetFit, ExpirationPriority, ContextCompatibility)"]
-        APIADAPTER["Route Provider Adapter pattern<br/>(Deterministic / External)"]
-    end
-
-    DBADAPTER["PostgreSQL adapter"]
-
-    AND_REMOTE -->|"REST request"| CONTROLLER
-    IOS_CLIENT -->|"REST request"| CONTROLLER
-    SERVICE --> STRATEGY
-    SERVICE --> APIADAPTER
-    PORTS --> DBADAPTER
-```
 **Diagram 3 justification**
 
 Android uses Compose views, StateFlow-based ViewModels and repositories to separate rendering and state from API and cache access. SwiftUI can use feature repositories with its observable state model, while NestJS modules separate controllers, services, persistence, scoring strategies and route adapters. These boundaries make a repository or route provider replaceable and let individual business rules be checked without rewriting the screens; the Swift implementation described in this diagram was not part of the two repositories reviewed here.
@@ -250,7 +209,7 @@ Android uses Compose views, StateFlow-based ViewModels and repositories to separ
 |---|---|---|---|
 | MVVM | Organizes Android screens into UI, ViewModel and observable UI state | Juan Pablo | Reviews API state mapping and integration behavior |
 | Modular layered architecture | Organizes NestJS into controllers, application services, domain rules and infrastructure adapters | Natalia | Reviews contracts according to mobile requirements |
-| Repository-per-feature (iOS) | Each Swift feature (Auth, Inventory, Restaurants, Decision, Analytics) exposes one repository struct wrapping `APIClient` calls | **Daniel** | Carlos reviews UI integration and state handling |
+| Repository-per-feature (iOS) | Each Swift feature (Auth, Inventory, Restaurants, Decision, Analytics) exposes one repository struct wrapping `APIClient` calls | Daniel | Carlos reviews UI integration and state handling |
 | Client-server | Connects Kotlin and Swift clients to one centralized backend | Shared | All members implement and validate their respective side of each API integration |
 | REST architecture | Defines resource-based endpoints, HTTP methods, status codes and JSON contracts | Shared | All members validate the contract through integration tests |
 
