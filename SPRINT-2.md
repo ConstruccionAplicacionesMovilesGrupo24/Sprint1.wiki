@@ -490,16 +490,6 @@ Las capturas de Android provienen de la evidencia adjunta del equipo, tomada el 
 | Authentication | Real login/registration, JWT + Keychain | Daniel Vargas | Issue #20 |
 | External service | External walking-route provider, result visible in the app | Daniel Vargas | Issue #4 |
 
-### Android (Kotlin)
-
-| Required functionality | Implementation | Responsible | Evidence |
-|---|---|---|---|
-| Phone sensor | GPS via `CoreLocation` (`Core/Location/LocationProvider.swift`) | Daniel Vargas | Issue #33 |
-| Type 2 Business Question | BQ5 Cook-Walk-Order | Daniel Vargas | Issue #23 |
-| Context-aware | `Feature/Context/` — real device location or manual campus, time, budget, diet | Daniel Vargas | Issue #33 |
-| Smart feature | Cook/Walk/Order comparison with the Strategy pattern | Daniel Vargas | Issues #6, #23 |
-| Authentication | Real login/registration, JWT + Keychain | Daniel Vargas | Issue #20 |
-| External service | External walking-route provider, result visible in the app | Daniel Vargas | Issue #4 |
 
 ### Android (Kotlin)
 
