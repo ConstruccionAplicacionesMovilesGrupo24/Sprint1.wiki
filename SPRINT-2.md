@@ -269,32 +269,46 @@ The mobile applications and backend use separate internal patterns suited to the
 
 ```mermaid
 flowchart TD
-    subgraph MOBILE["Mobile architecture — Juan Pablo"]
-        UI["Compose or SwiftUI view"]
-        VM["ViewModel — MVVM"]
-        REPOSITORY["Repository pattern"]
-        REMOTE["Remote data source"]
-        UI --> VM
-        VM --> REPOSITORY
-        REPOSITORY --> REMOTE
+    subgraph ANDROID_ARCH["Android architecture — Juan Pablo"]
+        AND_UI["Compose view"]
+        AND_VM["ViewModel — MVVM"]
+        AND_REPO["Repository pattern"]
+        AND_REMOTE["Remote data source"]
+        AND_UI --> AND_VM
+        AND_VM --> AND_REPO
+        AND_REPO --> AND_REMOTE
     end
 
-    subgraph SERVER["Backend architecture — Natalia"]
+    subgraph IOS_ARCH["iOS architecture — Daniel"]
+        IOS_UI["SwiftUI view"]
+        IOS_STATE["@Observable state (SessionManager, ContextStore)"]
+        IOS_REPO["Repository-per-feature (AuthRepository, InventoryRepository, RestaurantsRepository, DecisionRepository)"]
+        IOS_CLIENT["Core/Network — APIClient"]
+        IOS_UI --> IOS_STATE
+        IOS_UI --> IOS_REPO
+        IOS_REPO --> IOS_CLIENT
+    end
+
+    subgraph SERVER["Backend layered architecture — Natalia"]
         CONTROLLER["Controller layer"]
         SERVICE["Application service layer"]
-        STRATEGY["Recommendation strategy"]
-        PORTS["Repository and provider ports"]
+        PORTS["Repository ports"]
         CONTROLLER --> SERVICE
-        SERVICE --> STRATEGY
         SERVICE --> PORTS
     end
 
-    DBADAPTER["PostgreSQL adapter"]
-    APIADAPTER["External-service adapter"]
+    subgraph PATTERNS["Backend design patterns — Daniel"]
+        STRATEGY["Recommendation Strategy pattern<br/>(TimeFit, BudgetFit, ExpirationPriority, ContextCompatibility)"]
+        APIADAPTER["Route Provider Adapter pattern<br/>(Deterministic / External)"]
+    end
 
-    REMOTE -->|"REST request"| CONTROLLER
+    DBADAPTER["PostgreSQL adapter"]
+
+    AND_REMOTE -->|"REST request"| CONTROLLER
+    IOS_CLIENT -->|"REST request"| CONTROLLER
+    SERVICE --> STRATEGY
+    SERVICE --> APIADAPTER
     PORTS --> DBADAPTER
-    PORTS --> APIADAPTER
 ```
 **Diagram 3 justification**
 
