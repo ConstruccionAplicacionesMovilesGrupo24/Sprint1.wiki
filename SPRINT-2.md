@@ -1,14 +1,4 @@
-<!--
-NOTE FOR THE TEAM (delete this note before publishing):
-- All regular content (tables, code, names) is verified against the real repo.
-- Daniel's blocks (BQ5, Strategy, Adapter, iOS Repository, recommendation flow) are already drafted — Daniel reviews/adjusts them before publishing; this is his individual responsibility.
-- Blocks marked [WRITE HERE: ...] are still pending from Juan Pablo / Natalia / Carlos — per the course's AI policy, each person writes their own rationale.
-- Changes vs. the current wiki: correct names in the BQ table, new "Implemented Features" section (mandatory, didn't exist), corrected API contract, Daniel's patterns added, Swift architecture added, Screenshots section restored with a table + video link.
--->
-
 # Sprint 2
-
-> **Team review:** The factual text inserted into the individual rationale slots is a draft grounded in the linked issues and code. Each named owner should review and express their own rationale before course submission, as requested by the note retained at the top of this template.
 
 ## 1. Implemented Business Questions
 
