@@ -84,30 +84,7 @@ When users view or select a recommendation, the application sends a new analytic
 
 ## CampusMeal Analytics Pipeline
 
-```mermaid
-flowchart TD
-    A["Mobile clients<br/>Android — Kotlin<br/>iOS — Swift"]
-    B["External services<br/>Restaurants and routes"]
-    C["NestJS REST API<br/>Data validation and ingestion"]
-    D["PostgreSQL<br/>Operational data and analytics events"]
-
-    A -->|"User data, context and interactions"| C
-    B -->|"Restaurant and route data"| C
-    C -->|"Validated records"| D
-
-    D --> E["Operational analytics<br/>BQ2, BQ4 and BQ5"]
-    D --> F["Historical analytics<br/>BQ8"]
-
-    E --> G["Expiring-product alerts<br/>Context-aware restaurants<br/>Cook–walk–order comparison"]
-    F --> H["Recommendation explanation<br/>selection metrics"]
-
-    G --> I["API results"]
-    H --> I
-
-    I --> A
-    A -->|"Recommendation viewed or selected"| C
-```
-
+<img width="543" height="724" alt="Imagen de Analytics pipeline" src="https://github.com/user-attachments/assets/51768956-7251-4c77-8642-08defc3ea70b" />
 
 ---
 
@@ -121,41 +98,11 @@ The backend centralizes authentication, inventory management, contextual recomme
 
 **Diagram 1 — System Architecture**
 
-## Diagram 1 — System Architecture
+<img width="1200" height="720" alt="CampusMeal_system_architecture drawio" src="https://github.com/user-attachments/assets/0a12df14-ce9d-485f-96e7-026acd7ab203" />
 
-```mermaid
-flowchart TD
-    subgraph CLIENTS["Mobile clients"]
-        ANDROID["Android application — Kotlin"]
-        IOS["iOS application — Swift"]
-    end
+[Diagram 1 draw.io viewer](https://drive.google.com/file/d/1511Oc2QCfO5j37lTl1YTknNLrCPl18ek/view?usp=sharing)
 
-    subgraph BACKEND["CampusMeal backend — NestJS"]
-        API["REST API — /api/v1"]
-        AUTH["Authentication module"]
-        CORE["Users and inventory module"]
-        RECOMMEND["Context and recommendation module"]
-        ANALYTICS["Analytics module"]
-    end
 
-    DATABASE[("PostgreSQL database")]
-    EXTERNAL["External restaurant and route services"]
-
-    ANDROID -->|"HTTPS and JSON"| API
-    IOS -->|"HTTPS and JSON"| API
-
-    API --> AUTH
-    API --> CORE
-    API --> RECOMMEND
-    API --> ANALYTICS
-
-    AUTH --> DATABASE
-    CORE --> DATABASE
-    RECOMMEND --> DATABASE
-    ANALYTICS --> DATABASE
-
-    RECOMMEND -->|"Provider adapters"| EXTERNAL
-```
 **Diagram 1 justification**
 
 A single modular NestJS API keeps authentication, validation, inventory priorities, restaurant filtering, comparison scores and BQ8 aggregation consistent across Android and iOS. PostgreSQL stores the related users, inventory, restaurants, recommendation runs and events; clients collect context and render the API results while keeping their own navigation and local state.
@@ -182,30 +129,9 @@ For contextual recommendations, the mobile application sends the available conte
 
 **Diagram 2 — Contextual Recommendation Flow**
 
-## Diagram 2 — Contextual Recommendation Flow
+<img width="659" height="470" alt="Contextual Recommendation Flow drawio" src="https://github.com/user-attachments/assets/3f5fa37d-d30d-41f4-9f41-53d648132cd5" />
 
-```mermaid
-sequenceDiagram
-    participant Mobile as Mobile client
-    participant API as NestJS API
-    participant BQ as Recommendation service
-    participant DB as PostgreSQL
-    participant External as External services
-
-    Mobile->>API: Request recommendation with JWT and context
-    API->>API: Validate token and request data
-    API->>BQ: Send authenticated user and context
-    BQ->>DB: Read profile, preferences and inventory
-    DB-->>BQ: Return relevant user data
-    BQ->>External: Request nearby places and route estimates
-    External-->>BQ: Return restaurant and travel data
-    BQ->>BQ: Filter, score and explain alternatives
-    BQ->>DB: Store generated recommendation
-    BQ-->>API: Return ranked alternatives
-    API-->>Mobile: Return JSON result and explanation
-    Mobile->>API: Report viewed or selected option
-    API->>DB: Store analytics event
-```
+[Diagram 2 viewer draw.io](https://drive.google.com/file/d/1Jpp-z1nixkyufj351mgEjY9V4sdamxFD/view?usp=sharing)
 
 **Diagram 2 justification**
 
