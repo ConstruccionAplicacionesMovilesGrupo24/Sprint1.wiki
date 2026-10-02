@@ -80,15 +80,20 @@ An analyst calls `GET /api/v1/analytics/explanation-selection?from=YYYY-MM-DD&to
 
 **Delivery verification checklist.** Use the published Swift `main`, a running test backend with migrations and demo data, and a signed-in test user. The iOS base URL currently targets `http://localhost:3000/api/v1/`; an iPhone requires a backend address reachable from that device. Record the tested commit, date, simulator/device, expected result, actual result and an evidence link. Do not include passwords or access tokens in evidence.
 
-| Carlos's flow | Check | Expected result | Current evidence status |
+**Runtime verification — October 2, 2026.** The test used Swift `main` at `07a9247` on a physical iPhone, with a local backend (NestJS + PostgreSQL in Docker) and seeded demo data. The demo user was signed in.
+
+| Carlos's flow | Check | Expected result | Result (Oct 2) |
 |---|---|---|---|
-| Home / BQ2 | Open Home with expiring items, then repeat with none | Backend-prioritized items or an explicit empty state; no static demo list | Merged implementation; fresh UI verification pending |
-| Restaurants / BQ4 | Search using the shared context and open a result | Search and detail display backend data; no-match and provider-unavailable states are understandable | Merged implementation; fresh UI verification pending |
-| Comparison / BQ5 client | Open comparison and select an available option | Cards preserve the backend ranking, costs and explanations; the selected option is reflected in the UI | Merged implementation; fresh UI verification pending |
-| BQ8 iOS events | Display a comparison and choose an option while inspecting backend events | Impression and selection reference the same recommendation and use platform `IOS`; valid event requests return HTTP 202 with no body | Backend checks documented; current iOS-to-backend evidence pending |
-| BQ8 duplicate delivery | Resend the exact same event with the same `clientEventId` against the test backend | HTTP 202 again, no additional stored event and no inflation of the aggregate | Historical backend check documented; rerun pending |
-| BQ8 report | Query the date range covering the events with an analyst account | HTTP 200; JSON counts match distinct recommendations and rates stay between 0 and 1. A regular user receives HTTP 403 | Historical backend check documented; rerun pending |
-| Error handling in Carlos's views | Interrupt the test API, then restore it and retry | A clear error and a working retry instead of a crash or invented result | Fresh UI verification pending |
+| Home / BQ2 | Open Home with seeded items close to their expiration date | Items in the order set by the backend | ✅ Yogurt (today), Whole milk (1 day), Spinach (3 days), in backend order |
+| Restaurants / BQ4 | Search with the shared context and open a result | List and detail from the backend | ✅ Before adding the restaurant seed data, the app correctly showed an empty state. After adding the data, Green Bowl and Sushi Rápido appeared. The Sushi Rápido detail showed the address, price and meals. |
+| Comparison / BQ5 client | Open the comparison and choose an option | Ranking, costs and explanations from the backend | ✅ Cook at home (83, #1) and Walk to Green Bowl (40) appeared. Choosing Walk showed "Chosen". |
+| BQ8 iOS events | Choose an option and check the backend logs | HTTP 202 | ✅ The backend logged `POST /api/v1/analytics/events 202` when an option was selected. |
+| BQ8 report | Request the report for today's date as an analyst | HTTP 200 with JSON counts | ✅ `BUDGET_PRIORITY`: 17 impressions, 6 selections, rate 0.3529 |
+| BQ8 access control | Request the report as a regular user | HTTP 403 | Not tested today |
+| BQ8 duplicate delivery | Send the same `clientEventId` again | No extra event stored | Historical backend check (Sep 24); not rerun at row level today |
+| Error handling | Stop the API and retry | Clear error and working retry | Not tested today |
+
+**Observations from this run:** no Order option appeared with the seeded data. Only `BUDGET_PRIORITY` was tested. The "Chosen" label resets when the user leaves the screen: each visit creates a new recommendation, while the selection remains stored in the backend. The name in the Home greeting is fixed. The Comparison title overlaps the status bar when scrolling.
 
 For the BQ8 demonstration, keep one comparison screenshot, the corresponding impression/selection records, and the analyst response for that date range. Use the shared recommendation identifier to connect them. To verify duplicate handling, compare stored rows as well as metrics: an unchanged rate alone does not prove that no duplicate row was inserted. Screenshots of a successful comparison alone do not establish that analytics reached the backend.
 
