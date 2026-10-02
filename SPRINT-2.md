@@ -72,28 +72,22 @@ Swift PRs #28–#31 are merged. Their integrated changes reached `main` through 
 
 ### 1.5 Carlos Poveda — BQ8 implementation and verification
 
-**What BQ8 delivers.** Swift sends an impression when a comparison with alternatives is displayed and a selection when an option is chosen. Both events refer to the backend's `recommendationId`. Each event keeps the same `clientEventId` across retries, allowing the backend to ignore duplicate deliveries. The backend checks recommendation ownership and derives the explanation type from the stored recommendation; the client does not supply that category.
+Carlos connected the Swift comparison screen to BQ8 analytics. The app sends display and selection events linked to a `recommendationId`, and keeps the same `clientEventId` when retrying. The backend checks ownership and returns selection rates by explanation type as JSON for analysts. These rates describe user choices; they do not prove that an explanation caused a choice.
 
-An analyst calls `GET /api/v1/analytics/explanation-selection?from=YYYY-MM-DD&to=YYYY-MM-DD` to obtain JSON metrics. For each explanation type, `selectionRate` is the number of distinct selected recommendations divided by the number of distinct displayed recommendations. A selection also counts as evidence of display if its impression was lost. Dates use the Bogotá calendar. These rates describe observed choices; they do not establish that an explanation caused a choice. No BQ8 chart or dashboard is included in Carlos's delivered scope.
+**Test run:** October 2, 2026 · Swift `main` at `07a9247` · physical iPhone · local NestJS and PostgreSQL in Docker with seeded demo data.
 
-**Existing evidence.** The [backend BQ8 verification record](https://github.com/ConstruccionAplicacionesMovilesGrupo24/CampusMealBack/blob/main/docs/ISSUE_07_ANALYTICS_BQ8.md#verification-2026-09-24-local-postgresql) records a September 24 local PostgreSQL run covering accepted events, duplicate delivery, invalid payloads, ownership, analyst access, date ranges and aggregation. This is historical backend evidence, not a new iOS end-to-end run on October 2. The [verification script](https://github.com/ConstruccionAplicacionesMovilesGrupo24/CampusMealBack/blob/main/scripts/verify-issue-07.sh) contains the reproducible requests. It uses fixed September/October 2026 dates and prints responses for inspection; it is not an assertion-based test suite and does not operate the Swift UI.
+| Flow | Verified result |
+|---|---|
+| Home / BQ2 | ✅ Yogurt (today), Whole milk (1 day) and Spinach (3 days), in backend order. |
+| Restaurants / BQ4 | ✅ Empty state before seeding; Green Bowl and Sushi Rápido after seeding. Restaurant detail showed address, price and meals. |
+| Comparison / BQ5 client | ✅ Cook at home: 83, rank #1. Walk to Green Bowl: 40. Selecting Walk showed "Chosen". |
+| BQ8 selection event | ✅ Backend logged `POST /api/v1/analytics/events 202`. |
+| BQ8 report and access | ✅ Analyst: HTTP 200, `BUDGET_PRIORITY`, 17 impressions, 6 selections, rate 0.3529. Regular user: `403 FORBIDDEN`. |
+| Error and recovery | ✅ Restaurants showed an error and "Try again" while the API was stopped. After restart, retry loaded the list. |
+| Duplicate delivery | Checked on September 24; not rerun at row level on October 2. |
 
-**Delivery verification checklist.** Use the published Swift `main`, a running test backend with migrations and demo data, and a signed-in test user. The iOS base URL currently targets `http://localhost:3000/api/v1/`; an iPhone requires a backend address reachable from that device. Record the tested commit, date, simulator/device, expected result, actual result and an evidence link. Do not include passwords or access tokens in evidence.
-
-**Runtime verification — October 2, 2026.** Swift `main` at `07a9247`, physical iPhone, local backend (NestJS + PostgreSQL in Docker) with seeded demo data, signed in as the demo user.
-
-| Carlos's flow | Check | Expected result | Result (Oct 2) |
-|---|---|---|---|
-| Home / BQ2 | Open Home with seeded expiring items | Backend-prioritized items | ✅ Yogurt (today), Whole milk (1 day), Spinach (3 days), in backend order |
-| Restaurants / BQ4 | Search with shared context and open a result | Backend list and detail | ✅ Before seeding restaurants: empty state shown correctly. After seeding: Green Bowl and Sushi Rápido listed; Sushi Rápido detail shows address, price and meals |
-| Comparison / BQ5 client | Open comparison and choose an option | Backend ranking, costs and explanations | ✅ Cook at home (83, #1) and Walk to Green Bowl (40); choosing Walk shows "Chosen" |
-| BQ8 iOS events | Choose an option while watching backend logs | HTTP 202 | ✅ `POST /api/v1/analytics/events 202` logged on selection |
-| BQ8 report | Query today's range as analyst | HTTP 200 with JSON counts | ✅ `BUDGET_PRIORITY`: 17 impressions, 6 selections, rate 0.3529 |
-| BQ8 access control | Query the report as a regular user | HTTP 403 | ✅ Regular user receives `403 FORBIDDEN`; analyst receives HTTP 200 |
-| BQ8 duplicate delivery | Resend same `clientEventId` | No extra stored event | Historical backend check (Sep 24); not rerun at row level today |
-| Error handling | Stop the API, open Restaurants, restart the API and tap "Try again" | Clear error and working retry | ✅ "Couldn't load restaurants. Check your connection and try again." with a Try again button; after restarting the API, Try again loaded the list |
-
-#### Evidence
+<details>
+<summary>iPhone screenshots — Home, Restaurants, Comparison and recovery</summary>
 
 **Home / BQ2 — expiring items from the backend**
 
@@ -114,6 +108,11 @@ An analyst calls `GET /api/v1/analytics/explanation-selection?from=YYYY-MM-DD&to
 **Inventory tab — placeholder in published `main`**
 
 <img src="https://raw.githubusercontent.com/wiki/ConstruccionAplicacionesMovilesGrupo24/Sprint1/images/carlos-sprint2-oct2/09-inventory-placeholder.png" width="220" alt="09-inventory-placeholder" />
+
+</details>
+
+<details>
+<summary>BQ8 evidence — selection log and report responses</summary>
 
 **BQ8 selection event (backend log)**
 
@@ -148,11 +147,12 @@ POST /api/v1/analytics/events 202
 }
 ```
 
-**Observations from this run:** no Order alternative appeared with the seeded data; only `BUDGET_PRIORITY` was exercised; the "Chosen" indicator resets when leaving the screen (each visit creates a new recommendation, and the selection is stored in the backend); the Home greeting name is fixed; the Comparison title overlaps the status bar when scrolling (visible in 06-comparison-chosen.png).
+</details>
 
-For the BQ8 demonstration, keep one comparison screenshot, the corresponding impression/selection records, and the analyst response for that date range. Use the shared recommendation identifier to connect them. To verify duplicate handling, compare stored rows as well as metrics: an unchanged rate alone does not prove that no duplicate row was inserted. Screenshots of a successful comparison alone do not establish that analytics reached the backend.
+**Limits and observations.** Only `BUDGET_PRIORITY` was tested; no Order option appeared. The "Chosen" label resets on each new visit, while the selection stays in the backend. The Home greeting name is fixed, and the Comparison title overlaps the status bar when scrolling. Inventory and Profile remain placeholders; BQ2 appears in Home. Analytics retries are limited and events are not saved in a persistent offline queue.
 
-**Remaining scope limits.** The separate Inventory tab and Profile remain placeholders in published Swift `main`. Carlos's BQ2 integration is displayed in Home. Analytics has bounded retries and in-memory deduplication, with no persistent offline queue. These limits and the pending runtime checks are not marked as completed by this documentation update.
+Earlier backend checks and reproduction steps are available in the [September 24 verification record](https://github.com/ConstruccionAplicacionesMovilesGrupo24/CampusMealBack/blob/main/docs/ISSUE_07_ANALYTICS_BQ8.md#verification-2026-09-24-local-postgresql) and [verification script](https://github.com/ConstruccionAplicacionesMovilesGrupo24/CampusMealBack/blob/main/scripts/verify-issue-07.sh). These are separate from the October 2 iPhone run.
+
 
 ---
 
