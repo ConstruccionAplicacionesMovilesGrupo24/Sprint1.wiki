@@ -72,7 +72,10 @@ Swift PRs #28–#31 are merged. Their integrated changes reached `main` through 
 
 ### 1.5 Carlos Poveda — BQ8 implementation and verification
 
-Carlos connected the Swift comparison screen to BQ8 analytics. The app sends display and selection events linked to a `recommendationId`, and keeps the same `clientEventId` when retrying. The backend checks ownership and returns selection rates by explanation type as JSON for analysts. These rates describe user choices; they do not prove that an explanation caused a choice.
+As part of the team's shared implementation, Carlos connected the Swift Home, restaurant and comparison flows to the backend, and implemented BQ8 event tracking and reporting. The October 2 iPhone run checked these flows, report access and error recovery. Supporting results, screenshots and known limits are available below.
+
+<details>
+<summary>View verification evidence and limitations</summary>
 
 **Test run:** October 2, 2026 · Swift `main` at `07a9247` · physical iPhone · local NestJS and PostgreSQL in Docker with seeded demo data.
 
@@ -85,9 +88,6 @@ Carlos connected the Swift comparison screen to BQ8 analytics. The app sends dis
 | BQ8 report and access | ✅ Analyst: HTTP 200, `BUDGET_PRIORITY`, 17 impressions, 6 selections, rate 0.3529. Regular user: `403 FORBIDDEN`. |
 | Error and recovery | ✅ Restaurants showed an error and "Try again" while the API was stopped. After restart, retry loaded the list. |
 | Duplicate delivery | Checked on September 24; not rerun at row level on October 2. |
-
-<details>
-<summary>iPhone screenshots — Home, Restaurants, Comparison and recovery</summary>
 
 **Home / BQ2 — expiring items from the backend**
 
@@ -109,10 +109,6 @@ Carlos connected the Swift comparison screen to BQ8 analytics. The app sends dis
 
 <img src="https://raw.githubusercontent.com/wiki/ConstruccionAplicacionesMovilesGrupo24/Sprint1/images/carlos-sprint2-oct2/09-inventory-placeholder.png" width="220" alt="09-inventory-placeholder" />
 
-</details>
-
-<details>
-<summary>BQ8 evidence — selection log and report responses</summary>
 
 **BQ8 selection event (backend log)**
 
@@ -147,11 +143,12 @@ POST /api/v1/analytics/events 202
 }
 ```
 
-</details>
 
 **Limits and observations.** Only `BUDGET_PRIORITY` was tested; no Order option appeared. The "Chosen" label resets on each new visit, while the selection stays in the backend. The Home greeting name is fixed, and the Comparison title overlaps the status bar when scrolling. Inventory and Profile remain placeholders; BQ2 appears in Home. Analytics retries are limited and events are not saved in a persistent offline queue.
 
 Earlier backend checks and reproduction steps are available in the [September 24 verification record](https://github.com/ConstruccionAplicacionesMovilesGrupo24/CampusMealBack/blob/main/docs/ISSUE_07_ANALYTICS_BQ8.md#verification-2026-09-24-local-postgresql) and [verification script](https://github.com/ConstruccionAplicacionesMovilesGrupo24/CampusMealBack/blob/main/scripts/verify-issue-07.sh). These are separate from the October 2 iPhone run.
+
+</details>
 
 
 ---
