@@ -80,20 +80,79 @@ An analyst calls `GET /api/v1/analytics/explanation-selection?from=YYYY-MM-DD&to
 
 **Delivery verification checklist.** Use the published Swift `main`, a running test backend with migrations and demo data, and a signed-in test user. The iOS base URL currently targets `http://localhost:3000/api/v1/`; an iPhone requires a backend address reachable from that device. Record the tested commit, date, simulator/device, expected result, actual result and an evidence link. Do not include passwords or access tokens in evidence.
 
-**Runtime verification — October 2, 2026.** The test used Swift `main` at `07a9247` on a physical iPhone, with a local backend (NestJS + PostgreSQL in Docker) and seeded demo data. The demo user was signed in.
+**Runtime verification — October 2, 2026.** Swift `main` at `07a9247`, physical iPhone, local backend (NestJS + PostgreSQL in Docker) with seeded demo data, signed in as the demo user.
 
 | Carlos's flow | Check | Expected result | Result (Oct 2) |
 |---|---|---|---|
-| Home / BQ2 | Open Home with seeded items close to their expiration date | Items in the order set by the backend | ✅ Yogurt (today), Whole milk (1 day), Spinach (3 days), in backend order |
-| Restaurants / BQ4 | Search with the shared context and open a result | List and detail from the backend | ✅ Before adding the restaurant seed data, the app correctly showed an empty state. After adding the data, Green Bowl and Sushi Rápido appeared. The Sushi Rápido detail showed the address, price and meals. |
-| Comparison / BQ5 client | Open the comparison and choose an option | Ranking, costs and explanations from the backend | ✅ Cook at home (83, #1) and Walk to Green Bowl (40) appeared. Choosing Walk showed "Chosen". |
-| BQ8 iOS events | Choose an option and check the backend logs | HTTP 202 | ✅ The backend logged `POST /api/v1/analytics/events 202` when an option was selected. |
-| BQ8 report | Request the report for today's date as an analyst | HTTP 200 with JSON counts | ✅ `BUDGET_PRIORITY`: 17 impressions, 6 selections, rate 0.3529 |
-| BQ8 access control | Request the report as a regular user | HTTP 403 | Not tested today |
-| BQ8 duplicate delivery | Send the same `clientEventId` again | No extra event stored | Historical backend check (Sep 24); not rerun at row level today |
-| Error handling | Stop the API and retry | Clear error and working retry | Not tested today |
+| Home / BQ2 | Open Home with seeded expiring items | Backend-prioritized items | ✅ Yogurt (today), Whole milk (1 day), Spinach (3 days), in backend order |
+| Restaurants / BQ4 | Search with shared context and open a result | Backend list and detail | ✅ Before seeding restaurants: empty state shown correctly. After seeding: Green Bowl and Sushi Rápido listed; Sushi Rápido detail shows address, price and meals |
+| Comparison / BQ5 client | Open comparison and choose an option | Backend ranking, costs and explanations | ✅ Cook at home (83, #1) and Walk to Green Bowl (40); choosing Walk shows "Chosen" |
+| BQ8 iOS events | Choose an option while watching backend logs | HTTP 202 | ✅ `POST /api/v1/analytics/events 202` logged on selection |
+| BQ8 report | Query today's range as analyst | HTTP 200 with JSON counts | ✅ `BUDGET_PRIORITY`: 17 impressions, 6 selections, rate 0.3529 |
+| BQ8 access control | Query the report as a regular user | HTTP 403 | ✅ Regular user receives `403 FORBIDDEN`; analyst receives HTTP 200 |
+| BQ8 duplicate delivery | Resend same `clientEventId` | No extra stored event | Historical backend check (Sep 24); not rerun at row level today |
+| Error handling | Stop the API, open Restaurants, restart the API and tap "Try again" | Clear error and working retry | ✅ "Couldn't load restaurants. Check your connection and try again." with a Try again button; after restarting the API, Try again loaded the list |
 
-**Observations from this run:** no Order option appeared with the seeded data. Only `BUDGET_PRIORITY` was tested. The "Chosen" label resets when the user leaves the screen: each visit creates a new recommendation, while the selection remains stored in the backend. The name in the Home greeting is fixed. The Comparison title overlaps the status bar when scrolling.
+#### Evidence
+
+**Home / BQ2 — expiring items from the backend**
+
+<!-- IMG: 01-home-bq2.png -->
+
+**Restaurants / BQ4 — empty state, list and detail**
+
+<!-- IMG: 02-restaurants-vacio.png -->
+<!-- IMG: 03-restaurants-lista.png -->
+<!-- IMG: 04-restaurant-detalle.png -->
+
+**Comparison / BQ5 — backend ranking and selection**
+
+<!-- IMG: 05-comparison.png -->
+<!-- IMG: 06-comparison-chosen.png -->
+
+**Error handling — API stopped, then recovered with "Try again"**
+
+<!-- IMG: 07-error.png -->
+<!-- IMG: 08-error-recuperado.png -->
+
+**Inventory tab — placeholder in published `main`**
+
+<!-- IMG: 09-inventory-placeholder.png -->
+
+**BQ8 selection event (backend log)**
+
+```text
+POST /api/v1/analytics/events 202
+```
+
+**BQ8 report — analyst (HTTP 200)**
+
+```json
+{
+  "from": "2026-10-02",
+  "to": "2026-10-02",
+  "results": [
+    {
+      "explanationType": "BUDGET_PRIORITY",
+      "impressions": 17,
+      "selections": 6,
+      "selectionRate": 0.3529
+    }
+  ]
+}
+```
+
+**BQ8 report — regular user (HTTP 403)**
+
+```json
+{
+  "statusCode": 403,
+  "code": "FORBIDDEN",
+  "message": "You do not have permission to access this resource"
+}
+```
+
+**Observations from this run:** no Order alternative appeared with the seeded data; only `BUDGET_PRIORITY` was exercised; the "Chosen" indicator resets when leaving the screen (each visit creates a new recommendation, and the selection is stored in the backend); the Home greeting name is fixed; the Comparison title overlaps the status bar when scrolling (visible in 06-comparison-chosen.png).
 
 For the BQ8 demonstration, keep one comparison screenshot, the corresponding impression/selection records, and the analyst response for that date range. Use the shared recommendation identifier to connect them. To verify duplicate handling, compare stored rows as well as metrics: an unchanged rate alone does not prove that no duplicate row was inserted. Screenshots of a successful comparison alone do not establish that analytics reached the backend.
 
