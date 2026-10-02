@@ -97,27 +97,23 @@ An analyst calls `GET /api/v1/analytics/explanation-selection?from=YYYY-MM-DD&to
 
 **Home / BQ2 — expiring items from the backend**
 
-<!-- IMG: 01-home-bq2.png -->
+<img src="https://raw.githubusercontent.com/wiki/ConstruccionAplicacionesMovilesGrupo24/Sprint1/images/carlos-sprint2-oct2/01-home-bq2.png" width="220" alt="01-home-bq2" />
 
 **Restaurants / BQ4 — empty state, list and detail**
 
-<!-- IMG: 02-restaurants-vacio.png -->
-<!-- IMG: 03-restaurants-lista.png -->
-<!-- IMG: 04-restaurant-detalle.png -->
+<img src="https://raw.githubusercontent.com/wiki/ConstruccionAplicacionesMovilesGrupo24/Sprint1/images/carlos-sprint2-oct2/02-restaurants-vacio.png" width="220" alt="02-restaurants-vacio" /> <img src="https://raw.githubusercontent.com/wiki/ConstruccionAplicacionesMovilesGrupo24/Sprint1/images/carlos-sprint2-oct2/03-restaurants-lista.png" width="220" alt="03-restaurants-lista" /> <img src="https://raw.githubusercontent.com/wiki/ConstruccionAplicacionesMovilesGrupo24/Sprint1/images/carlos-sprint2-oct2/04-restaurant-detalle.png" width="220" alt="04-restaurant-detalle" />
 
 **Comparison / BQ5 — backend ranking and selection**
 
-<!-- IMG: 05-comparison.png -->
-<!-- IMG: 06-comparison-chosen.png -->
+<img src="https://raw.githubusercontent.com/wiki/ConstruccionAplicacionesMovilesGrupo24/Sprint1/images/carlos-sprint2-oct2/05-comparison.png" width="220" alt="05-comparison" /> <img src="https://raw.githubusercontent.com/wiki/ConstruccionAplicacionesMovilesGrupo24/Sprint1/images/carlos-sprint2-oct2/06-comparison-chosen.png" width="220" alt="06-comparison-chosen" />
 
 **Error handling — API stopped, then recovered with "Try again"**
 
-<!-- IMG: 07-error.png -->
-<!-- IMG: 08-error-recuperado.png -->
+<img src="https://raw.githubusercontent.com/wiki/ConstruccionAplicacionesMovilesGrupo24/Sprint1/images/carlos-sprint2-oct2/07-error.png" width="220" alt="07-error" /> <img src="https://raw.githubusercontent.com/wiki/ConstruccionAplicacionesMovilesGrupo24/Sprint1/images/carlos-sprint2-oct2/08-error-recuperado.png" width="220" alt="08-error-recuperado" />
 
 **Inventory tab — placeholder in published `main`**
 
-<!-- IMG: 09-inventory-placeholder.png -->
+<img src="https://raw.githubusercontent.com/wiki/ConstruccionAplicacionesMovilesGrupo24/Sprint1/images/carlos-sprint2-oct2/09-inventory-placeholder.png" width="220" alt="09-inventory-placeholder" />
 
 **BQ8 selection event (backend log)**
 
