@@ -10,6 +10,10 @@
   * [MS6](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint1/wiki/MS6)
   * [MS7](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2/wiki/MS7)
 
+* [SPRINT 4 — Kotlin implementation and evidence](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/wiki/SPRINT-4)
+  * [Micro-optimizations and before/after measurements](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/wiki/SPRINT-4-Micro-optimizations)
+  * [Connectivity and acceptance evidence](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/wiki/SPRINT-4-Evidence)
+
 # Important Links
 * [CampusMeal Back](https://github.com/ConstruccionAplicacionesMovilesGrupo24/CampusMealBack)
 * [CampusMeal Front Kotlin](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin)
